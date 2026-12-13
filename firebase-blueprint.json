@@ -1,0 +1,230 @@
+{
+  "entities": {
+    "Workspace": {
+      "title": "Workspace",
+      "description": "Shared JEE STUDY 2027 two-student workspace configuration for Riman and Annu",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "rimanUid": { "type": "string", "maxLength": 128 },
+        "annuUid": { "type": "string", "maxLength": 128 },
+        "dreamTitle": { "type": "string", "maxLength": 120 },
+        "dreamSubtitle": { "type": "string", "maxLength": 240 },
+        "targetCampus": { "type": "string", "maxLength": 80 },
+        "jeeMainGoal": { "type": "string", "maxLength": 80 },
+        "jeeAdvGoal": { "type": "string", "maxLength": 80 },
+        "jeeMainDate": { "type": "string", "maxLength": 40 },
+        "jeeAdvDate": { "type": "string", "maxLength": 40 },
+        "trophyResetAt": { "type": "string", "maxLength": 40 },
+        "sharedDailyGoalMin": { "type": "number" },
+        "sharedWeeklyGoalMin": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "dreamTitle", "targetCampus", "jeeMainDate", "jeeAdvDate", "createdAt", "updatedAt"]
+    },
+    "Member": {
+      "title": "Member",
+      "description": "Public within-workspace profile & real-time metrics for Riman or Annu (no PII email)",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "studentId": { "type": "string", "enum": ["riman", "annu"] },
+        "accountId": { "type": "string", "maxLength": 32 },
+        "displayName": { "type": "string", "maxLength": 60 },
+        "targetCollege": { "type": "string", "maxLength": 80 },
+        "branchGoal": { "type": "string", "maxLength": 80 },
+        "statusText": { "type": "string", "maxLength": 140 },
+        "avatarColor": { "type": "string", "maxLength": 32 },
+        "avatarDataUrl": { "type": "string", "maxLength": 250000 },
+        "activeTimer": { "type": "object" },
+        "metricsSummary": { "type": "object" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "studentId", "accountId", "displayName", "createdAt", "updatedAt"]
+    },
+    "Device": {
+      "title": "Device",
+      "description": "Authorized device record (strictly max 2 active devices per student)",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "studentId": { "type": "string", "enum": ["riman", "annu"] },
+        "deviceName": { "type": "string", "maxLength": 80 },
+        "deviceType": { "type": "string", "enum": ["laptop", "phone", "tablet", "desktop"] },
+        "browserInfo": { "type": "string", "maxLength": 120 },
+        "lastActiveAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "studentId", "deviceName", "deviceType", "lastActiveAt", "createdAt"]
+    },
+    "PrivateVaultDoc": {
+      "title": "PrivateVaultDoc",
+      "description": "Strictly owner-only private vault document (checklists, private notes, PIN hash, recovery hash, PII)",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "docType": { "type": "string", "maxLength": 48 },
+        "payload": { "type": "object" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "docType", "payload", "updatedAt"]
+    },
+    "StudySession": {
+      "title": "StudySession",
+      "description": "Timestamped IST study session shared between workspace members for comparisons and daily records",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "studentId": { "type": "string", "enum": ["riman", "annu"] },
+        "studyDayIST": { "type": "string", "maxLength": 16, "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "weekKeyIST": { "type": "string", "maxLength": 16 },
+        "mode": { "type": "string", "enum": ["pomodoro", "stopwatch", "countdown", "manual"] },
+        "subject": { "type": "string", "enum": ["Physics", "Maths", "IOC", "OC", "PC", "Mock Test"] },
+        "chapterName": { "type": "string", "maxLength": 120 },
+        "activity": { "type": "string", "enum": ["Lecture", "Theory", "Practice", "PYQ", "Revision", "Mock review"] },
+        "durationSec": { "type": "number" },
+        "note": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "studentId", "studyDayIST", "weekKeyIST", "mode", "subject", "activity", "durationSec", "createdAt"]
+    },
+    "DailyQuote": {
+      "title": "DailyQuote",
+      "description": "Daily Quote Exchange entry (1 per student per IST 4:00 AM study day)",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "studentId": { "type": "string", "enum": ["riman", "annu"] },
+        "studyDayIST": { "type": "string", "maxLength": 16 },
+        "quote": { "type": "string", "maxLength": 400 },
+        "author": { "type": "string", "maxLength": 80 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "studentId", "studyDayIST", "quote", "createdAt"]
+    },
+    "LibraryItem": {
+      "title": "LibraryItem",
+      "description": "Shared or private Library Note, File metadata, or Resource Link",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "studentId": { "type": "string", "enum": ["riman", "annu"] },
+        "itemType": { "type": "string", "enum": ["note", "file", "link"] },
+        "scope": { "type": "string", "enum": ["shared", "private"] },
+        "subject": { "type": "string", "maxLength": 40 },
+        "title": { "type": "string", "maxLength": 160 },
+        "content": { "type": "string", "maxLength": 20000 },
+        "url": { "type": "string", "maxLength": 1000 },
+        "pinned": { "type": "boolean" },
+        "archived": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "studentId", "itemType", "scope", "subject", "title", "pinned", "archived", "createdAt", "updatedAt"]
+    },
+    "ChatMessage": {
+      "title": "ChatMessage",
+      "description": "Together private two-student chat message",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "studentId": { "type": "string", "enum": ["riman", "annu"] },
+        "clientMessageId": { "type": "string", "maxLength": 128 },
+        "text": { "type": "string", "maxLength": 2000 },
+        "replyToId": { "type": "string", "maxLength": 128 },
+        "replyPreview": { "type": "string", "maxLength": 160 },
+        "attachmentName": { "type": "string", "maxLength": 160 },
+        "attachmentType": { "type": "string", "maxLength": 120 },
+        "pinned": { "type": "boolean" },
+        "edited": { "type": "boolean" },
+        "deletedForAll": { "type": "boolean" },
+        "readByBuddyAt": { "type": "string", "maxLength": 40 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "studentId", "text", "pinned", "edited", "deletedForAll", "createdAt", "updatedAt"]
+    },
+    "AuditEvent": {
+      "title": "AuditEvent",
+      "description": "Immutable Together security & PIN audit trail entry (zero plaintext secrets)",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "studentId": { "type": "string", "enum": ["riman", "annu"] },
+        "action": { "type": "string", "maxLength": 64 },
+        "detail": { "type": "string", "maxLength": 240 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "studentId", "action", "detail", "createdAt"]
+    },
+    "TestAttempt": {
+      "title": "TestAttempt",
+      "description": "Practice CBT, Chapter Mock, or Full-Syllabus Mock Test attempt",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "studentId": { "type": "string", "enum": ["riman", "annu"] },
+        "kind": { "type": "string", "enum": ["practice_cbt", "chapter_mock", "full_mock"] },
+        "exam": { "type": "string", "enum": ["jee_main", "jee_advanced", "practice"] },
+        "title": { "type": "string", "maxLength": 160 },
+        "subject": { "type": "string", "maxLength": 40 },
+        "score": { "type": "number" },
+        "maxMarks": { "type": "number" },
+        "correct": { "type": "number" },
+        "wrong": { "type": "number" },
+        "unattempted": { "type": "number" },
+        "accuracy": { "type": "number" },
+        "durationSec": { "type": "number" },
+        "studyDayIST": { "type": "string", "maxLength": 16 },
+        "weekKeyIST": { "type": "string", "maxLength": 16 },
+        "shareWithBuddy": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "studentId", "kind", "exam", "title", "score", "maxMarks", "correct", "wrong", "unattempted", "accuracy", "studyDayIST", "weekKeyIST", "shareWithBuddy", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/workspaces/{workspaceId}": {
+      "schema": { "$ref": "#/entities/Workspace" },
+      "description": "Shared JEE STUDY 2027 workspace root metadata"
+    },
+    "/workspaces/{workspaceId}/members/{uid}": {
+      "schema": { "$ref": "#/entities/Member" },
+      "description": "Workspace member profiles & live progress summaries (no PII)"
+    },
+    "/workspaces/{workspaceId}/devices/{deviceId}": {
+      "schema": { "$ref": "#/entities/Device" },
+      "description": "Authorized student devices (enforcing 2 devices per student)"
+    },
+    "/workspaces/{workspaceId}/private/{uid}/vault/{docId}": {
+      "schema": { "$ref": "#/entities/PrivateVaultDoc" },
+      "description": "Strictly owner-only private vault documents"
+    },
+    "/workspaces/{workspaceId}/studySessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/StudySession" },
+      "description": "IST-bucketed study sessions for Timer, Dashboard & Comparisons"
+    },
+    "/workspaces/{workspaceId}/dailyQuotes/{quoteId}": {
+      "schema": { "$ref": "#/entities/DailyQuote" },
+      "description": "Daily Quote Exchange entries"
+    },
+    "/workspaces/{workspaceId}/libraryItems/{itemId}": {
+      "schema": { "$ref": "#/entities/LibraryItem" },
+      "description": "Shared & private library items"
+    },
+    "/workspaces/{workspaceId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ChatMessage" },
+      "description": "Together private two-student chat messages"
+    },
+    "/workspaces/{workspaceId}/testAttempts/{attemptId}": {
+      "schema": { "$ref": "#/entities/TestAttempt" },
+      "description": "Practice CBT, Chapter Mock, and Full Mock test attempts"
+    },
+    "/workspaces/{workspaceId}/auditEvents/{eventId}": {
+      "schema": { "$ref": "#/entities/AuditEvent" },
+      "description": "Append-only Together security & PIN audit trail"
+    }
+  }
+}

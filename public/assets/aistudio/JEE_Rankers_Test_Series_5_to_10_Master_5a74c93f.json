@@ -1,0 +1,4071 @@
+{
+  "schema_version": "1.0.0",
+  "collection_id": "jee_rankers_test_series_5_to_10",
+  "collection_name": "JEE Rankers Test Series 5-10",
+  "collection_category": "Full Syllabus Tests",
+  "summary": {
+    "test_count": 6,
+    "questions_per_test": 75,
+    "total_question_entries": 450,
+    "maximum_marks_per_test": 300,
+    "combined_maximum_marks": 1800,
+    "duration_minutes_per_test": 180,
+    "combined_test_time_hours": 18
+  },
+  "shared_exam_pattern": {
+    "duration_minutes": 180,
+    "total_questions": 75,
+    "maximum_marks": 300,
+    "marking_scheme": {
+      "correct": 4,
+      "incorrect": -1,
+      "unattempted": 0
+    },
+    "question_types": {
+      "single_correct_mcq": 60,
+      "integer_numerical_value": 15
+    },
+    "subject_ranges": {
+      "Physics": {
+        "all": "1-25",
+        "mcq": "1-20",
+        "integer": "21-25"
+      },
+      "Chemistry": {
+        "all": "26-50",
+        "mcq": "26-45",
+        "integer": "46-50"
+      },
+      "Mathematics": {
+        "all": "51-75",
+        "mcq": "51-70",
+        "integer": "71-75"
+      }
+    },
+    "maximum_marks_per_subject": 100
+  },
+  "tests": [
+    {
+      "test_id": "jee_rankers_test_series_5",
+      "test_name": "JEE Rankers Test Series 5",
+      "paper_number": "05",
+      "category": "Full Syllabus Test",
+      "source_pdf": "source_papers/Test_Paper_05.pdf",
+      "original_upload_filename": "1000033723.pdf",
+      "source_pages": {
+        "question_paper": "1-9",
+        "answer_key": 10,
+        "total_pages": 10
+      },
+      "exam": {
+        "duration_minutes": 180,
+        "duration_seconds": 10800,
+        "total_questions": 75,
+        "maximum_marks": 300,
+        "marking_scheme": {
+          "correct": 4,
+          "incorrect": -1,
+          "unattempted": 0
+        },
+        "question_type_counts": {
+          "single_correct_mcq": 60,
+          "integer_numerical_value": 15
+        },
+        "subjects": [
+          {
+            "name": "Physics",
+            "question_range": "1-25",
+            "single_correct_mcq_range": "1-20",
+            "integer_type_range": "21-25",
+            "maximum_marks": 100
+          },
+          {
+            "name": "Chemistry",
+            "question_range": "26-50",
+            "single_correct_mcq_range": "26-45",
+            "integer_type_range": "46-50",
+            "maximum_marks": 100
+          },
+          {
+            "name": "Mathematics",
+            "question_range": "51-75",
+            "single_correct_mcq_range": "51-70",
+            "integer_type_range": "71-75",
+            "maximum_marks": 100
+          }
+        ]
+      },
+      "syllabus": {
+        "classification": "Full Syllabus Test",
+        "subjects": {
+          "Physics": "Full JEE Main Physics syllabus",
+          "Chemistry": "Full JEE Main Chemistry syllabus",
+          "Mathematics": "Full JEE Main Mathematics syllabus"
+        },
+        "chapter_list_printed_on_first_page": false,
+        "source_note": "The first page of the supplied paper shows general examination instructions and begins the Physics section; it does not provide a separate chapter-wise syllabus list. The Full Syllabus Test classification follows the user instruction. Do not invent chapter names or question-to-chapter tags."
+      },
+      "answer_key": [
+        {
+          "question_number": 1,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 2,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 3,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 4,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 5,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 6,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 7,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 8,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 9,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 10,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 11,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 12,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 13,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 14,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 15,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 16,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 17,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 18,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 19,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 20,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 21,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 22,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 13
+        },
+        {
+          "question_number": 23,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 480
+        },
+        {
+          "question_number": 24,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 25,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 26,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 27,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 28,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 29,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 30,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 31,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 32,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 33,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 34,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 35,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 36,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 37,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 38,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 39,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 40,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 41,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 42,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 43,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 44,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 45,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 46,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 100
+        },
+        {
+          "question_number": 47,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 6
+        },
+        {
+          "question_number": 48,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 18
+        },
+        {
+          "question_number": 49,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 3
+        },
+        {
+          "question_number": 50,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 4
+        },
+        {
+          "question_number": 51,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 52,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 53,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 54,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 55,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 56,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 57,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 58,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 59,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 60,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 61,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 62,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 63,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 64,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 65,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 66,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 67,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 68,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 69,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 70,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 71,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 72,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 73,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 5
+        },
+        {
+          "question_number": 74,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 604
+        },
+        {
+          "question_number": 75,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 1
+        }
+      ],
+      "question_bank_status": {
+        "question_statements_digitized": false,
+        "options_digitized": false,
+        "diagrams_separated_as_assets": false,
+        "worked_solutions_available_in_source": false,
+        "chapter_tags_verified": false,
+        "publication_note": "The source PDF is included. The answer key is digitized, but original question statements, options, diagrams and worked solutions still need typed transcription and verification before enabling a live test."
+      }
+    },
+    {
+      "test_id": "jee_rankers_test_series_6",
+      "test_name": "JEE Rankers Test Series 6",
+      "paper_number": "06",
+      "category": "Full Syllabus Test",
+      "source_pdf": "source_papers/Test_Paper_06.pdf",
+      "original_upload_filename": "1000033733.pdf",
+      "source_pages": {
+        "question_paper": "1-9",
+        "answer_key": 10,
+        "total_pages": 10
+      },
+      "exam": {
+        "duration_minutes": 180,
+        "duration_seconds": 10800,
+        "total_questions": 75,
+        "maximum_marks": 300,
+        "marking_scheme": {
+          "correct": 4,
+          "incorrect": -1,
+          "unattempted": 0
+        },
+        "question_type_counts": {
+          "single_correct_mcq": 60,
+          "integer_numerical_value": 15
+        },
+        "subjects": [
+          {
+            "name": "Physics",
+            "question_range": "1-25",
+            "single_correct_mcq_range": "1-20",
+            "integer_type_range": "21-25",
+            "maximum_marks": 100
+          },
+          {
+            "name": "Chemistry",
+            "question_range": "26-50",
+            "single_correct_mcq_range": "26-45",
+            "integer_type_range": "46-50",
+            "maximum_marks": 100
+          },
+          {
+            "name": "Mathematics",
+            "question_range": "51-75",
+            "single_correct_mcq_range": "51-70",
+            "integer_type_range": "71-75",
+            "maximum_marks": 100
+          }
+        ]
+      },
+      "syllabus": {
+        "classification": "Full Syllabus Test",
+        "subjects": {
+          "Physics": "Full JEE Main Physics syllabus",
+          "Chemistry": "Full JEE Main Chemistry syllabus",
+          "Mathematics": "Full JEE Main Mathematics syllabus"
+        },
+        "chapter_list_printed_on_first_page": false,
+        "source_note": "The first page of the supplied paper shows general examination instructions and begins the Physics section; it does not provide a separate chapter-wise syllabus list. The Full Syllabus Test classification follows the user instruction. Do not invent chapter names or question-to-chapter tags."
+      },
+      "answer_key": [
+        {
+          "question_number": 1,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 2,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 3,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 4,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 5,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 6,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 7,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 8,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 9,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 10,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 11,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 12,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 13,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 14,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 15,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 16,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 17,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 18,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 19,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 20,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 21,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 21
+        },
+        {
+          "question_number": 22,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 1
+        },
+        {
+          "question_number": 23,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 24,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 25,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 72
+        },
+        {
+          "question_number": 26,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 27,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 28,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 29,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 30,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 31,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 32,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 33,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 34,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 35,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 36,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 37,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 38,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 39,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 40,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 41,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 42,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 43,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 44,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 45,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 46,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 9
+        },
+        {
+          "question_number": 47,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 79
+        },
+        {
+          "question_number": 48,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 22
+        },
+        {
+          "question_number": 49,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 0
+        },
+        {
+          "question_number": 50,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 96
+        },
+        {
+          "question_number": 51,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 52,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 53,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 54,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 55,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 56,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 57,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 58,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 59,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 60,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 61,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 62,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 63,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 64,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 65,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 66,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 67,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 68,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 69,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 70,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 71,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 73
+        },
+        {
+          "question_number": 72,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 7
+        },
+        {
+          "question_number": 73,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 30
+        },
+        {
+          "question_number": 74,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 30
+        },
+        {
+          "question_number": 75,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 1
+        }
+      ],
+      "question_bank_status": {
+        "question_statements_digitized": false,
+        "options_digitized": false,
+        "diagrams_separated_as_assets": false,
+        "worked_solutions_available_in_source": false,
+        "chapter_tags_verified": false,
+        "publication_note": "The source PDF is included. The answer key is digitized, but original question statements, options, diagrams and worked solutions still need typed transcription and verification before enabling a live test."
+      }
+    },
+    {
+      "test_id": "jee_rankers_test_series_7",
+      "test_name": "JEE Rankers Test Series 7",
+      "paper_number": "07",
+      "category": "Full Syllabus Test",
+      "source_pdf": "source_papers/Test_Paper_07.pdf",
+      "original_upload_filename": "1000033744.pdf",
+      "source_pages": {
+        "question_paper": "1-8",
+        "answer_key": 9,
+        "total_pages": 9
+      },
+      "exam": {
+        "duration_minutes": 180,
+        "duration_seconds": 10800,
+        "total_questions": 75,
+        "maximum_marks": 300,
+        "marking_scheme": {
+          "correct": 4,
+          "incorrect": -1,
+          "unattempted": 0
+        },
+        "question_type_counts": {
+          "single_correct_mcq": 60,
+          "integer_numerical_value": 15
+        },
+        "subjects": [
+          {
+            "name": "Physics",
+            "question_range": "1-25",
+            "single_correct_mcq_range": "1-20",
+            "integer_type_range": "21-25",
+            "maximum_marks": 100
+          },
+          {
+            "name": "Chemistry",
+            "question_range": "26-50",
+            "single_correct_mcq_range": "26-45",
+            "integer_type_range": "46-50",
+            "maximum_marks": 100
+          },
+          {
+            "name": "Mathematics",
+            "question_range": "51-75",
+            "single_correct_mcq_range": "51-70",
+            "integer_type_range": "71-75",
+            "maximum_marks": 100
+          }
+        ]
+      },
+      "syllabus": {
+        "classification": "Full Syllabus Test",
+        "subjects": {
+          "Physics": "Full JEE Main Physics syllabus",
+          "Chemistry": "Full JEE Main Chemistry syllabus",
+          "Mathematics": "Full JEE Main Mathematics syllabus"
+        },
+        "chapter_list_printed_on_first_page": false,
+        "source_note": "The first page of the supplied paper shows general examination instructions and begins the Physics section; it does not provide a separate chapter-wise syllabus list. The Full Syllabus Test classification follows the user instruction. Do not invent chapter names or question-to-chapter tags."
+      },
+      "answer_key": [
+        {
+          "question_number": 1,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 2,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 3,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 4,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 5,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 6,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 7,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 8,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 9,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 10,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 11,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 12,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 13,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 14,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 15,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 16,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 17,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 18,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 19,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 20,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 21,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 22,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 0
+        },
+        {
+          "question_number": 23,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 3
+        },
+        {
+          "question_number": 24,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 3
+        },
+        {
+          "question_number": 25,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 26,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 27,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 28,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 29,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 30,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 31,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 32,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 33,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 34,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 35,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 36,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 37,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 38,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 39,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 40,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 41,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 42,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 43,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 44,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 45,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 46,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 6
+        },
+        {
+          "question_number": 47,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 7
+        },
+        {
+          "question_number": 48,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 49,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 1
+        },
+        {
+          "question_number": 50,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 270
+        },
+        {
+          "question_number": 51,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 52,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 53,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 54,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 55,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 56,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 57,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 58,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 59,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 60,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 61,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 62,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 63,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 64,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 65,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 66,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 67,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 68,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 69,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 70,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 71,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 5
+        },
+        {
+          "question_number": 72,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 12
+        },
+        {
+          "question_number": 73,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 11
+        },
+        {
+          "question_number": 74,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 32
+        },
+        {
+          "question_number": 75,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 3
+        }
+      ],
+      "question_bank_status": {
+        "question_statements_digitized": false,
+        "options_digitized": false,
+        "diagrams_separated_as_assets": false,
+        "worked_solutions_available_in_source": false,
+        "chapter_tags_verified": false,
+        "publication_note": "The source PDF is included. The answer key is digitized, but original question statements, options, diagrams and worked solutions still need typed transcription and verification before enabling a live test."
+      }
+    },
+    {
+      "test_id": "jee_rankers_test_series_8",
+      "test_name": "JEE Rankers Test Series 8",
+      "paper_number": "08",
+      "category": "Full Syllabus Test",
+      "source_pdf": "source_papers/Test_Paper_08.pdf",
+      "original_upload_filename": "1000033753.pdf",
+      "source_pages": {
+        "question_paper": "1-8",
+        "answer_key": 9,
+        "total_pages": 9
+      },
+      "exam": {
+        "duration_minutes": 180,
+        "duration_seconds": 10800,
+        "total_questions": 75,
+        "maximum_marks": 300,
+        "marking_scheme": {
+          "correct": 4,
+          "incorrect": -1,
+          "unattempted": 0
+        },
+        "question_type_counts": {
+          "single_correct_mcq": 60,
+          "integer_numerical_value": 15
+        },
+        "subjects": [
+          {
+            "name": "Physics",
+            "question_range": "1-25",
+            "single_correct_mcq_range": "1-20",
+            "integer_type_range": "21-25",
+            "maximum_marks": 100
+          },
+          {
+            "name": "Chemistry",
+            "question_range": "26-50",
+            "single_correct_mcq_range": "26-45",
+            "integer_type_range": "46-50",
+            "maximum_marks": 100
+          },
+          {
+            "name": "Mathematics",
+            "question_range": "51-75",
+            "single_correct_mcq_range": "51-70",
+            "integer_type_range": "71-75",
+            "maximum_marks": 100
+          }
+        ]
+      },
+      "syllabus": {
+        "classification": "Full Syllabus Test",
+        "subjects": {
+          "Physics": "Full JEE Main Physics syllabus",
+          "Chemistry": "Full JEE Main Chemistry syllabus",
+          "Mathematics": "Full JEE Main Mathematics syllabus"
+        },
+        "chapter_list_printed_on_first_page": false,
+        "source_note": "The first page of the supplied paper shows general examination instructions and begins the Physics section; it does not provide a separate chapter-wise syllabus list. The Full Syllabus Test classification follows the user instruction. Do not invent chapter names or question-to-chapter tags."
+      },
+      "answer_key": [
+        {
+          "question_number": 1,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 2,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 3,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 4,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 5,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 6,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 7,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 8,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 9,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 10,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 11,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 12,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 13,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 14,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 15,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 16,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 17,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 18,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 19,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 20,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 21,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 90
+        },
+        {
+          "question_number": 22,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 7
+        },
+        {
+          "question_number": 23,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 138
+        },
+        {
+          "question_number": 24,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 6
+        },
+        {
+          "question_number": 25,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 1
+        },
+        {
+          "question_number": 26,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 27,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 28,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 29,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 30,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 31,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 32,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 33,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 34,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 35,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 36,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 37,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 38,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 39,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 40,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 41,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 42,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 43,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 44,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 45,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 46,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 530
+        },
+        {
+          "question_number": 47,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 125
+        },
+        {
+          "question_number": 48,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 4
+        },
+        {
+          "question_number": 49,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 9
+        },
+        {
+          "question_number": 50,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 4
+        },
+        {
+          "question_number": 51,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 52,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 53,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 54,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 55,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 56,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 57,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 58,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 59,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 60,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 61,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 62,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 63,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 64,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 65,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 66,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 67,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 68,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 69,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 70,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 71,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 26
+        },
+        {
+          "question_number": 72,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 32
+        },
+        {
+          "question_number": 73,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 26
+        },
+        {
+          "question_number": 74,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 9
+        },
+        {
+          "question_number": 75,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 32
+        }
+      ],
+      "question_bank_status": {
+        "question_statements_digitized": false,
+        "options_digitized": false,
+        "diagrams_separated_as_assets": false,
+        "worked_solutions_available_in_source": false,
+        "chapter_tags_verified": false,
+        "publication_note": "The source PDF is included. The answer key is digitized, but original question statements, options, diagrams and worked solutions still need typed transcription and verification before enabling a live test."
+      }
+    },
+    {
+      "test_id": "jee_rankers_test_series_9",
+      "test_name": "JEE Rankers Test Series 9",
+      "paper_number": "09",
+      "category": "Full Syllabus Test",
+      "source_pdf": "source_papers/Test_Paper_09.pdf",
+      "original_upload_filename": "1000033762.pdf",
+      "source_pages": {
+        "question_paper": "1-9",
+        "answer_key": 10,
+        "total_pages": 10
+      },
+      "exam": {
+        "duration_minutes": 180,
+        "duration_seconds": 10800,
+        "total_questions": 75,
+        "maximum_marks": 300,
+        "marking_scheme": {
+          "correct": 4,
+          "incorrect": -1,
+          "unattempted": 0
+        },
+        "question_type_counts": {
+          "single_correct_mcq": 60,
+          "integer_numerical_value": 15
+        },
+        "subjects": [
+          {
+            "name": "Physics",
+            "question_range": "1-25",
+            "single_correct_mcq_range": "1-20",
+            "integer_type_range": "21-25",
+            "maximum_marks": 100
+          },
+          {
+            "name": "Chemistry",
+            "question_range": "26-50",
+            "single_correct_mcq_range": "26-45",
+            "integer_type_range": "46-50",
+            "maximum_marks": 100
+          },
+          {
+            "name": "Mathematics",
+            "question_range": "51-75",
+            "single_correct_mcq_range": "51-70",
+            "integer_type_range": "71-75",
+            "maximum_marks": 100
+          }
+        ]
+      },
+      "syllabus": {
+        "classification": "Full Syllabus Test",
+        "subjects": {
+          "Physics": "Full JEE Main Physics syllabus",
+          "Chemistry": "Full JEE Main Chemistry syllabus",
+          "Mathematics": "Full JEE Main Mathematics syllabus"
+        },
+        "chapter_list_printed_on_first_page": false,
+        "source_note": "The first page of the supplied paper shows general examination instructions and begins the Physics section; it does not provide a separate chapter-wise syllabus list. The Full Syllabus Test classification follows the user instruction. Do not invent chapter names or question-to-chapter tags."
+      },
+      "answer_key": [
+        {
+          "question_number": 1,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 2,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 3,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 4,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 5,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 6,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 7,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 8,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 9,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 10,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 11,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 12,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 13,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 14,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 15,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 16,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 17,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 18,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 19,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 20,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 21,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 5
+        },
+        {
+          "question_number": 22,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 23,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 24,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 50
+        },
+        {
+          "question_number": 25,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 26,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 27,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 28,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 29,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 30,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 31,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 32,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 33,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 34,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 35,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 36,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 37,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 38,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 39,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 40,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 41,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 42,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 43,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 44,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 45,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 46,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 3
+        },
+        {
+          "question_number": 47,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 50
+        },
+        {
+          "question_number": 48,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 82
+        },
+        {
+          "question_number": 49,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 4
+        },
+        {
+          "question_number": 50,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 51,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 52,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 53,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 54,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 55,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 56,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 57,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 58,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 59,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 60,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 61,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 62,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 63,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 64,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 65,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 66,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 67,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 68,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 69,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 70,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 71,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 5
+        },
+        {
+          "question_number": 72,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 73,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 6
+        },
+        {
+          "question_number": 74,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 256
+        },
+        {
+          "question_number": 75,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 5
+        }
+      ],
+      "question_bank_status": {
+        "question_statements_digitized": false,
+        "options_digitized": false,
+        "diagrams_separated_as_assets": false,
+        "worked_solutions_available_in_source": false,
+        "chapter_tags_verified": false,
+        "publication_note": "The source PDF is included. The answer key is digitized, but original question statements, options, diagrams and worked solutions still need typed transcription and verification before enabling a live test."
+      }
+    },
+    {
+      "test_id": "jee_rankers_test_series_10",
+      "test_name": "JEE Rankers Test Series 10",
+      "paper_number": "10",
+      "category": "Full Syllabus Test",
+      "source_pdf": "source_papers/Test_Paper_10.pdf",
+      "original_upload_filename": "1000033772.pdf",
+      "source_pages": {
+        "question_paper": "1-9",
+        "answer_key": 10,
+        "total_pages": 10
+      },
+      "exam": {
+        "duration_minutes": 180,
+        "duration_seconds": 10800,
+        "total_questions": 75,
+        "maximum_marks": 300,
+        "marking_scheme": {
+          "correct": 4,
+          "incorrect": -1,
+          "unattempted": 0
+        },
+        "question_type_counts": {
+          "single_correct_mcq": 60,
+          "integer_numerical_value": 15
+        },
+        "subjects": [
+          {
+            "name": "Physics",
+            "question_range": "1-25",
+            "single_correct_mcq_range": "1-20",
+            "integer_type_range": "21-25",
+            "maximum_marks": 100
+          },
+          {
+            "name": "Chemistry",
+            "question_range": "26-50",
+            "single_correct_mcq_range": "26-45",
+            "integer_type_range": "46-50",
+            "maximum_marks": 100
+          },
+          {
+            "name": "Mathematics",
+            "question_range": "51-75",
+            "single_correct_mcq_range": "51-70",
+            "integer_type_range": "71-75",
+            "maximum_marks": 100
+          }
+        ]
+      },
+      "syllabus": {
+        "classification": "Full Syllabus Test",
+        "subjects": {
+          "Physics": "Full JEE Main Physics syllabus",
+          "Chemistry": "Full JEE Main Chemistry syllabus",
+          "Mathematics": "Full JEE Main Mathematics syllabus"
+        },
+        "chapter_list_printed_on_first_page": false,
+        "source_note": "The first page of the supplied paper shows general examination instructions and begins the Physics section; it does not provide a separate chapter-wise syllabus list. The Full Syllabus Test classification follows the user instruction. Do not invent chapter names or question-to-chapter tags."
+      },
+      "answer_key": [
+        {
+          "question_number": 1,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 2,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 3,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 4,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 5,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 6,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 7,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 8,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 9,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 10,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 11,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 12,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 13,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 14,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 15,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 16,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 17,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 18,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 19,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 20,
+          "subject": "Physics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 21,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 22,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 50
+        },
+        {
+          "question_number": 23,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 28
+        },
+        {
+          "question_number": 24,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 3
+        },
+        {
+          "question_number": 25,
+          "subject": "Physics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 10
+        },
+        {
+          "question_number": 26,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 27,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 28,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 29,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 30,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 31,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 32,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 33,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 34,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 35,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 36,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 37,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 38,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 39,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 40,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 41,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 42,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 43,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 44,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 45,
+          "subject": "Chemistry",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 46,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 6
+        },
+        {
+          "question_number": 47,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 454
+        },
+        {
+          "question_number": 48,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 3
+        },
+        {
+          "question_number": 49,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        },
+        {
+          "question_number": 50,
+          "subject": "Chemistry",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 3
+        },
+        {
+          "question_number": 51,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 52,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 53,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 54,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 55,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 56,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 57,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 58,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 59,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 60,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 61,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 62,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 63,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 2,
+          "correct_option_label": "B"
+        },
+        {
+          "question_number": 64,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 65,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 66,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 4,
+          "correct_option_label": "D"
+        },
+        {
+          "question_number": 67,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 68,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 69,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 1,
+          "correct_option_label": "A"
+        },
+        {
+          "question_number": 70,
+          "subject": "Mathematics",
+          "question_type": "single_correct_mcq",
+          "answer_type": "option_number",
+          "correct_option": 3,
+          "correct_option_label": "C"
+        },
+        {
+          "question_number": 71,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 6
+        },
+        {
+          "question_number": 72,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 4
+        },
+        {
+          "question_number": 73,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 15
+        },
+        {
+          "question_number": 74,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 16
+        },
+        {
+          "question_number": 75,
+          "subject": "Mathematics",
+          "question_type": "integer_numerical_value",
+          "answer_type": "integer",
+          "correct_integer": 2
+        }
+      ],
+      "question_bank_status": {
+        "question_statements_digitized": false,
+        "options_digitized": false,
+        "diagrams_separated_as_assets": false,
+        "worked_solutions_available_in_source": false,
+        "chapter_tags_verified": false,
+        "publication_note": "The source PDF is included. The answer key is digitized, but original question statements, options, diagrams and worked solutions still need typed transcription and verification before enabling a live test."
+      }
+    }
+  ],
+  "global_question_display_specification": {
+    "name": "Typed question + individual option cards (preferred display)",
+    "global_rule": "Do not render a whole scanned PDF question/page as the primary question display. Type the question statement and each option into structured fields.",
+    "single_correct_mcq": {
+      "question_header": [
+        "question number / total",
+        "subject",
+        "Single Correct MCQ",
+        "marks +4 / negative -1"
+      ],
+      "question_body": "Readable typed statement with inline and display mathematics.",
+      "options": "Four separate full-width clickable rows/cards, each with A/B/C/D label, radio control and option text.",
+      "selection": "One option only; selected row receives a clear selected state; keep answer persisted when navigating."
+    },
+    "integer_type": {
+      "question_header": [
+        "question number / total",
+        "subject",
+        "Integer / Numerical Type",
+        "marks +4 / negative -1"
+      ],
+      "question_body": "Readable typed question statement; no four MCQ options.",
+      "input": "Dedicated numerical input box; mobile numeric keyboard; validate integer entry; store entered value."
+    },
+    "math_science_formatting": {
+      "renderer": "KaTeX or MathJax",
+      "preserve": [
+        "fractions",
+        "superscripts",
+        "subscripts",
+        "square roots",
+        "Greek letters",
+        "vectors",
+        "matrices",
+        "chemical formulae",
+        "reaction arrows",
+        "units"
+      ],
+      "source_of_truth": "Transcribe exactly from the original scanned paper; do not paraphrase, simplify or infer."
+    },
+    "diagrams_and_figures": {
+      "rule": "Show only the required original figure/graph/circuit/structure as a separate image asset near the typed question. Never use a full-page or full-question scan as the question body.",
+      "requirements": [
+        "crop tightly around the actual figure",
+        "retain legibility and proportions",
+        "add alt text / figure label",
+        "verify crop against source page"
+      ]
+    },
+    "question_assets": {
+      "recommended_question_record": {
+        "question_number": "integer",
+        "subject": "Physics | Chemistry | Mathematics",
+        "question_type": "single_correct_mcq | integer_numerical_value",
+        "question_text": "typed exact source text",
+        "question_latex": "optional LaTeX",
+        "figure_asset": "optional path/reference",
+        "options": "MCQ only: [{label:A,text:...}, ...]",
+        "correct_option": "MCQ only, 1-4",
+        "correct_integer": "integer type only",
+        "chapter_tag": "only after verification",
+        "solution_text": "only after verification"
+      }
+    },
+    "must_not_change": [
+      "test names",
+      "paper order",
+      "question numbering",
+      "question types",
+      "answer keys",
+      "duration",
+      "maximum marks",
+      "marking scheme",
+      "submission and result logic"
+    ],
+    "reference": "Match the first user-provided screenshot: a typed question followed by separate, clean, individually selectable option rows. Do not use the second screenshot style with a large scanned image."
+  },
+  "implementation_notes": [
+    "All six papers are classified as Full Syllabus Tests as requested.",
+    "The first page of each supplied paper contains general instructions; none of the six first pages shows a separate chapter-wise syllabus list.",
+    "The source PDFs and a single merged source-papers PDF are provided in the bundle.",
+    "Digitized answer keys are separated into MCQ option numbers and actual integer-type numerical values.",
+    "The PDF answer keys do not contain worked solutions.",
+    "Do not publish a test until every question, option, figure and answer has been transcribed and checked against the original scan.",
+    "For the desired UI, use typed text and independent options; preserve only necessary diagrams as separate image assets."
+  ]
+}

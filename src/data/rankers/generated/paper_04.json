@@ -1,0 +1,3455 @@
+{
+  "id": "jee_rankers_2026_p4",
+  "testCode": "JRTS-004",
+  "paperNumber": 4,
+  "name": "JEE Rankers Test Series 4 – Paper 04",
+  "shortName": "Paper 04",
+  "badge": "Part Syllabus Test",
+  "isFullSyllabus": false,
+  "hasVerifiedChapters": true,
+  "seriesLabel": "JEE Rankers Test Series 2026",
+  "pdfUrl": "/assets/aistudio/1000033712_462bc164.pdf",
+  "totalPages": 10,
+  "answerKeyPage": 10,
+  "totalQuestions": 75,
+  "durationMin": 180,
+  "maxMarks": 300,
+  "markingScheme": {
+    "correct": 4,
+    "incorrect": -1,
+    "unattempted": 0
+  },
+  "syllabus": {
+    "Physics": [
+      "Ray Optics and Optical Instruments",
+      "Wave Optics",
+      "Dual Nature of Radiation and Matter",
+      "Atoms",
+      "Nuclei",
+      "Semiconductor Electronics: Materials, Devices and Simple Circuits"
+    ],
+    "Chemistry": [
+      "Haloalkanes & Haloarenes",
+      "Alcohols, Phenols and Ethers",
+      "Aldehydes, Ketones and Carboxylic Acids",
+      "Amines",
+      "Biomolecules"
+    ],
+    "Mathematics": [
+      "Application of Derivatives",
+      "Integrals",
+      "Application of Integrals",
+      "Differential Equations",
+      "Vector Algebra",
+      "Three Dimensional Geometry",
+      "Probability"
+    ]
+  },
+  "questions": [
+    {
+      "qNo": 1,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Dual Nature of Radiation and Matter",
+      "questionText": "In photoelectric effect experiment, the graph of stopping potential $V$ versus reciprocal of wavelength obtained is shown in the figure. As the intensity of incident radiation is increased:",
+      "figureSlice": {
+        "pageNumber": 1,
+        "rect": {
+          "x": 0.155,
+          "y": 0.528,
+          "w": 0.155,
+          "h": 0.09
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Slope of the straight line gets more steep"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Straight line shifts to left"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Straight line shifts to right"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Graph does not change"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.015,
+            "y": 0.455,
+            "w": 0.47,
+            "h": 0.242
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "By Einstein's photoelectric equation, $eV = \\frac{hc}{\\lambda} - \\phi_0 \\implies V = \\frac{hc}{e}\\left(\\frac{1}{\\lambda}\\right) - \\frac{\\phi_0}{e}$. Both the slope $\\frac{hc}{e}$ and the intercept $-\\frac{\\phi_0}{e}$ are independent of the intensity of incident radiation. Hence the graph does not change."
+    },
+    {
+      "qNo": 2,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Ray Optics and Optical Instruments",
+      "questionText": "A ball is dropped from a height of $20\\text{ m}$ above the surface of water in a lake. The refractive index of water is $4/3$. A fish inside the lake, in the line of fall of the ball, is looking at the ball. At an instant, when the ball is $12.8\\text{ m}$ above the water surface, the fish sees the speed of ball as [Take $g = 10\\text{ m/s}^2$]",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$9\\text{ m/s}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$12\\text{ m/s}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$16\\text{ m/s}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$21.33\\text{ m/s}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.015,
+            "y": 0.7,
+            "w": 0.47,
+            "h": 0.152
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Distance fallen by the ball is $s = 20 - 12.8 = 7.2\\text{ m}$. Its actual speed is $v = \\sqrt{2gs} = \\sqrt{2 \\times 10 \\times 7.2} = \\sqrt{144} = 12\\text{ m/s}$. Since the apparent height seen by the fish in water is $y' = \\mu y$, the apparent speed is $v' = \\mu v = \\frac{4}{3} \\times 12 = 16\\text{ m/s}$."
+    },
+    {
+      "qNo": 3,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Dual Nature of Radiation and Matter",
+      "questionText": "When light of a given wavelength is incident on a metallic surface, the minimum potential needed to stop the emitted photoelectrons is $6.0\\text{ V}$. This potential drops to $0.6\\text{ V}$ if another source with wavelength four times that of the first one and intensity half of the first one is used. What are the wavelength of the first source and the work function of the metal, respectively? [Take $\\dfrac{hc}{e} = 1.24 \\times 10^{-6}\\text{ J m C}^{-1}$]",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1.72 \\times 10^{-7}\\text{ m},\\ 1.20\\text{ eV}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$1.72 \\times 10^{-7}\\text{ m},\\ 5.60\\text{ eV}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$3.78 \\times 10^{-7}\\text{ m},\\ 5.20\\text{ eV}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$3.78 \\times 10^{-7}\\text{ m},\\ 1.20\\text{ eV}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.015,
+            "y": 0.855,
+            "w": 0.47,
+            "h": 0.08
+          }
+        },
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.545,
+            "y": 0.45,
+            "w": 0.415,
+            "h": 0.18
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "From Einstein's equation: $\\frac{hc}{e\\lambda} - \\frac{\\phi_0}{e} = 6.0$ and $\\frac{hc}{4e\\lambda} - \\frac{\\phi_0}{e} = 0.6$. Subtracting gives $\\frac{3}{4}\\frac{hc}{e\\lambda} = 5.4 \\implies \\frac{hc}{e\\lambda} = 7.2\\text{ V}$. Thus $\\lambda = \\frac{1.24 \\times 10^{-6}}{7.2} \\approx 1.72 \\times 10^{-7}\\text{ m}$, and $\\phi_0 = (7.2 - 6.0)\\text{ eV} = 1.20\\text{ eV}$."
+    },
+    {
+      "qNo": 4,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Dual Nature of Radiation and Matter",
+      "questionText": "When a certain photosensitive surface is illuminated with monochromatic light of frequency $\\nu$, the stopping potential for the photo current is $-V_0/2$. When the surface is illuminated by monochromatic light of frequency $\\nu/2$, the stopping potential is $-V_0$. The threshold frequency for photoelectric emission is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{5\\nu}{3}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{4}{3}\\nu$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2\\nu$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{3\\nu}{2}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.505,
+            "y": 0.635,
+            "w": 0.455,
+            "h": 0.185
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Using $K_{\\max} = h\\nu - h\\nu_0$ with the given magnitudes: $\\frac{eV_0}{2} = h\\nu - h\\nu_0$ and $eV_0 = h\\frac{\\nu}{2} - h\\nu_0$. Multiplying the first equation by $2$ and equating to the second: $2(h\\nu - h\\nu_0) = h\\frac{\\nu}{2} - h\\nu_0 \\implies h\\nu_0 = 2h\\nu - \\frac{h\\nu}{2} = \\frac{3}{2}h\\nu \\implies \\nu_0 = \\frac{3\\nu}{2}$."
+    },
+    {
+      "qNo": 5,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Wave Optics",
+      "questionText": "The ratio of intensities at two points $P$ and $Q$ on the screen in a Young's double slit experiment where phase difference between two waves of same amplitude are $\\pi/3$ and $\\pi/2$, respectively are:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1 : 3$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$3 : 1$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$3 : 2$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$2 : 3$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.505,
+            "y": 0.822,
+            "w": 0.455,
+            "h": 0.115
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "For two coherent waves of equal intensity $I_0$, resultant intensity is $I = 4I_0\\cos^2(\\phi/2)$. Thus $\\frac{I_P}{I_Q} = \\frac{\\cos^2(\\pi/6)}{\\cos^2(\\pi/4)} = \\frac{(\\sqrt{3}/2)^2}{(1/\\sqrt{2})^2} = \\frac{3/4}{1/2} = \\frac{3}{2}$."
+    },
+    {
+      "qNo": 6,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Nuclei",
+      "questionText": "A nucleus of mass $M$ emits a $\\gamma$-ray photon of energy '$h\\nu$'. The loss of internal energy by the nucleus is: [Take '$c$' as the speed of electromagnetic wave]",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$h\\nu\\left[1 + \\dfrac{h\\nu}{2Mc^2}\\right]$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$0$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$h\\nu\\left[1 - \\dfrac{h\\nu}{2Mc^2}\\right]$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$h\\nu$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.035,
+            "y": 0.072,
+            "w": 0.455,
+            "h": 0.14
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "By momentum conservation, the nucleus recoils with momentum $p = \\frac{h\\nu}{c}$ and recoil kinetic energy $K_{\\text{recoil}} = \\frac{p^2}{2M} = \\frac{(h\\nu)^2}{2Mc^2}$. Total loss in internal energy equals photon energy plus recoil kinetic energy: $\\Delta E = h\\nu + \\frac{(h\\nu)^2}{2Mc^2} = h\\nu\\left[1 + \\frac{h\\nu}{2Mc^2}\\right]$."
+    },
+    {
+      "qNo": 7,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Wave Optics",
+      "questionText": "A beam of plane polarised light of large cross-sectional area and uniform intensity of $3.3\\text{ W m}^{-2}$ falls normally on a polariser (cross sectional area $3 \\times 10^{-4}\\text{ m}^2$) which rotates about its axis with an angular speed of $31.4\\text{ rad/s}$. The energy of light passing through the polariser per revolution is close to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1.0 \\times 10^{-5}\\text{ J}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$1.0 \\times 10^{-4}\\text{ J}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$5.0 \\times 10^{-4}\\text{ J}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$1.5 \\times 10^{-4}\\text{ J}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.04,
+            "y": 0.215,
+            "w": 0.45,
+            "h": 0.165
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Time for one revolution is $T = \\frac{2\\pi}{\\omega} = \\frac{2 \\times 3.14}{31.4} = 0.2\\text{ s}$. By Malus's law, the average transmitted intensity over one full rotation is $I_{\\text{avg}} = I_0\\langle\\cos^2\\theta\\rangle = \\frac{I_0}{2}$. Energy transmitted per revolution is $E = \\frac{I_0}{2} A T = \\frac{3.3}{2} \\times 3 \\times 10^{-4} \\times 0.2 = 0.99 \\times 10^{-4}\\text{ J} \\approx 1.0 \\times 10^{-4}\\text{ J}$."
+    },
+    {
+      "qNo": 8,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Nuclei",
+      "questionText": "Given the masses of various atomic particles $m_p = 1.0072\\text{ u}$, $m_n = 1.0087\\text{ u}$, $m_e = 0.000548\\text{ u}$, $m_{\\bar{\\nu}} = 0$, $m_d = 2.0141\\text{ u}$, where $p \\equiv$ proton, $n \\equiv$ neutron, $e \\equiv$ electron, $\\bar{\\nu} \\equiv$ antineutrino and $d \\equiv$ deuteron. Which of the following processes is allowed by momentum and energy conservation?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$n + n \\to$ deuterium atom (electron bound to the nucleus)"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$n + p \\to d + \\gamma$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$p \\to n + e^+ + \\bar{\\nu}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$e^+ + e^- \\to \\gamma$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.04,
+            "y": 0.388,
+            "w": 0.455,
+            "h": 0.212
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "For $n + p \\to d + \\gamma$: initial mass $m_n + m_p = 2.0159\\text{ u} > m_d = 2.0141\\text{ u}$, so energy is released and both momentum and energy are conserved by emitting a $\\gamma$ photon alongside the recoiling deuteron. (A) violates charge conservation, (C) is energetically forbidden ($m_p < m_n$), and (D) violates momentum conservation (requires at least two $\\gamma$ photons)."
+    },
+    {
+      "qNo": 9,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Nuclei",
+      "questionText": "Match the following items in Column-I with Column-II.",
+      "figureSlice": {
+        "pageNumber": 2,
+        "rect": {
+          "x": 0.1,
+          "y": 0.615,
+          "w": 0.4,
+          "h": 0.215
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{I-Q};\\ \\text{II-S};\\ \\text{III-T};\\ \\text{IV-P}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{I-T};\\ \\text{II-S};\\ \\text{III-P};\\ \\text{IV-Q}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{I-P};\\ \\text{II-Q};\\ \\text{III-R};\\ \\text{IV-S}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{I-S};\\ \\text{II-T};\\ \\text{III-Q};\\ \\text{IV-R}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.04,
+            "y": 0.598,
+            "w": 0.46,
+            "h": 0.305
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Binding energy per nucleon for medium-mass nuclei is $\\approx 8.8\\text{ MeV}$ (I-Q); nuclear force is spin-dependent (II-S); for nuclear fission, the fissility parameter $\\frac{Z^2}{A} > 15$ (III-T); magic numbers $2, 8, 20, 28, 50, 82, 126$ are explained by the nuclear shell model (IV-P)."
+    },
+    {
+      "qNo": 10,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Ray Optics and Optical Instruments",
+      "questionText": "A light wave travels from glass to water. The refractive index for glass and water are $\\dfrac{3}{2}$ and $\\dfrac{4}{3}$ respectively. The value of the critical angle will be:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\sin^{-1}\\left(\\dfrac{1}{2}\\right)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\sin^{-1}\\left(\\dfrac{9}{8}\\right)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\sin^{-1}\\left(\\dfrac{8}{9}\\right)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\sin^{-1}\\left(\\dfrac{5}{7}\\right)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.52,
+            "y": 0.068,
+            "w": 0.46,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Critical angle for light going from denser (glass, $\\mu_1 = 3/2$) to rarer (water, $\\mu_2 = 4/3$) medium is given by $\\sin i_c = \\frac{\\mu_2}{\\mu_1} = \\frac{4/3}{3/2} = \\frac{8}{9} \\implies i_c = \\sin^{-1}\\left(\\frac{8}{9}\\right)$."
+    },
+    {
+      "qNo": 11,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Nuclei",
+      "questionText": "The stable nucleus that has a radius $1/3$ that of $\\text{Os}^{189}$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "${}_{3}\\text{Li}^{7}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "${}_{2}\\text{He}^{4}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "${}_{5}\\text{B}^{10}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "${}_{6}\\text{C}^{12}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.52,
+            "y": 0.228,
+            "w": 0.46,
+            "h": 0.078
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Nuclear radius obeys $R = R_0 A^{1/3}$. Thus $\\frac{R_1}{R_2} = \\left(\\frac{A_1}{A_2}\\right)^{1/3} = \\frac{1}{3} \\implies A_1 = \\frac{189}{3^3} = \\frac{189}{27} = 7$, which corresponds to ${}_{3}\\text{Li}^{7}$."
+    },
+    {
+      "qNo": 12,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Dual Nature of Radiation and Matter",
+      "questionText": "A proton moving with one tenth of velocity of light has a certain de Broglie wavelength of $\\lambda$. An alpha particle having certain kinetic energy has the same de Broglie wavelength $\\lambda$. The ratio of kinetic energy of proton and that of alpha particle is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2 : 1$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$4 : 1$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$1 : 2$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$1 : 4$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.52,
+            "y": 0.318,
+            "w": 0.46,
+            "h": 0.13
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Using $\\lambda = \\frac{h}{\\sqrt{2mK}}$, equal de Broglie wavelengths imply $m_p K_p = m_\\alpha K_\\alpha$. Since $m_\\alpha = 4m_p$, the ratio is $\\frac{K_p}{K_\\alpha} = \\frac{m_\\alpha}{m_p} = 4 : 1$."
+    },
+    {
+      "qNo": 13,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Ray Optics and Optical Instruments",
+      "questionText": "Time taken to cross a $4\\text{ mm}$ window glass of refractive index $1.5$ will be:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2 \\times 10^{-8}\\text{ sec}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2 \\times 10^{8}\\text{ sec}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2 \\times 10^{-11}\\text{ sec}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$2 \\times 10^{11}\\text{ sec}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.52,
+            "y": 0.45,
+            "w": 0.46,
+            "h": 0.102
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Speed of light in glass is $v = \\frac{c}{\\mu} = \\frac{3 \\times 10^8}{1.5} = 2 \\times 10^8\\text{ m/s}$. Time taken to cross thickness $d = 4 \\times 10^{-3}\\text{ m}$ is $t = \\frac{d}{v} = \\frac{4 \\times 10^{-3}}{2 \\times 10^8} = 2 \\times 10^{-11}\\text{ s}$."
+    },
+    {
+      "qNo": 14,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Wave Optics",
+      "questionText": "Let $S_1$ and $S_2$ be the two slits in Young's double slit experiment. If central maxima is observed at $P$ and angle $\\angle S_1 P S_2 = \\theta$, then the fringe width for the light of wavelength $\\lambda$ will be (Assume $\\theta$ to be a small angle):",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\lambda/\\theta$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\lambda\\theta$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2\\lambda/\\theta$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\lambda/2\\theta$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.52,
+            "y": 0.555,
+            "w": 0.465,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "For small angle $\\theta = \\angle S_1 P S_2$, $\\theta \\approx \\frac{d}{D}$, where $d$ is the slit separation and $D$ is the distance to the screen. Fringe width is $\\beta = \\frac{\\lambda D}{d} = \\frac{\\lambda}{\\theta}$."
+    },
+    {
+      "qNo": 15,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Ray Optics and Optical Instruments",
+      "questionText": "In the figure (i) a thin lens of focal length $10\\text{ cm}$ is shown. The lens is cut into two equal parts, and the parts are arranged as shown in the figure (ii). An object $AB$ of height $1\\text{ cm}$ is placed at distance of $7.5\\text{ cm}$ from the arrangement. The height of the final image will be:",
+      "figureSlice": {
+        "pageNumber": 2,
+        "rect": {
+          "x": 0.695,
+          "y": 0.785,
+          "w": 0.135,
+          "h": 0.088
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$0.5\\text{ cm}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2\\text{ cm}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$1\\text{ cm}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$4\\text{ cm}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.52,
+            "y": 0.688,
+            "w": 0.465,
+            "h": 0.225
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Cutting a thin convex lens of focal length $f = 10\\text{ cm}$ horizontally along its principal axis leaves each half with the same focal length $f = 10\\text{ cm}$. Placing the two halves coaxially in contact yields equivalent focal length $\\frac{1}{F} = \\frac{1}{10} + \\frac{1}{10} \\implies F = 5\\text{ cm}$. For object distance $u = -7.5\\text{ cm}$: $\\frac{1}{v} = \\frac{1}{5} - \\frac{1}{7.5} = \\frac{1}{15} \\implies v = +15\\text{ cm}$. Magnitude of magnification $|m| = \\left|\\frac{v}{u}\\right| = \\frac{15}{7.5} = 2$, so final image height $= 2 \\times 1\\text{ cm} = 2\\text{ cm}$."
+    },
+    {
+      "qNo": 16,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Wave Optics",
+      "questionText": "**Statement-1:** Two coherent point sources of light having non-zero phase difference are separated by small distance. Then on the perpendicular bisector of line segment joining both the point sources, constructive interference cannot be obtained.\n\n**Statement-2:** For two waves from coherent point sources to interfere constructively at a point, the magnitude of their phase difference at that point must be $2m\\pi$ (where $m$ is a non-negative integer).",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Statement-1 is True, Statement-2 is True; Statement-2 is a correct explanation for Statement-1"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Statement-1 is True, Statement-2 is True; Statement-2 is NOT a correct explanation for Statement-1"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Statement-1 is True, Statement-2 is False"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Statement-1 is False, Statement-2 is True"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.008,
+            "y": 0.072,
+            "w": 0.455,
+            "h": 0.3
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "On the perpendicular bisector, the path difference is zero, so the total phase difference equals the initial phase difference $\\Delta\\phi_0$. If $\\Delta\\phi_0 = 2\\pi, 4\\pi, \\dots$ (which is non-zero!), constructive interference IS still obtained, making Statement-1 False. Statement-2 correctly states the condition for constructive interference ($\\Delta\\phi = 2m\\pi$)."
+    },
+    {
+      "qNo": 17,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Dual Nature of Radiation and Matter",
+      "questionText": "The light of two different frequencies whose photons have energies $3.8\\text{ eV}$ and $1.4\\text{ eV}$ respectively, illuminate a metallic surface, whose work function is $0.6\\text{ eV}$, successively. The ratio of maximum speed of emitted electrons for the two frequencies respectively will be:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1 : 1$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2 : 1$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$4 : 1$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$1 : 4$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.008,
+            "y": 0.388,
+            "w": 0.455,
+            "h": 0.152
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Maximum kinetic energies are $K_1 = 3.8 - 0.6 = 3.2\\text{ eV}$ and $K_2 = 1.4 - 0.6 = 0.8\\text{ eV}$. Since $K = \\frac{1}{2}mv_{\\max}^2$, we have $\\frac{v_1}{v_2} = \\sqrt{\\frac{K_1}{K_2}} = \\sqrt{\\frac{3.2}{0.8}} = \\sqrt{4} = 2 : 1$."
+    },
+    {
+      "qNo": 18,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Nuclei",
+      "questionText": "Consider the nuclear fission $\\text{Ne}^{20} \\to 2\\text{He}^{4} + \\text{C}^{12}$. Given that the binding energy / nucleon of $\\text{Ne}^{20}$, $\\text{He}^{4}$ and $\\text{C}^{12}$ are respectively $8.03\\text{ MeV}$, $7.07\\text{ MeV}$ and $7.86\\text{ MeV}$, identify the correct statement:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "energy of $12.4\\text{ MeV}$ will be supplied"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$8.3\\text{ MeV}$ energy will be released"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "energy of $3.6\\text{ MeV}$ will be released"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "energy of $9.72\\text{ MeV}$ will be supplied"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.008,
+            "y": 0.548,
+            "w": 0.455,
+            "h": 0.15
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Total binding energy of reactant: $B(\\text{Ne}^{20}) = 20 \\times 8.03 = 160.6\\text{ MeV}$. Total binding energy of products: $2B(\\text{He}^4) + B(\\text{C}^{12}) = 2(4 \\times 7.07) + 12 \\times 7.86 = 56.56 + 94.32 = 150.88\\text{ MeV}$. Thus $Q = 150.88 - 160.6 = -9.72\\text{ MeV}$, meaning $9.72\\text{ MeV}$ of energy must be supplied."
+    },
+    {
+      "qNo": 19,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Ray Optics and Optical Instruments",
+      "questionText": "A lens behaves as a converging lens in air and a diverging lens in water. The refractive index of the material is (refractive index of water $= 1.33$):",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Equal to unity"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Equal to $1.33$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Between unity and $1.33$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Greater than $1.33$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.008,
+            "y": 0.705,
+            "w": 0.455,
+            "h": 0.13
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "By the lensmaker's formula, $\\frac{1}{f} = \\left(\\frac{\\mu_g}{\\mu_m} - 1\\right)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$. To converge in air ($\\mu_m = 1$) and diverge in water ($\\mu_m = 1.33$), the sign of $\\frac{\\mu_g}{\\mu_m} - 1$ must flip, requiring $1 < \\mu_g < 1.33$."
+    },
+    {
+      "qNo": 20,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Wave Optics",
+      "questionText": "Two light beams of intensities in the ratio of $9 : 4$ are allowed to interfere. The ratio of the intensities of maxima and minima will be:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2 : 3$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$16 : 81$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$25 : 9$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$25 : 1$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.495,
+            "y": 0.072,
+            "w": 0.46,
+            "h": 0.09
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Since $I \\propto a^2$, the amplitude ratio is $\\frac{a_1}{a_2} = \\sqrt{\\frac{9}{4}} = \\frac{3}{2}$. Therefore, $\\frac{I_{\\max}}{I_{\\min}} = \\left(\\frac{a_1 + a_2}{a_1 - a_2}\\right)^2 = \\left(\\frac{3 + 2}{3 - 2}\\right)^2 = \\frac{25}{1}$."
+    },
+    {
+      "qNo": 21,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Nuclei",
+      "questionText": "From the given data, the amount of energy required to break the nucleus of aluminium ${}_{13}^{27}\\text{Al}$ is $x \\times 10^{-3}\\text{ J}$ (to nearest integer).\nMass of neutron $= 1.00866\\text{ u}$\nMass of proton $= 1.00726\\text{ u}$\nMass of Aluminium nucleus $= 27.18846\\text{ u}$\n(Assume $1\\text{ u}$ corresponds to $1\\text{ J}$ of energy, round off to the nearest integer)",
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.495,
+            "y": 0.175,
+            "w": 0.46,
+            "h": 0.175
+          }
+        }
+      ],
+      "correctInteger": 27,
+      "solution": "The ${}_{13}^{27}\\text{Al}$ nucleus contains $13$ protons and $14$ neutrons. Total constituent mass $= 13(1.00726) + 14(1.00866) = 13.09438 + 14.12124 = 27.21562\\text{ u}$. Mass defect $\\Delta m = 27.21562 - 27.18846 = 0.02716\\text{ u} = 27.16 \\times 10^{-3}\\text{ u}$. Rounding to the nearest integer gives $x = 27$."
+    },
+    {
+      "qNo": 22,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Dual Nature of Radiation and Matter",
+      "questionText": "The work functions of Aluminium and Gold are $4.1\\text{ eV}$ and $5.1\\text{ eV}$ respectively. The ratio of the slope of the stopping potential versus frequency plot for Gold to that of Aluminium is $x : 1$. Find $x$.",
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.495,
+            "y": 0.362,
+            "w": 0.46,
+            "h": 0.088
+          }
+        }
+      ],
+      "correctInteger": 1,
+      "solution": "From $V_s = \\frac{h}{e}\\nu - \\frac{\\phi_0}{e}$, the slope of the $V_s$ versus $\\nu$ graph is $\\frac{h}{e}$, which is a universal constant independent of the metal. Hence the ratio is $1 : 1$, giving $x = 1$."
+    },
+    {
+      "qNo": 23,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Wave Optics",
+      "questionText": "Two light waves of wavelengths $800\\text{ nm}$ and $600\\text{ nm}$ are used in Young's double slit experiment to obtain interference fringes on a screen placed $7\\text{ m}$ away from plane of slits. If the two slits are separated by $0.35\\text{ mm}$, then shortest distance from the central bright maximum to the point where the bright fringes of the two wavelengths coincide will be ______ $\\text{mm}$.",
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.495,
+            "y": 0.452,
+            "w": 0.46,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctInteger": 48,
+      "solution": "Coincidence requires $n_1 \\lambda_1 = n_2 \\lambda_2 \\implies 800 n_1 = 600 n_2 \\implies \\frac{n_1}{n_2} = \\frac{3}{4}$, so the minimum integers are $n_1 = 3, n_2 = 4$. Shortest distance is $y = \\frac{n_1 \\lambda_1 D}{d} = \\frac{3 \\times 800 \\times 10^{-9} \\times 7}{0.35 \\times 10^{-3}} = 48 \\times 10^{-3}\\text{ m} = 48\\text{ mm}$."
+    },
+    {
+      "qNo": 24,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+      "questionText": "The Zener diode has a $V_z = 30\\text{ V}$. The current passing through the diode for the following circuit is ______ $\\text{mA}$.",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.595,
+          "y": 0.672,
+          "w": 0.245,
+          "h": 0.088
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.495,
+            "y": 0.612,
+            "w": 0.46,
+            "h": 0.155
+          }
+        }
+      ],
+      "correctInteger": 9,
+      "solution": "Voltage across the $4\\text{ k}\\Omega$ series resistor is $90 - 30 = 60\\text{ V}$, so total current $I = \\frac{60\\text{ V}}{4\\text{ k}\\Omega} = 15\\text{ mA}$. Current through the $5\\text{ k}\\Omega$ load resistor is $I_L = \\frac{30\\text{ V}}{5\\text{ k}\\Omega} = 6\\text{ mA}$. Therefore, Zener current $I_z = I - I_L = 15 - 6 = 9\\text{ mA}$."
+    },
+    {
+      "qNo": 25,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Ray Optics and Optical Instruments",
+      "questionText": "If an object is placed symmetrically between two plane mirrors, inclined at an angle of $72^\\circ$, then the total number of images formed is ______.",
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.495,
+            "y": 0.772,
+            "w": 0.46,
+            "h": 0.068
+          }
+        }
+      ],
+      "correctInteger": 4,
+      "solution": "Here $n = \\frac{360^\\circ}{72^\\circ} = 5$ (an odd integer). Since the object is placed symmetrically on the angle bisector, the total number of images formed is $n - 1 = 5 - 1 = 4$."
+    },
+    {
+      "qNo": 26,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Biomolecules",
+      "questionText": "Incorrect statement about the given carbohydrate is:",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.105,
+          "y": 0.158,
+          "w": 0.382,
+          "h": 0.095
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Above compound is a reducing sugar"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Above compound undergoes mutarotation"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Above compound is a non-reducing sugar"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Above compound has a glycosidic linkage"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.055,
+            "y": 0.138,
+            "w": 0.44,
+            "h": 0.205
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "The given disaccharide (maltose) has an $\\alpha$-1,4-glycosidic linkage leaving the anomeric carbon ($\\text{C}_1$) of the right-hand glucose ring as a free hemiacetal. Hence it is a reducing sugar and exhibits mutarotation; stating that it is a non-reducing sugar (C) is incorrect."
+    },
+    {
+      "qNo": 27,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Amines",
+      "questionText": "What will be the reactivity order for isocyanide test (carbylamine reaction) for the following amines?",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.115,
+          "y": 0.402,
+          "w": 0.275,
+          "h": 0.195
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{I} > \\text{III} > \\text{II} > \\text{IV}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{I} > \\text{IV} > \\text{II} > \\text{III}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{I} > \\text{II} > \\text{III} > \\text{IV}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{II} > \\text{III} > \\text{IV} > \\text{I}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.055,
+            "y": 0.362,
+            "w": 0.445,
+            "h": 0.282
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "In the carbylamine reaction, the amine attacks electrophilic dichlorocarbene ($:\\text{CCl}_2$), so higher nucleophilicity/electron density on the $-\\text{NH}_2$ nitrogen increases reactivity. Electron-donating power of para substituents follows $-\\text{OCH}_3\\ (+M) > -\\text{CH}_3\\ (+H, 3\\,\\alpha\\text{-H}) > -\\text{CH}(\\text{CH}_3)_2\\ (+H, 1\\,\\alpha\\text{-H}) > -\\text{H}$. Thus reactivity order is $\\text{I} > \\text{II} > \\text{III} > \\text{IV}$."
+    },
+    {
+      "qNo": 28,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "questionText": "An optically active compound $(\\text{X})$ has molecular formula $\\text{C}_4\\text{H}_8\\text{O}_3$. It evolves $\\text{CO}_2$ with $\\text{NaHCO}_3$. $(\\text{X})$ reacts with $\\text{LiAlH}_4$ to give an achiral compound. Structure of $(\\text{X})$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{CH}_3-\\text{CH}_2-\\text{CH}(\\text{OH})-\\text{COOH}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{CH}_3-\\text{CH}(\\text{Me})-\\text{COOH}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{CH}_3-\\text{CH}(\\text{CH}_2\\text{OH})-\\text{COOH}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{CH}_3-\\text{CH}(\\text{OH})-\\text{CH}_2-\\text{COOH}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.055,
+            "y": 0.66,
+            "w": 0.445,
+            "h": 0.258
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "$\\text{LiAlH}_4$ reduces $-\\text{COOH}$ to $-\\text{CH}_2\\text{OH}$. For $\\text{CH}_3-\\text{CH}(\\text{CH}_2\\text{OH})-\\text{COOH}$ (chiral, formula $\\text{C}_4\\text{H}_8\\text{O}_3$, evolves $\\text{CO}_2$ with $\\text{NaHCO}_3$), reduction yields $\\text{CH}_3-\\text{CH}(\\text{CH}_2\\text{OH})_2$, which has two identical $-\\text{CH}_2\\text{OH}$ groups on the central carbon and is therefore achiral."
+    },
+    {
+      "qNo": 29,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "questionText": "In the reaction shown below, product $(\\text{A})$ is defined as:",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.602,
+          "y": 0.118,
+          "w": 0.34,
+          "h": 0.068
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Structure 1 ($\\text{Br}-(\\text{CH}_2)_5-\\text{COOH}$)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.64,
+              "y": 0.2,
+              "w": 0.195,
+              "h": 0.03
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Structure 2 ($\\text{Br}-(\\text{CH}_2)_5-\\text{CHO}$)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.64,
+              "y": 0.23,
+              "w": 0.195,
+              "h": 0.03
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Structure 3 (Pyridinium salt)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.64,
+              "y": 0.258,
+              "w": 0.175,
+              "h": 0.056
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Structure 4 (Chlorochromate adduct)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.64,
+              "y": 0.312,
+              "w": 0.23,
+              "h": 0.058
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.555,
+            "y": 0.115,
+            "w": 0.4,
+            "h": 0.262
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "The reagent is pyridinium chlorochromate (PCC), a mild anhydrous oxidising agent that selectively oxidises a primary alcohol ($-\\text{CH}_2\\text{OH}$) to an aldehyde ($-\\text{CHO}$) without further oxidation to carboxylic acid and without affecting the $-\\text{Br}$ group. Hence Option (B)."
+    },
+    {
+      "qNo": 30,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Biomolecules",
+      "questionText": "Which of the following is an L-amino acid?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Fischer projection 1 (glycine zwitterion)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.635,
+              "y": 0.415,
+              "w": 0.11,
+              "h": 0.068
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Fischer projection 2 ($\\text{COO}^-$ top, $R$ bottom, ${}^+\\text{H}_3\\text{N}$ left)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.805,
+              "y": 0.415,
+              "w": 0.11,
+              "h": 0.068
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Fischer projection 3 ($\\text{COO}^-$ top, $R$ bottom, ${}^+\\text{NH}_3$ right)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.635,
+              "y": 0.482,
+              "w": 0.11,
+              "h": 0.068
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Fischer projection 4 ($\\text{COO}^-$ top, $\\text{H}$ bottom, ${}^+\\text{H}_3\\text{N}$ left)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.805,
+              "y": 0.482,
+              "w": 0.11,
+              "h": 0.068
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.555,
+            "y": 0.392,
+            "w": 0.41,
+            "h": 0.16
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "In the standard Fischer projection of an $\\alpha$-amino acid, the most oxidised group ($-\\text{COO}^-$) is at the top and the side chain ($-R$) at the bottom. If the $-\\text{NH}_3^+$ group lies on the left, it is an L-amino acid (Structure 2). Structure 1 is achiral glycine, Structure 3 is D-amino acid, and Structure 4 has H at bottom (switching H and R gives D-configuration)."
+    },
+    {
+      "qNo": 31,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Amines",
+      "questionText": "An oxime $(\\text{A})$ has two geometrical isomers. When a mixture of both geometrical isomers is heated with conc. $\\text{H}_2\\text{SO}_4$, then the following two amides $\\text{C}$ ($70\\%$) and $\\text{D}$ ($30\\%$) are obtained. Now, in the mixture, the amount of which of the following geometrical isomers was more?",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.605,
+          "y": 0.648,
+          "w": 0.31,
+          "h": 0.056
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Isomer 1 ($\\text{CH}_3$ anti to $-\\text{OH}$, $\\text{Ph}$ syn to $-\\text{OH}$)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.64,
+              "y": 0.742,
+              "w": 0.125,
+              "h": 0.088
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Isomer 2 ($\\text{Ph}$ anti to $-\\text{OH}$, $\\text{CH}_3$ syn to $-\\text{OH}$)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.64,
+              "y": 0.83,
+              "w": 0.125,
+              "h": 0.048
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Both isomers were in $1 : 1$ ratio"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "All of these are incorrect"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.555,
+            "y": 0.568,
+            "w": 0.44,
+            "h": 0.355
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "In the Beckmann rearrangement with conc. $\\text{H}_2\\text{SO}_4$, the group positioned **anti** (trans) to the $-\\text{OH}$ group migrates to nitrogen. Since $\\text{Ph}-\\text{NH}-\\text{CO}-\\text{CH}_3$ (phenyl migrated) is the major product ($70\\%$), the oxime isomer having $\\text{Ph}$ anti to $-\\text{OH}$ (Isomer 2) was present in larger amount."
+    },
+    {
+      "qNo": 32,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "questionText": "Give the order of ease of esterification of the following acids:",
+      "figureSlice": {
+        "pageNumber": 5,
+        "rect": {
+          "x": 0.055,
+          "y": 0.118,
+          "w": 0.195,
+          "h": 0.215
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{I} > \\text{II} > \\text{III} > \\text{IV}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{I} > \\text{IV} > \\text{II} > \\text{III}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{II} > \\text{I} > \\text{IV} > \\text{III}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{IV} > \\text{II} > \\text{III} > \\text{I}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.008,
+            "y": 0.088,
+            "w": 0.455,
+            "h": 0.282
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "In Fischer esterification, nucleophilic attack of alcohol on the protonated carboxyl carbon is accelerated by electron-withdrawing substituents (which increase electrophilicity of the carbonyl carbon) and retarded by electron-donating substituents. Thus $p\\text{-NO}_2\\text{ (I)} > \\text{H (II)} > p\\text{-CH}_3\\text{ (III)} > p\\text{-OMe (IV)}$."
+    },
+    {
+      "qNo": 33,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "questionText": "Identify the major stereochemical product of the given acid-catalysed esterification reaction:",
+      "figureSlice": {
+        "pageNumber": 5,
+        "rect": {
+          "x": 0.055,
+          "y": 0.388,
+          "w": 0.32,
+          "h": 0.062
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Product 1",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.095,
+              "y": 0.45,
+              "w": 0.185,
+              "h": 0.06
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Product 2 (+ enantiomer)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.095,
+              "y": 0.51,
+              "w": 0.285,
+              "h": 0.068
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Product 3 (retention at both stereocentres)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.095,
+              "y": 0.58,
+              "w": 0.195,
+              "h": 0.065
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Product 4",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.095,
+              "y": 0.645,
+              "w": 0.195,
+              "h": 0.062
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.008,
+            "y": 0.388,
+            "w": 0.455,
+            "h": 0.322
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Acid-catalysed esterification proceeds via acyl-oxygen cleavage ($\\text{A}_{\\text{AC}}2$ mechanism): the $\\text{C}-\\text{OH}$ bond of the acid and the $\\text{O}-\\text{H}$ bond of the alcohol cleave, so neither chiral carbon bond is broken. Both chiral centres retain their original configuration; rotating the alcohol Fischer projection $180^\\circ$ in-plane to orient the $-\\text{O}-$ bond horizontally on the left gives Structure 3."
+    },
+    {
+      "qNo": 34,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Haloalkanes & Haloarenes",
+      "questionText": "What will be the correct order of nucleophilicity in DMSO?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{F}^- > \\text{Cl}^- > \\text{Br}^- > \\text{I}^-$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{I}^- > \\text{Br}^- > \\text{Cl}^- > \\text{F}^-$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{F}^- = \\text{Cl}^- = \\text{Br}^- = \\text{I}^-$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{I}^- > \\text{Br}^- = \\text{Cl}^- < \\text{F}^-$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.008,
+            "y": 0.715,
+            "w": 0.455,
+            "h": 0.135
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "DMSO is a polar aprotic solvent that cannot form hydrogen bonds with anions. Therefore, nucleophilicity parallels basicity (and charge density): $\\text{F}^- > \\text{Cl}^- > \\text{Br}^- > \\text{I}^-$."
+    },
+    {
+      "qNo": 35,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Biomolecules",
+      "questionText": "Which of the following $\\alpha$-amino acids is NOT optically active?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Alanine"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Glycine"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Phenylalanine"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Cysteine"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.008,
+            "y": 0.855,
+            "w": 0.455,
+            "h": 0.07
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Glycine ($\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH}$) has two hydrogen atoms attached to the $\\alpha$-carbon, so it lacks a chiral centre and is optically inactive."
+    },
+    {
+      "qNo": 36,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Amines",
+      "questionText": "End product of the given reaction sequence is:",
+      "figureSlice": {
+        "pageNumber": 5,
+        "rect": {
+          "x": 0.58,
+          "y": 0.102,
+          "w": 0.315,
+          "h": 0.045
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "N-methylaniline",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.58,
+              "y": 0.145,
+              "w": 0.165,
+              "h": 0.042
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Benzylamine",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.58,
+              "y": 0.188,
+              "w": 0.165,
+              "h": 0.04
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "N-methylcyclohexylamine",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.58,
+              "y": 0.228,
+              "w": 0.165,
+              "h": 0.04
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Dichloromethylaniline",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.58,
+              "y": 0.268,
+              "w": 0.155,
+              "h": 0.052
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.495,
+            "y": 0.088,
+            "w": 0.455,
+            "h": 0.238
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Step (i) is the carbylamine reaction converting aniline ($\\text{PhNH}_2$) into phenyl isocyanide ($\\text{Ph}-\\text{N}\\equiv\\text{C}$). Step (ii) catalytic hydrogenation with $\\text{H}_2/\\text{Pd}$ at $100^\\circ\\text{C}$ and high pressure reduces both the isocyanide group to $-\\text{NH}-\\text{CH}_3$ and the benzene ring to a cyclohexane ring, yielding N-methylcyclohexylamine (Option C)."
+    },
+    {
+      "qNo": 37,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "questionText": "In the reaction sequence shown below, the structures of $(\\text{X})$ and $(\\text{Y})$ are:",
+      "figureSlice": {
+        "pageNumber": 5,
+        "rect": {
+          "x": 0.545,
+          "y": 0.332,
+          "w": 0.395,
+          "h": 0.065
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Pair 1",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.58,
+              "y": 0.415,
+              "w": 0.305,
+              "h": 0.045
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Pair 2 (hydrazone X and n-propylbenzene Y)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.58,
+              "y": 0.46,
+              "w": 0.305,
+              "h": 0.045
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Pair 3",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.58,
+              "y": 0.51,
+              "w": 0.305,
+              "h": 0.045
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Pair 4",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.58,
+              "y": 0.558,
+              "w": 0.255,
+              "h": 0.042
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.495,
+            "y": 0.332,
+            "w": 0.455,
+            "h": 0.275
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "This is the Wolff-Kishner reduction of propiophenone ($\\text{Ph}-\\text{CO}-\\text{CH}_2\\text{CH}_3$). Reaction with hydrazine ($\\text{N}_2\\text{H}_4$) first forms the hydrazone $(\\text{X}):\\ \\text{Ph}-\\text{C}(=\\text{NNH}_2)-\\text{CH}_2\\text{CH}_3$, which on heating with $\\text{KOH}$ in ethylene glycol loses $\\text{N}_2$ to give $n$-propylbenzene $(\\text{Y})$ (Option B)."
+    },
+    {
+      "qNo": 38,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "questionText": "When 2-hydroxybenzoic acid (salicylic acid) is treated with bromine water, the product formed is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "3,5-dibromosalicylic acid",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.58,
+              "y": 0.655,
+              "w": 0.12,
+              "h": 0.07
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "5-bromosalicylic acid",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.735,
+              "y": 0.655,
+              "w": 0.12,
+              "h": 0.07
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "4-bromobenzoic acid",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.58,
+              "y": 0.728,
+              "w": 0.115,
+              "h": 0.065
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "2,4,6-tribromophenol",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.735,
+              "y": 0.728,
+              "w": 0.12,
+              "h": 0.068
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.495,
+            "y": 0.618,
+            "w": 0.455,
+            "h": 0.18
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Salicylic acid undergoes brominative decarboxylation (ipso-substitution of $-\\text{COOH}$ by $\\text{Br}^+$) with excess bromine water, producing a white precipitate of 2,4,6-tribromophenol (Option D)."
+    },
+    {
+      "qNo": 39,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Haloalkanes & Haloarenes",
+      "questionText": "Most reactive alkyl halide towards $\\text{E}_2$ mechanism is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$(\\text{CH}_3)_3\\text{C}-\\text{CH}_2\\text{Br}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$(\\text{CH}_3)_2\\text{CH}-\\text{CH}=\\text{CH}-\\text{CH}(\\text{Br})\\text{CH}_3$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$(\\text{CH}_3)_3\\text{C}-\\text{CH}_2\\text{CH}_2\\text{Br}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$(\\text{CH}_3)_3\\text{C}=\\text{CH}-\\text{CH}_2\\text{Br}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.495,
+            "y": 0.805,
+            "w": 0.455,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "The $\\text{E}_2$ rate increases with the stability of the alkene formed in the transition state. Elimination from Option (B) (a secondary allylic halide) yields a conjugated diene, lowering the activation energy dramatically compared to the others (note that Option A has no $\\beta$-H at all)."
+    },
+    {
+      "qNo": 40,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Biomolecules",
+      "questionText": "When a protein is subjected to denaturation:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "It is hydrolysed to constituent amino acids"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Electric field has no influence on its migration"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Constituent amino acids are separated"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "It uncoils from an ordered and specific conformation into a more random conformation and precipitates from solution"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.055,
+            "y": 0.068,
+            "w": 0.46,
+            "h": 0.178
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "During denaturation, secondary and tertiary structures of a protein are disrupted while primary structure (peptide bonds) remains intact; the globular protein uncoils into a random conformation and coagulates/precipitates from solution."
+    },
+    {
+      "qNo": 41,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Amines",
+      "questionText": "In the reaction sequence shown below, the reactant $(\\text{P})$ is:",
+      "figureSlice": {
+        "pageNumber": 6,
+        "rect": {
+          "x": 0.108,
+          "y": 0.26,
+          "w": 0.41,
+          "h": 0.13
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Benzamide ($\\text{PhCONH}_2$)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.155,
+              "y": 0.43,
+              "w": 0.095,
+              "h": 0.068
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "4-aminobenzamide",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.32,
+              "y": 0.43,
+              "w": 0.095,
+              "h": 0.082
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Aniline ($\\text{PhNH}_2$)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.155,
+              "y": 0.528,
+              "w": 0.095,
+              "h": 0.068
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "4-bromobenzamide",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.32,
+              "y": 0.528,
+              "w": 0.095,
+              "h": 0.082
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.055,
+            "y": 0.26,
+            "w": 0.465,
+            "h": 0.352
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Working backwards: $p$-bromoaniline is prepared by monobromination of acetanilide $(\\text{R})$ using $\\text{Br}_2/\\text{CH}_3\\text{COOH}$ followed by hydrolysis. Acetanilide $(\\text{R})$ comes from acetylation of aniline $(\\text{Q})$ with $\\text{CH}_3\\text{COCl}$. Aniline $(\\text{Q})$ comes from Hofmann bromamide degradation ($\\text{Br}_2/\\text{KOH}$) of benzamide $(\\text{P})$ (Option A)."
+    },
+    {
+      "qNo": 42,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "questionText": "In the reaction shown below, which of the following products will be obtained in maximum yield?",
+      "figureSlice": {
+        "pageNumber": 6,
+        "rect": {
+          "x": 0.125,
+          "y": 0.62,
+          "w": 0.38,
+          "h": 0.085
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Product 1 (addition at upper carbonyl)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.158,
+              "y": 0.76,
+              "w": 0.245,
+              "h": 0.085
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Product 2 (addition at lower carbonyl)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.158,
+              "y": 0.855,
+              "w": 0.245,
+              "h": 0.085
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Product 3 (di-addition)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.65,
+              "y": 0.065,
+              "w": 0.25,
+              "h": 0.085
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Product 4 (ether bridge)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.65,
+              "y": 0.155,
+              "w": 0.25,
+              "h": 0.09
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.065,
+            "y": 0.618,
+            "w": 0.445,
+            "h": 0.328
+          }
+        },
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.605,
+            "y": 0.06,
+            "w": 0.31,
+            "h": 0.192
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "The two methyl groups are para to the upper carbonyl group (donating electron density by $+H$ and $+I$ to it, reducing its electrophilicity) and meta to the lower carbonyl group (minimal deactivation). With $1\\text{ eq.}$ $\\text{MeMgBr}$, nucleophilic addition occurs preferentially at the more electrophilic lower carbonyl carbon, yielding Product 2."
+    },
+    {
+      "qNo": 43,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Biomolecules",
+      "questionText": "Amino acids are detected by using the following:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Aq. $\\text{CuSO}_4$ solution"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Ninhydrin"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Seliwanoff's test"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "All of these"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.56,
+            "y": 0.26,
+            "w": 0.43,
+            "h": 0.088
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Ninhydrin reacts with $\\alpha$-amino acids to produce a characteristic deep blue-violet colour (Ruhemann's purple), making it the standard test for detecting amino acids."
+    },
+    {
+      "qNo": 44,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "questionText": "In the acid-catalysed epoxide reaction shown below, the product $(\\text{X})$ is:",
+      "figureSlice": {
+        "pageNumber": 6,
+        "rect": {
+          "x": 0.625,
+          "y": 0.352,
+          "w": 0.235,
+          "h": 0.1
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Product 1 (trans-diol)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.655,
+              "y": 0.47,
+              "w": 0.125,
+              "h": 0.115
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Product 2 (cyclohexanediol)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.825,
+              "y": 0.47,
+              "w": 0.135,
+              "h": 0.115
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Product 3 (ring-contracted cyclopentane diol)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.655,
+              "y": 0.585,
+              "w": 0.125,
+              "h": 0.115
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Product 4 (ring-contracted alcohol)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.825,
+              "y": 0.585,
+              "w": 0.135,
+              "h": 0.115
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.56,
+            "y": 0.352,
+            "w": 0.41,
+            "h": 0.35
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Protonation of the epoxide followed by ring opening and neighbouring $\\pi$-bond participation / pinacol-type ring contraction yields the stable tertiary carbocation on the 5-membered ring, which is trapped by $\\text{H}_2\\text{O}$ to give Product 3."
+    },
+    {
+      "qNo": 45,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "questionText": "In the acid-catalysed epoxide ring-opening reaction shown below, the structure of $\\text{A}$ is:",
+      "figureSlice": {
+        "pageNumber": 6,
+        "rect": {
+          "x": 0.62,
+          "y": 0.705,
+          "w": 0.255,
+          "h": 0.045
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Structure 1",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.665,
+              "y": 0.765,
+              "w": 0.15,
+              "h": 0.04
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Structure 2 (attack at more substituted carbon)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.665,
+              "y": 0.805,
+              "w": 0.105,
+              "h": 0.055
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Structure 3",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.665,
+              "y": 0.862,
+              "w": 0.12,
+              "h": 0.042
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Structure 4",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.665,
+              "y": 0.905,
+              "w": 0.1,
+              "h": 0.038
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.565,
+            "y": 0.705,
+            "w": 0.32,
+            "h": 0.24
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Under acidic conditions ($\\text{H}^+$), epoxide ring opening proceeds via an $\\text{S}_{\\text{N}}1$-like transition state: the nucleophile (ethylene glycol) attacks the more substituted epoxide carbon that better stabilises partial positive charge, giving Structure 2."
+    },
+    {
+      "qNo": 46,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "questionText": "An alcohol $(\\text{A})$, $0.22\\text{ g}$ of the monohydric alcohol liberates $56\\text{ mL}$ of $\\text{CH}_4$ at STP on reaction with $\\text{CH}_3\\text{MgBr}$. Write the molecular weight (in $\\text{g mol}^{-1}$) of alcohol which satisfies these conditions.",
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.095,
+            "w": 0.44,
+            "h": 0.072
+          }
+        }
+      ],
+      "correctInteger": 88,
+      "solution": "A monohydric alcohol reacts $1 : 1$ with $\\text{CH}_3\\text{MgBr}$ to liberate $1\\text{ mol}$ of $\\text{CH}_4$ ($22400\\text{ mL}$ at STP). Moles of alcohol $= \\text{moles of }\\text{CH}_4 = \\frac{56}{22400} = \\frac{1}{400}\\text{ mol}$. Molecular weight $M = \\frac{0.22}{1/400} = 88\\text{ g mol}^{-1}$."
+    },
+    {
+      "qNo": 47,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Haloalkanes & Haloarenes",
+      "questionText": "In the reaction sequence shown below, total number of substituents present on the benzene ring in the final product is ______.",
+      "figureSlice": {
+        "pageNumber": 7,
+        "rect": {
+          "x": 0.062,
+          "y": 0.165,
+          "w": 0.255,
+          "h": 0.09
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.165,
+            "w": 0.445,
+            "h": 0.135
+          }
+        }
+      ],
+      "correctInteger": 2,
+      "solution": "In $p$-bromobenzenesulfonic acid, $-\\text{Br}$ is ortho/para directing and $-\\text{SO}_3\\text{H}$ is meta directing; both direct the incoming $-\\text{Cl}$ (step i, $\\text{Cl}_2/\\text{Fe}$) to the position ortho to $-\\text{Br}$. In step (ii), heating with $\\text{H}_2\\text{O}, \\text{H}^+$ causes desulfonation (removal of $-\\text{SO}_3\\text{H}$), leaving $o$-bromochlorobenzene with $2$ substituents ($-\\text{Br}$ and $-\\text{Cl}$)."
+    },
+    {
+      "qNo": 48,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "questionText": "Aldehydes and ketones are distinguished by how many of the following?\n(i) Lucas reagent\n(ii) Hinsberg reagent\n(iii) Tollen's reagent\n(iv) $\\text{FeCl}_3$ solution",
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.308,
+            "w": 0.44,
+            "h": 0.078
+          }
+        }
+      ],
+      "correctInteger": 1,
+      "solution": "Lucas reagent distinguishes $1^\\circ, 2^\\circ, 3^\\circ$ alcohols; Hinsberg reagent distinguishes $1^\\circ, 2^\\circ, 3^\\circ$ amines; $\\text{FeCl}_3$ tests for phenols/enols. Only Tollen's reagent (iii) distinguishes aldehydes (gives silver mirror) from ketones (negative). Total $= 1$."
+    },
+    {
+      "qNo": 49,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Haloalkanes & Haloarenes",
+      "questionText": "In the following reaction sequence:\n$\\text{Cl}-\\text{Cl} \\to \\dot{\\text{Cl}} + \\dot{\\text{Cl}}$ (Step-1)\n$\\text{CH}_4 + \\dot{\\text{Cl}} \\to \\dot{\\text{C}}\\text{H}_3 + \\text{HCl}$ (Step-2)\n$\\dot{\\text{C}}\\text{H}_3 + \\text{Cl}_2 \\to \\text{CH}_3\\text{Cl} + \\dot{\\text{Cl}}$ (Step-3)\n$\\dot{\\text{C}}\\text{H}_3 + \\dot{\\text{C}}\\text{H}_3 \\to \\text{CH}_3-\\text{CH}_3$ (Step-4)\nThe chain terminating step is Step ______.",
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.495,
+            "y": 0.088,
+            "w": 0.4,
+            "h": 0.195
+          }
+        }
+      ],
+      "correctInteger": 4,
+      "solution": "Step-1 is chain initiation (radicals generated), Steps 2 and 3 are chain propagation (radicals consumed and regenerated), and Step-4 combines two methyl radicals to form ethane without creating new radicals, making Step-4 the chain terminating step."
+    },
+    {
+      "qNo": 50,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "questionText": "The number of moles of Grignard reagent consumed per mole of the compound shown below is ______.",
+      "figureSlice": {
+        "pageNumber": 7,
+        "rect": {
+          "x": 0.545,
+          "y": 0.342,
+          "w": 0.27,
+          "h": 0.048
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.495,
+            "y": 0.305,
+            "w": 0.44,
+            "h": 0.092
+          }
+        }
+      ],
+      "correctInteger": 4,
+      "solution": "The compound contains one alcohol group ($-\\text{OH}$, consumes $1\\text{ mol}$ of RMgX via acid-base reaction), one ketone group ($>\\text{C}=\\text{O}$, consumes $1\\text{ mol}$ via nucleophilic addition), and one ester group ($-\\text{COOEt}$, consumes $2\\text{ mol}$ to form a $3^\\circ$ alcohol). Total $= 1 + 1 + 2 = 4\\text{ moles}$."
+    },
+    {
+      "qNo": 51,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Integrals",
+      "questionText": "If $\\int (x^9 + x^6 + x^3)(2x^6 + 3x^3 + 6)^{1/3}\\,dx = \\dfrac{1}{a}(2x^9 + 3x^6 + 6x^3)^{4/3} + c$, then '$a$' is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{1}{6}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{1}{24}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$24$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$6$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.45,
+            "w": 0.45,
+            "h": 0.11
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Multiply one $x$ into $(2x^6 + 3x^3 + 6)^{1/3}$ as $x^3$: the integrand becomes $(x^8 + x^5 + x^2)(2x^9 + 3x^6 + 6x^3)^{1/3}$. Let $u = 2x^9 + 3x^6 + 6x^3$, then $du = 18(x^8 + x^5 + x^2)\\,dx$. The integral is $\\frac{1}{18}\\int u^{1/3}\\,du = \\frac{1}{18} \\cdot \\frac{3}{4}u^{4/3} + c = \\frac{1}{24}(2x^9 + 3x^6 + 6x^3)^{4/3} + c$. Thus $a = 24$."
+    },
+    {
+      "qNo": 52,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Vector Algebra",
+      "questionText": "$A, B, C$ are vertices of a $\\triangle ABC$ having position vectors $3\\hat{i} - \\hat{j} + 2\\hat{k}$, $5\\hat{i} + 2\\hat{j} + 4\\hat{k}$ and $-\\hat{i} - \\hat{j} + 6\\hat{k}$ respectively. $D$ is a point on side $BC$ such that $\\dfrac{BD}{DC} = \\dfrac{2}{1}$ and $E$ is the midpoint of side $AC$. If $AD$ and $BE$ intersect at point $P$, then $PB : PE$ is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1 : 4$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2 : 3$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$3 : 2$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$4 : 1$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.568,
+            "w": 0.45,
+            "h": 0.172
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Using mass points (barycentric coordinates): $BD : DC = 2 : 1 \\implies$ put masses $m_B = 1, m_C = 2$. Since $E$ is the midpoint of $AC$ ($AE = EC$), put $m_A = m_C = 2$. Then mass at $E$ is $m_A + m_C = 4$, while mass at $B$ is $1$. Balancing $BE$ at intersection $P$ gives $PB : PE = m_E : m_B = 4 : 1$."
+    },
+    {
+      "qNo": 53,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Application of Integrals",
+      "questionText": "The area bounded in the first quadrant between the ellipse $\\dfrac{x^2}{16} + \\dfrac{y^2}{9} = 1$ and the line $3x + 4y = 12$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$6(\\pi - 1)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$3(\\pi - 2)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$3(\\pi - 1)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$2(\\pi - 2)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.745,
+            "w": 0.45,
+            "h": 0.105
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "The ellipse has semi-axes $a = 4, b = 3$, and the line $\\frac{x}{4} + \\frac{y}{3} = 1$ connects its intercepts $(4, 0)$ and $(0, 3)$. The required area is $\\frac{1}{4}(\\pi a b) - \\frac{1}{2}ab = \\frac{1}{4}\\pi(12) - \\frac{1}{2}(12) = 3\\pi - 6 = 3(\\pi - 2)$."
+    },
+    {
+      "qNo": 54,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Integrals",
+      "questionText": "$\\int \\sqrt{\\dfrac{x - 1}{x + 1}} \\cdot \\dfrac{1}{x^2}\\,dx$ is equal to (given $x > 1$):",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\sin^{-1}\\dfrac{1}{x} + \\dfrac{\\sqrt{x^2 - 1}}{x} + c$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{\\sqrt{x^2 - 1}}{x} + \\cos^{-1}\\dfrac{1}{x} + c$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\sec^{-1}x - \\dfrac{\\sqrt{x^2 - 1}}{x} + c$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\tan^{-1}\\sqrt{x^2 + 1} - \\dfrac{\\sqrt{x^2 - 1}}{x} + c$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.855,
+            "w": 0.45,
+            "h": 0.055
+          }
+        },
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.54,
+            "y": 0.432,
+            "w": 0.3,
+            "h": 0.16
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Substitute $x = \\sec\\theta$ ($dx = \\sec\\theta\\tan\\theta\\,d\\theta$): $\\int \\sqrt{\\frac{\\sec\\theta - 1}{\\sec\\theta + 1}}\\frac{\\sec\\theta\\tan\\theta}{\\sec^2\\theta}\\,d\\theta = \\int \\frac{1 - \\cos\\theta}{\\sin\\theta}\\sin\\theta\\,d\\theta = \\int (1 - \\cos\\theta)\\,d\\theta = \\theta - \\sin\\theta + c = \\sec^{-1}x - \\frac{\\sqrt{x^2 - 1}}{x} + c$."
+    },
+    {
+      "qNo": 55,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Integrals",
+      "questionText": "If $\\int_0^\\infty e^{-x^2}\\,dx = \\dfrac{\\sqrt{\\pi}}{2}$, then $\\int_0^\\infty e^{-ax^2}\\,dx$, where $a > 0$, is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{\\sqrt{\\pi}}{2}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{\\sqrt{\\pi}}{2a}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2\\dfrac{\\sqrt{\\pi}}{a}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{1}{2}\\sqrt{\\dfrac{\\pi}{a}}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.495,
+            "y": 0.592,
+            "w": 0.46,
+            "h": 0.115
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Substitute $t = \\sqrt{a}\\,x \\implies dx = \\frac{dt}{\\sqrt{a}}$. Then $\\int_0^\\infty e^{-ax^2}\\,dx = \\frac{1}{\\sqrt{a}}\\int_0^\\infty e^{-t^2}\\,dt = \\frac{1}{\\sqrt{a}} \\cdot \\frac{\\sqrt{\\pi}}{2} = \\frac{1}{2}\\sqrt{\\frac{\\pi}{a}}$."
+    },
+    {
+      "qNo": 56,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Vector Algebra",
+      "questionText": "Angle between diagonals of a parallelogram whose sides are represented by $\\vec{a} = 2\\hat{i} + \\hat{j} + \\hat{k}$ and $\\vec{b} = \\hat{i} - \\hat{j} - \\hat{k}$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\cos^{-1}\\left(\\dfrac{1}{3}\\right)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\cos^{-1}\\left(\\dfrac{1}{2}\\right)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\cos^{-1}\\left(\\dfrac{4}{9}\\right)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\cos^{-1}\\left(\\dfrac{5}{9}\\right)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.495,
+            "y": 0.708,
+            "w": 0.46,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Diagonals are $\\vec{d}_1 = \\vec{a} + \\vec{b} = 3\\hat{i}$ ($|\\vec{d}_1| = 3$) and $\\vec{d}_2 = \\vec{a} - \\vec{b} = \\hat{i} + 2\\hat{j} + 2\\hat{k}$ ($|\\vec{d}_2| = \\sqrt{1 + 4 + 4} = 3$). Thus $\\cos\\theta = \\frac{\\vec{d}_1 \\cdot \\vec{d}_2}{|\\vec{d}_1||\\vec{d}_2|} = \\frac{3}{3 \\times 3} = \\frac{1}{3} \\implies \\theta = \\cos^{-1}\\left(\\frac{1}{3}\\right)$."
+    },
+    {
+      "qNo": 57,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Three Dimensional Geometry",
+      "questionText": "Equation of the acute angle bisector of the angle between the lines $\\dfrac{x - 1}{1} = \\dfrac{y - 2}{1} = \\dfrac{z - 3}{1}$ and $\\dfrac{x - 1}{1} = \\dfrac{y - 2}{1} = \\dfrac{z - 3}{-1}$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{x - 1}{2} = \\dfrac{y - 2}{2};\\ z - 3 = 0$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\vec{r} = \\hat{i} + 2\\hat{j} + 3\\hat{k} + \\lambda(\\hat{i} + 2\\hat{j} + 3\\hat{k})$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$x - 1 = 0;\\ \\dfrac{y - 2}{1} = \\dfrac{z - 3}{1}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\vec{r} = \\hat{i} + 2\\hat{j} + 3\\hat{k} + \\lambda\\hat{k}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.495,
+            "y": 0.835,
+            "w": 0.46,
+            "h": 0.08
+          }
+        },
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.095,
+            "y": 0.082,
+            "w": 0.38,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Both lines pass through $(1, 2, 3)$ with direction vectors $\\vec{b}_1 = (1, 1, 1)$ and $\\vec{b}_2 = (1, 1, -1)$ of equal magnitude $\\sqrt{3}$. Since $\\vec{b}_1 \\cdot \\vec{b}_2 = 1 + 1 - 1 = 1 > 0$, the acute angle bisector has direction $\\vec{b}_1 + \\vec{b}_2 = (2, 2, 0)$. Its equation is $\\frac{x - 1}{2} = \\frac{y - 2}{2};\\ z - 3 = 0$."
+    },
+    {
+      "qNo": 58,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Probability",
+      "questionText": "$15$ coupons are numbered $1, 2, 3, \\dots, 15$ respectively. $7$ coupons are selected at random one at a time with replacement. The probability that the largest number appearing on a selected coupon is $9$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\left(\\dfrac{9}{16}\\right)^6$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\left(\\dfrac{8}{15}\\right)^7$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\left(\\dfrac{3}{5}\\right)^7$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{9^7 - 8^7}{15^7}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.055,
+            "y": 0.212,
+            "w": 0.44,
+            "h": 0.175
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Total outcomes $= 15^7$. Favourable outcomes (all $7$ numbers $\\le 9$, minus those with all $7$ numbers $\\le 8$) $= 9^7 - 8^7$. Hence the required probability is $\\frac{9^7 - 8^7}{15^7}$."
+    },
+    {
+      "qNo": 59,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Integrals",
+      "questionText": "If $I_1 = \\int_e^{e^2} \\dfrac{dx}{\\ln x}$ and $I_2 = \\int_1^2 \\dfrac{e^x}{x}\\,dx$, then:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$I_1 = I_2$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2I_1 = I_2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$I_1 = 2I_2$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$2I_1 = 3I_2$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.055,
+            "y": 0.398,
+            "w": 0.44,
+            "h": 0.088
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "In $I_1$, substitute $\\ln x = t \\implies x = e^t,\\ dx = e^t\\,dt$. Limits $x = e \\to e^2$ become $t = 1 \\to 2$. Thus $I_1 = \\int_1^2 \\frac{e^t}{t}\\,dt = I_2$."
+    },
+    {
+      "qNo": 60,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Application of Integrals",
+      "questionText": "Area bounded by the curves $y = 2^x$, $y = 2x - x^2$, $x = 0$ and $x = 2$ is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{3}{\\log 2} - \\dfrac{4}{3}$ sq. units"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{3}{\\log 2} + \\dfrac{4}{3}$ sq. units"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$3\\log 2 + \\dfrac{4}{3}$ sq. units"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$3\\log 2 - \\dfrac{4}{3}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.055,
+            "y": 0.492,
+            "w": 0.44,
+            "h": 0.175
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "On $[0, 2]$, $2^x \\ge 1 \\ge 2x - x^2$, so the area is $\\int_0^2 (2^x - (2x - x^2))\\,dx = \\left[\\frac{2^x}{\\log 2} - x^2 + \\frac{x^3}{3}\\right]_0^2 = \\left(\\frac{4}{\\log 2} - 4 + \\frac{8}{3}\\right) - \\frac{1}{\\log 2} = \\frac{3}{\\log 2} - \\frac{4}{3}$ sq. units."
+    },
+    {
+      "qNo": 61,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Probability",
+      "questionText": "In a certain factory, machines $A$, $B$ and $C$ produce bolts. Of their production, machines $A$, $B$ and $C$ produce $2\\%$, $1\\%$ and $3\\%$ defective bolts respectively. Machine $A$ produces $35\\%$ of the total output of bolts, machine $B$ produces $25\\%$ and machine $C$ produces $40\\%$. A bolt is chosen at random from the factory's production and is found to be defective. The probability it was produced on machine $C$, is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{6}{11}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{23}{45}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{24}{43}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{3}{11}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.055,
+            "y": 0.678,
+            "w": 0.44,
+            "h": 0.238
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "By Bayes' theorem, $P(C \\mid D) = \\frac{P(C)P(D \\mid C)}{P(A)P(D \\mid A) + P(B)P(D \\mid B) + P(C)P(D \\mid C)} = \\frac{0.40 \\times 0.03}{0.35 \\times 0.02 + 0.25 \\times 0.01 + 0.40 \\times 0.03} = \\frac{120}{70 + 25 + 120} = \\frac{120}{215} = \\frac{24}{43}$."
+    },
+    {
+      "qNo": 62,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Differential Equations",
+      "questionText": "The solution of the differential equation $\\dfrac{dy}{dx} = (2x + y)^2$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{1}{2\\sqrt{2}}\\ln\\left|\\dfrac{2x + y - \\sqrt{2}}{2x + y + \\sqrt{2}}\\right| = x + c$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{1}{2\\sqrt{2}}\\ln\\left|\\dfrac{2x + y + \\sqrt{2}}{2x + y - \\sqrt{2}}\\right| = x + c$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{1}{\\sqrt{2}}\\tan^{-1}\\dfrac{(2x + y)}{\\sqrt{2}} = x + c$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\tan^{-1}\\dfrac{(2x + y)}{\\sqrt{2}} = x + c$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.072,
+            "w": 0.455,
+            "h": 0.212
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Put $t = 2x + y \\implies \\frac{dt}{dx} = 2 + \\frac{dy}{dx} = 2 + t^2$. Separating variables: $\\int \\frac{dt}{t^2 + (\\sqrt{2})^2} = \\int dx \\implies \\frac{1}{\\sqrt{2}}\\tan^{-1}\\left(\\frac{2x + y}{\\sqrt{2}}\\right) = x + c$."
+    },
+    {
+      "qNo": 63,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Differential Equations",
+      "questionText": "The solution of the differential equation $\\dfrac{d^3y}{dx^3} = 8\\dfrac{d^2y}{dx^2}$ satisfying $y(0) = \\dfrac{1}{8}$, $y_1(0) = 0$ and $y_2(0) = 1$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$32y = (e^{8x} - 8x) + 7$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$64y = (e^{8x} - 8x) + 7$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$48y = (e^{8x} - 8x) - 7$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$56y = (e^{8x} + 8x) + 7$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.285,
+            "w": 0.455,
+            "h": 0.132
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Integrating $\\frac{dy_2}{dx} = 8y_2$ with $y_2(0) = 1$ gives $y'' = e^{8x}$. Integrating again with $y'(0) = 0$: $y' = \\frac{e^{8x} - 1}{8}$. Integrating once more with $y(0) = \\frac{1}{8}$: $y = \\frac{e^{8x}}{64} - \\frac{x}{8} + c$, where $\\frac{1}{64} + c = \\frac{1}{8} \\implies c = \\frac{7}{64}$. Multiplying by $64$: $64y = (e^{8x} - 8x) + 7$."
+    },
+    {
+      "qNo": 64,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Vector Algebra",
+      "questionText": "**Statement-1:** If $I$ is incentre of $\\triangle ABC$, then $|\\overrightarrow{BC}|\\overrightarrow{IA} + |\\overrightarrow{CA}|\\overrightarrow{IB} + |\\overrightarrow{AB}|\\overrightarrow{IC} = \\vec{0}$.\n\n**Statement-2:** In a triangle, if position vectors of vertices are $\\vec{a}, \\vec{b}, \\vec{c}$, then position vector of centroid is $\\dfrac{\\vec{a} + \\vec{b} + \\vec{c}}{3}$.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Statement-1 is False, Statement-2 is False"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Statement-1 is True, Statement-2 is True"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Statement-1 is True, Statement-2 is False"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Statement-1 is False, Statement-2 is True"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.422,
+            "w": 0.455,
+            "h": 0.192
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "The position vector of incentre $I$ is $\\vec{r}_I = \\frac{a\\vec{r}_A + b\\vec{r}_B + c\\vec{r}_C}{a + b + c}$, which rearranges directly to $a(\\vec{r}_A - \\vec{r}_I) + b(\\vec{r}_B - \\vec{r}_I) + c(\\vec{r}_C - \\vec{r}_I) = \\vec{0}$ (Statement-1 is True). The centroid position vector is indeed $\\frac{\\vec{a} + \\vec{b} + \\vec{c}}{3}$ (Statement-2 is True)."
+    },
+    {
+      "qNo": 65,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Probability",
+      "questionText": "Of the three independent events $E_1, E_2$ and $E_3$, the probability that only $E_1$ occurs is $\\alpha$, only $E_2$ occurs is $\\beta$ and only $E_3$ occurs is $\\gamma$. Let the probability $p$ that none of events $E_1, E_2$ or $E_3$ occurs satisfy the equations $(\\alpha - 2\\beta)p = \\alpha\\beta$ and $(\\beta - 3\\gamma)p = 2\\beta\\gamma$. All the given probabilities are assumed to lie in the interval $(0, 1)$. Then $\\dfrac{\\text{Probability of occurrence of } E_1}{\\text{Probability of occurrence of } E_3} =$",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$4$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$5$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$6$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$7$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.618,
+            "w": 0.455,
+            "h": 0.205
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Let $x = P(E_1), y = P(E_2), z = P(E_3)$. Then $p = (1-x)(1-y)(1-z)$, $\\frac{\\alpha}{p} = \\frac{x}{1-x}$, $\\frac{\\beta}{p} = \\frac{y}{1-y}$, $\\frac{\\gamma}{p} = \\frac{z}{1-z}$. Dividing $(\\alpha - 2\\beta)p = \\alpha\\beta$ by $\\alpha\\beta$ gives $\\frac{p}{\\beta} - \\frac{2p}{\\alpha} = 1 \\implies \\frac{1-y}{y} - \\frac{2(1-x)}{x} = 1 \\implies \\frac{1}{y} = \\frac{2}{x}$. Similarly $(\\beta - 3\\gamma)p = 2\\beta\\gamma$ gives $\\frac{1}{z} = \\frac{3}{y}$. Combining gives $\\frac{1}{z} = \\frac{6}{x} \\implies \\frac{x}{z} = 6$."
+    },
+    {
+      "qNo": 66,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Differential Equations",
+      "questionText": "The solution of the differential equation $\\left(x\\sin\\dfrac{y}{x}\\right)dy = \\left(y\\sin\\dfrac{y}{x} - 2x\\right)dx$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\sin\\left(\\dfrac{y}{x}\\right) = 2\\ln|x| + c$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\cos\\left(\\dfrac{y}{x}\\right) = \\ln|x| + c$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\sin\\left(\\dfrac{y}{x}\\right) = \\ln|x| + c$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\cos\\left(\\dfrac{y}{x}\\right) = 2\\ln|x| + c$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.825,
+            "w": 0.455,
+            "h": 0.095
+          }
+        },
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.045,
+            "y": 0.068,
+            "w": 0.255,
+            "h": 0.115
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Put $y = vx \\implies dy = v\\,dx + x\\,dv$. Substituting into $x\\sin v(v\\,dx + x\\,dv) = (vx\\sin v - 2x)dx$ simplifies to $x^2\\sin v\\,dv = -2x\\,dx \\implies \\sin v\\,dv = -\\frac{2}{x}\\,dx$. Integrating gives $-\\cos v = -2\\ln|x| - c \\implies \\cos\\left(\\frac{y}{x}\\right) = 2\\ln|x| + c$."
+    },
+    {
+      "qNo": 67,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Integrals",
+      "questionText": "If $0 < x < \\pi$, then $\\int \\dfrac{dx}{\\sqrt{\\sin^3 x \\sin(x - \\alpha)}}$ is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\sqrt{\\cos\\alpha + \\sin\\alpha\\cot x} + c$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2\\csc\\alpha\\sqrt{\\cos\\alpha - \\sin\\alpha\\cot x} + c$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$-2\\csc\\alpha\\sqrt{\\cos\\alpha + \\sin\\alpha\\cot x} + c$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "None of these"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.008,
+            "y": 0.18,
+            "w": 0.455,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Factor $\\sin^4 x$ inside the radical: $\\int \\frac{\\csc^2 x\\,dx}{\\sqrt{\\cos\\alpha - \\sin\\alpha\\cot x}}$. Let $u = \\cos\\alpha - \\sin\\alpha\\cot x \\implies du = \\sin\\alpha\\csc^2 x\\,dx$. Then the integral becomes $\\frac{1}{\\sin\\alpha}\\int \\frac{du}{\\sqrt{u}} = 2\\csc\\alpha\\sqrt{\\cos\\alpha - \\sin\\alpha\\cot x} + c$."
+    },
+    {
+      "qNo": 68,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Integrals",
+      "questionText": "If $I_n = \\int (\\ln x)^n\\,dx$, then $I_5 + 5I_4$ is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{(\\ln x)^5}{x} + C$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$x(\\ln x)^2 + C$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$x(\\ln x)^5 + C$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$x(\\ln x)^4 + C$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.008,
+            "y": 0.308,
+            "w": 0.455,
+            "h": 0.1
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Integrating $I_5 = \\int (\\ln x)^5 \\cdot 1\\,dx$ by parts: $I_5 = x(\\ln x)^5 - \\int x \\cdot \\frac{5(\\ln x)^4}{x}\\,dx = x(\\ln x)^5 - 5I_4 + C$. Hence $I_5 + 5I_4 = x(\\ln x)^5 + C$."
+    },
+    {
+      "qNo": 69,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Integrals",
+      "questionText": "$\\lim_{h \\to 0} \\dfrac{\\int_a^{x+h} \\ln^2 t\\,dt - \\int_a^x \\ln^2 t\\,dt}{h}$ equals to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$0$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\ln^2 x$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{2\\ln x}{x}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "does not exist"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.008,
+            "y": 0.415,
+            "w": 0.455,
+            "h": 0.11
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Let $F(x) = \\int_a^x \\ln^2 t\\,dt$. The given limit is simply the definition of the derivative $F'(x)$. By the Fundamental Theorem of Calculus, $F'(x) = \\ln^2 x$."
+    },
+    {
+      "qNo": 70,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Three Dimensional Geometry",
+      "questionText": "From a point $P(\\lambda, \\lambda, \\lambda)$, perpendiculars $PQ$ and $PR$ are drawn respectively on the lines $y = x,\\ z = 1$ and $y = -x,\\ z = -1$. If $P$ is such that $\\angle QPR$ is a right angle, then the possible value of $\\lambda$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\sqrt{2}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$1$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$-1$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$-\\sqrt{2}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.008,
+            "y": 0.525,
+            "w": 0.455,
+            "h": 0.11
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "For $L_1: (t, t, 1)$, foot $Q$ satisfies $(t - \\lambda) + (t - \\lambda) = 0 \\implies t = \\lambda$, so $Q = (\\lambda, \\lambda, 1)$ and $\\overrightarrow{PQ} = (0, 0, 1 - \\lambda)$. For $L_2: (s, -s, -1)$, foot $R$ satisfies $(s - \\lambda) - (-s - \\lambda) = 0 \\implies s = 0$, so $R = (0, 0, -1)$ and $\\overrightarrow{PR} = (-\\lambda, -\\lambda, -1 - \\lambda)$. Since $\\overrightarrow{PQ} \\perp \\overrightarrow{PR}$, $(1 - \\lambda)(-1 - \\lambda) = 0 \\implies \\lambda = \\pm 1$. At $\\lambda = 1$, $P$ lies on $L_1$ ($Q = P$, degenerate); hence $\\lambda = -1$."
+    },
+    {
+      "qNo": 71,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Vector Algebra",
+      "questionText": "Let $A, B, C$ be the vertices of a triangle whose position vectors are, respectively, $\\vec{a}, \\vec{b}$ and $\\vec{c}$. $M$ is the midpoint of the side $AB$. If $T$ is a point on the segment $MC$ whose position vector is $\\dfrac{\\vec{a} + \\vec{b} + \\vec{c}}{3}$, then if the ratio $CT : TM = \\lambda : 1$, then $\\lambda$ is equal to ______.",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.495,
+            "y": 0.072,
+            "w": 0.46,
+            "h": 0.135
+          }
+        }
+      ],
+      "correctInteger": 2,
+      "solution": "The point $T$ with position vector $\\frac{\\vec{a} + \\vec{b} + \\vec{c}}{3}$ is the centroid of $\\triangle ABC$, which divides the median $CM$ internally in the ratio $CT : TM = 2 : 1$. Thus $\\lambda = 2$."
+    },
+    {
+      "qNo": 72,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Probability",
+      "questionText": "A fair coin is tossed $n$ times. Let $X$ denote the number of heads appeared. If $P(X = 4)$, $P(X = 5)$ and $P(X = 6)$ are in AP, then the smallest value of $n$ is ______.",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.495,
+            "y": 0.212,
+            "w": 0.46,
+            "h": 0.088
+          }
+        }
+      ],
+      "correctInteger": 7,
+      "solution": "Since $P(X = r) = \\binom{n}{r}\\frac{1}{2^n}$, the AP condition gives $2\\binom{n}{5} = \\binom{n}{4} + \\binom{n}{6}$. Dividing by $\\binom{n}{5}$: $2 = \\frac{5}{n - 4} + \\frac{n - 5}{6} \\implies 12(n - 4) = 30 + (n - 5)(n - 4) \\implies n^2 - 21n + 98 = 0 \\implies (n - 7)(n - 14) = 0$. The smallest value is $n = 7$."
+    },
+    {
+      "qNo": 73,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Integrals",
+      "questionText": "The equation of a curve is given by $y = f(x)$, where $f'(x)$ is a continuous function. The tangents at points $(1, f(1))$, $(2, f(2))$ and $(3, f(3))$ make angles $\\dfrac{\\pi}{6}$, $\\dfrac{\\pi}{3}$ and $\\dfrac{\\pi}{4}$ respectively with the positive $x$-axis. If $\\int_2^3 f'(x)f''(x)\\,dx + \\int_1^3 f''(x)\\,dx$ is equal to $-\\dfrac{k}{\\sqrt{3}}$, then the value of $k$ is ______.",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.495,
+            "y": 0.305,
+            "w": 0.46,
+            "h": 0.165
+          }
+        }
+      ],
+      "correctInteger": 1,
+      "solution": "We have $f'(1) = \\tan\\frac{\\pi}{6} = \\frac{1}{\\sqrt{3}}$, $f'(2) = \\tan\\frac{\\pi}{3} = \\sqrt{3}$, $f'(3) = \\tan\\frac{\\pi}{4} = 1$. Evaluating the integrals: $\\left[\\frac{(f'(x))^2}{2}\\right]_2^3 + [f'(x)]_1^3 = \\frac{1^2 - (\\sqrt{3})^2}{2} + \\left(1 - \\frac{1}{\\sqrt{3}}\\right) = -1 + 1 - \\frac{1}{\\sqrt{3}} = -\\frac{1}{\\sqrt{3}}$. Hence $k = 1$."
+    },
+    {
+      "qNo": 74,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Application of Integrals",
+      "questionText": "Let $f(x) = \\min\\{x^2 + 1,\\ x + 1\\}$ for $0 \\le x \\le 2$. If $A$ is the area bounded by $y = f(x)$, the $x$-axis in the interval $[0, 2]$, then the integral part of $A$ is ______.",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.495,
+            "y": 0.47,
+            "w": 0.46,
+            "h": 0.082
+          }
+        }
+      ],
+      "correctInteger": 3,
+      "solution": "For $x \\in [0, 1]$, $x^2 + 1 \\le x + 1$; for $x \\in [1, 2]$, $x + 1 \\le x^2 + 1$. Thus $A = \\int_0^1 (x^2 + 1)\\,dx + \\int_1^2 (x + 1)\\,dx = \\left[\\frac{x^3}{3} + x\\right]_0^1 + \\left[\\frac{x^2}{2} + x\\right]_1^2 = \\frac{4}{3} + \\frac{5}{2} = \\frac{23}{6} = 3.833\\dots$, whose integral part is $3$."
+    },
+    {
+      "qNo": 75,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Three Dimensional Geometry",
+      "questionText": "Let $A \\equiv (1, 2, 3)$, $B \\equiv (\\alpha, 4, 6)$ and $C \\equiv (1, 2, \\beta)$ are three position vectors of $\\triangle ABC$. If median $AD$ is equally inclined with positive $x, y$ and $z$ axes, then the value of $\\alpha + \\beta$ is equal to ______.",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.495,
+            "y": 0.555,
+            "w": 0.46,
+            "h": 0.08
+          }
+        }
+      ],
+      "correctInteger": 5,
+      "solution": "Midpoint of $BC$ is $D\\left(\\frac{\\alpha + 1}{2},\\ 3,\\ \\frac{6 + \\beta}{2}\\right)$. Direction ratios of median $\\overrightarrow{AD}$ are $\\left(\\frac{\\alpha - 1}{2},\\ 1,\\ \\frac{\\beta}{2}\\right)$. Since $AD$ is equally inclined with the positive $x, y, z$ axes, all three direction ratios are equal and positive: $\\frac{\\alpha - 1}{2} = 1 = \\frac{\\beta}{2} \\implies \\alpha = 3$ and $\\beta = 2$. Hence $\\alpha + \\beta = 5$."
+    }
+  ]
+}

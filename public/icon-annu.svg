@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgA" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="orbitA" x1="92" y1="340" x2="416" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bgA)"/>
+  <path d="M126 322C94 282 142 214 234 176C326 138 408 156 410 202" stroke="url(#orbitA)" stroke-width="18" stroke-linecap="round" opacity="0.9"/>
+  <path d="M294 128V298C294 344 260 378 214 378C178 378 150 356 142 326" stroke="#ffffff" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M410 202C412 248 352 314 260 348C194 372 138 354 126 322" stroke="url(#orbitA)" stroke-width="18" stroke-linecap="round"/>
+  <rect x="148" y="130" width="90" height="48" rx="16" fill="#134e4a" stroke="#fde68a" stroke-width="6"/>
+  <text x="193" y="164" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="800">A27</text>
+</svg>

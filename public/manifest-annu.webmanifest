@@ -1,0 +1,32 @@
+{
+  "id": "/?app=annu",
+  "name": "JEE STUDY 2027 · Annu",
+  "short_name": "JEE Annu",
+  "description": "Annu's dedicated JEE Main & Advanced 2027 standalone workspace with live sync, timer, and notifications.",
+  "theme_color": "#0f766e",
+  "background_color": "#f0fdf9",
+  "display": "standalone",
+  "orientation": "any",
+  "start_url": "/?app=annu",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/pwa-annu-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-annu-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-annu-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

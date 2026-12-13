@@ -1,0 +1,1133 @@
+# MASTER BUILD PROMPT — JEE STUDY 2027
+
+## 1. YOUR ROLE
+
+Act as a senior full-stack application architect, UI/UX designer, Flutter/React engineer, database architect, security engineer and QA engineer.
+
+Your task is to design and build a complete, functional, production-ready JEE preparation application named **JEE STUDY 2027**.
+
+Do not create only a landing page, static prototype, dashboard mockup or non-functional demonstration.
+
+Build a complete application with working navigation, functional buttons, forms, data persistence, authentication, timers, question interfaces, results, analytics, file management, synchronisation and settings.
+
+The application must be suitable for two students, Riman and Annu, preparing for JEE Main and JEE Advanced 2027.
+
+The application must work across four authorised devices:
+- Riman's Android phone.
+- Riman's laptop.
+- Annu's Android phone.
+- Annu's laptop.
+
+All four devices must connect to the same backend while maintaining correct private and shared data permissions.
+
+## 2. CORE PRODUCT IDENTITY
+
+**Application name:** JEE STUDY 2027
+
+**Purpose:** A complete two-student JEE preparation, study tracking, practice, examination, revision, resource sharing and study-partner application.
+
+**Examination targets:**
+- JEE Main 2027.
+- JEE Advanced 2027.
+- Target: 99+ percentile in JEE Main.
+- Target: a top rank in JEE Advanced.
+
+**Students:** Riman and Annu.
+
+**Time zone:** Asia/Kolkata (IST).
+
+**Currency:** INR where financial or storage-related values are displayed.
+
+**Language:** English initially, with architecture that allows additional languages later.
+
+**Design direction:** Preserve and modernise the uploaded original JEE STUDY reference screenshots. Do not arbitrarily redesign the entire application or remove original features.
+
+## 3. REFERENCE FILES — FOLLOW THEM CAREFULLY
+
+I will upload these source files:
+
+1. `JEE STUDY(1).pdf` — original 55-page application design reference.
+2. `JEE_STUDY_2027_Visual_Screen_Specification.pdf` — visual reference containing the original screens in order.
+3. `Practice_Without_Last_Pages.zip` — source practice question PDFs.
+4. `Answer_Practice_Last_Pages.zip` — corresponding answer/practice source PDFs.
+
+Inspect the uploaded material before implementing the relevant screens or question banks.
+
+For the visual design:
+- Examine all 55 original reference pages.
+- Preserve the original navigation, screen structure, labels, modules and important design elements.
+- Modernise spacing, typography, responsiveness, accessibility and consistency.
+- Do not omit original functionality simply because a screen is difficult to implement.
+
+For question-bank content:
+- Inspect every PDF and its chapter organisation.
+- Preserve the original question wording, options, diagrams, numbering and question types.
+- Identify single-choice, multiple-choice and integer-type questions separately.
+- Preserve the distinction between JEE Replica sheets and PYQ Practice Sheets.
+- Do not invent missing questions, options, solutions or answer keys.
+- Mark unclear or unreadable content as requiring verification.
+- Maintain source PDF, page number, chapter and question number wherever possible.
+- Do not label replica content as official JEE papers.
+
+If a source file is missing or unreadable, report exactly what is missing. Do not pretend that it was inspected.
+
+## 4. APPLICATION MODULES
+
+Create these ten main sections:
+
+1. Login
+2. Dashboard
+3. Timer
+4. Syllabus
+5. PYQ Tracker
+6. Practice
+7. Mock Test
+8. Shared Library
+9. Together
+10. Settings
+
+Every section must have functional navigation and a consistent application layout.
+
+Use a responsive sidebar or navigation drawer on larger screens and a suitable mobile navigation system on phones.
+
+Provide loading, empty, error, offline and success states.
+
+## 5. LOGIN AND ACCOUNT SYSTEM
+
+Build a private login system for two individual students.
+
+Requirements:
+- Separate Riman and Annu profiles.
+- Email/password login.
+- Secure password recovery.
+- Remember this device.
+- Persistent login sessions.
+- Device naming.
+- Device approval and revocation.
+- Maximum two authorised devices per student.
+- Maximum four authorised devices in the complete system.
+- Session management.
+- Sign out.
+- Account recovery.
+
+A student's private data must never become visible to the other student unless explicitly shared.
+
+Use secure authentication. Never store plaintext passwords.
+
+Do not hardcode passwords, recovery secrets or administrator credentials.
+
+## 6. DASHBOARD
+
+Create a complete preparation dashboard.
+
+Include:
+
+### Main header
+- Application name.
+- Student profile.
+- Study Buddy status.
+- Current date.
+- Countdown to JEE Main.
+- Countdown to JEE Advanced.
+- Cloud sync status.
+
+### Preparation overview
+- Overall preparation progress.
+- Syllabus completion.
+- Study time.
+- Current streak.
+- Daily goal progress.
+- Weekly goal progress.
+- Preparation readiness score.
+
+### Preparation readiness formula
+
+Calculate readiness using:
+
+- Syllabus mastery: 40%.
+- PYQ accuracy: 25%.
+- Five-cycle revisions: 20%.
+- Mock test average: 15%.
+
+Show the individual component scores and the overall calculated score.
+
+Do not display misleading readiness values when there is insufficient data.
+
+### Subject cards
+
+Display five subjects:
+
+- Physics — 31 chapters.
+- Mathematics — 30 chapters.
+- IOC — 7 chapters.
+- OC — 9 chapters.
+- PC — 9 chapters.
+
+Total: 86 chapters.
+
+### Additional dashboard components
+- Today's study target.
+- Daily checklist.
+- Weekly study chart.
+- Monthly study chart.
+- Recent activity.
+- Weak chapters.
+- Revision due.
+- Upcoming mock tests.
+- Recent practice results.
+- Study calendar.
+- Focus score.
+- Goal prediction.
+- Daily and monthly records.
+- Study Buddy comparison.
+- Weekly Royal Trophy.
+- Shared dream/target banner.
+- Quote exchange.
+- CSV export.
+- Monthly archives.
+
+A study streak requires at least one hour of recorded study in a day.
+
+Provide a weekly study planner and configurable daily reminders.
+
+## 7. TIMER
+
+Build three timer modes:
+
+1. Pomodoro.
+2. Stopwatch.
+3. Countdown.
+
+Allow users to select:
+- Subject.
+- Chapter.
+- Activity category.
+- Duration.
+- Preset.
+- Custom duration.
+
+Activity categories:
+- Lecture.
+- Theory.
+- Practice.
+- PYQ.
+- Revision.
+- Mock Review.
+
+Features:
+- Start.
+- Pause.
+- Resume.
+- Stop.
+- Reset.
+- Save session.
+- Manual study-time logging.
+- Sound.
+- Ringtone.
+- Voice notification.
+- Vibration where supported.
+- Daily study goal.
+- Weekly history.
+- Subject breakdown.
+- Activity breakdown.
+- Session timestamps.
+- Study Buddy live timer.
+
+Timer reliability:
+- Calculate elapsed time from timestamps rather than relying on a continuously running background counter.
+- Recover an active session after a refresh or crash.
+- Prevent duplicate session records.
+- Handle offline usage.
+- Sync meaningful timer events instead of sending a server update every second.
+
+## 8. SYLLABUS
+
+Create a syllabus system containing exactly 86 chapters organised as:
+
+- Physics: 31.
+- Mathematics: 30.
+- IOC: 7.
+- OC: 9.
+- PC: 9.
+
+Use the actual chapter names from the uploaded source reference wherever provided. Do not invent a different chapter structure.
+
+Each chapter must support:
+
+- Chapter completion.
+- Main priority.
+- Advanced priority.
+- Lecture tracking.
+- Theory tracking.
+- Notes.
+- DPP tracking.
+- JEE Main PYQs.
+- JEE Advanced PYQs.
+- Subtopics.
+- Five revision cycles.
+- Revision dates.
+- Revision time.
+- Confidence rating.
+- Mistake records.
+- Chapter mock results.
+- Starred chapters.
+- Personal notes.
+
+Create a chapter detail screen.
+
+Track five revision cycles separately. Show completed, pending and overdue revisions.
+
+Integrate revision reminders with the Dashboard and weekly planner.
+
+## 9. PYQ TRACKER
+
+Create a year-wise PYQ tracking system for the years 1979–2026.
+
+Separate:
+- JEE Main.
+- JEE Advanced.
+
+Organise records by:
+- Year.
+- Examination.
+- Paper.
+- Shift where applicable.
+- Subject.
+- Chapter.
+- Question.
+- Attempt date.
+
+Attempt statuses:
+- Correct.
+- Incorrect.
+- Skipped.
+- Marked for Review.
+- Not Attempted.
+
+Features:
+- Chapter-wise attempt tracking.
+- Accuracy.
+- Correct/wrong/skipped counts.
+- Attempt history.
+- Chapter analytics.
+- Wrong-question notebook.
+- Retry.
+- Bookmarks.
+- Repeated mistake detection.
+- Performance trends.
+- CSV export.
+- Chapter mock result history.
+
+Do not fabricate historical papers or imply that a question was attempted when it was not.
+
+## 10. PRACTICE — TWO SEPARATE PRACTICE SYSTEMS
+
+This section is extremely important.
+
+Inside Practice, maintain two independent systems:
+
+### A. JEE Replica Practice Sheets
+
+These are replica practice papers.
+
+They are not automatically official previous-year JEE papers.
+
+### B. PYQ Practice Sheets
+
+These are practice sheets containing previous-year questions organised as sheets.
+
+Keep their identity and source records separate from JEE Replica sheets.
+
+Both systems must support:
+- Physics.
+- Mathematics.
+- IOC.
+- OC.
+- PC.
+
+### Question formats
+
+Implement three distinct question types:
+
+**Single Choice**
+- One correct option.
+- Radio-button selection.
+- Prevent multiple selections.
+
+**Multiple Choice**
+- Multiple correct options.
+- Checkbox selection.
+- Allow multiple selections.
+- Evaluate the complete response according to the configured answer key and marking rules.
+
+**Integer Type**
+- Numeric answer input.
+- Appropriate integer validation.
+- Support the answer format specified by the source.
+
+### Practice examination interface
+
+Build a proper CBT-style question screen with:
+
+- Question number.
+- Question text.
+- Image/diagram support.
+- Options or integer input.
+- Question palette.
+- Previous question.
+- Next question.
+- Save and Next.
+- Mark for Review.
+- Clear Response.
+- Save and Exit.
+- Submit Test.
+- Remaining time.
+- Answered count.
+- Unanswered count.
+- Marked for Review count.
+
+Use configurable marking schemes. Do not assume every sheet has identical marking rules.
+
+### Results
+
+Show:
+- Total marks.
+- Correct answers.
+- Incorrect answers.
+- Unattempted questions.
+- Accuracy.
+- Subject-wise performance.
+- Question-wise answer review.
+- Correct answer, when verified.
+- Time spent.
+- Attempt history.
+- Mistake notebook.
+
+If an answer key is missing or uncertain, show it as unverified rather than inventing the answer.
+
+Keep Practice separate from the Mock Test module.
+
+## 11. MOCK TEST — ACTUAL JEE FULL-PAPER EXAMINATIONS
+
+Mock Test is not the same as Practice.
+
+This section is exclusively for actual JEE Main and JEE Advanced previous-year full-paper mock examinations.
+
+Create the following screens:
+
+### Mock Test dashboard
+- Year-Wise Paper.
+- Full Mock History.
+- Comparison: Own vs Study Buddy.
+- Average score.
+- Best score.
+- Accuracy.
+
+### Year-wise paper selection
+
+Allow filtering by:
+- JEE Main or JEE Advanced.
+- Year.
+- Paper.
+- Shift, where applicable.
+- Attempt status.
+
+Only show papers that have actually been imported and verified.
+
+Do not generate imaginary papers or fabricate official questions.
+
+### Full examination interface
+
+Implement:
+- Full-screen CBT-style examination.
+- Examination instructions.
+- Original question ordering.
+- Subject navigation.
+- Question palette.
+- Mark for Review.
+- Save and Next.
+- Clear Response.
+- Previous/Next.
+- Countdown timer.
+- Paper-specific marking rules.
+- Final submission.
+- Submission confirmation.
+
+Respect the actual paper's question format and marking scheme. Do not impose a single marking rule on every year.
+
+### Manual mock entry
+
+Allow manual recording of an examination:
+
+- Test name.
+- Exam type.
+- Date.
+- Correct answers.
+- Wrong answers.
+- Skipped answers.
+- Positive marks.
+- Negative marks.
+- Maximum marks.
+- Time taken.
+- Optional NTA percentile.
+
+Score formula:
+
+Score = (Correct × Positive Marks) − (Wrong × Negative Marks).
+
+Clearly distinguish imported-paper attempts from manually entered results.
+
+### Mock analytics
+
+Show:
+- Total score.
+- Percentage.
+- Accuracy.
+- Subject-wise score.
+- Subject-wise accuracy.
+- Time analysis.
+- Average score.
+- Best score.
+- Score trends.
+- Mistake categories.
+- Previous attempts.
+- Retry as a new attempt.
+
+### Mistake notebook
+
+Mistake categories:
+- Conceptual.
+- Calculation.
+- Formula forgotten.
+- Silly mistake.
+- Time management.
+- Misread question.
+- Guessing.
+
+Allow a prevention note for every recorded mistake.
+
+### Study Buddy comparison
+
+Allow students to compare:
+- Number of attempts.
+- Average score.
+- Average percentage.
+- Best score.
+- JEE Main average.
+- JEE Advanced average.
+
+Students must control whether their results are shared.
+
+## 12. SHARED LIBRARY
+
+Build a shared resource library.
+
+Tabs:
+- All.
+- Notes.
+- Files.
+- Links.
+- Pinned.
+
+Filters:
+- Physics.
+- Mathematics.
+- IOC.
+- OC.
+- PC.
+- General.
+
+Additional features:
+- Search.
+- Refresh.
+- Add Note.
+- Upload PDF/Book.
+- Add Link.
+- Show Archived.
+- Scope filter.
+- Uploaded By filter.
+- Grid/List view.
+
+### Add Note
+
+Fields:
+- Title.
+- Subject.
+- Chapter.
+- Content.
+- Tags.
+- Visibility.
+- Pin.
+
+Support rich text:
+- Bold.
+- Italic.
+- Headings.
+- Lists.
+- Mathematical formulas.
+
+Autosave notes.
+
+### Upload Files
+
+Support PDF and other approved study documents.
+
+Fields:
+- Title.
+- Subject.
+- Chapter.
+- Description.
+- Tags.
+- Visibility.
+- Pin.
+
+Display:
+- Upload progress.
+- File size.
+- Uploader.
+- Upload date.
+- Open.
+- Download.
+- Rename.
+- Archive.
+
+Support resumable uploads, retry and duplicate warnings.
+
+The original reference displays a 500 MB per-file limit. Treat this as a configurable per-file limit, subject to the actual storage provider's limits and project quota.
+
+### PDF reader
+
+Support:
+- Zoom.
+- Page navigation.
+- Full screen.
+- Text search when available.
+- Download.
+- Last-opened page.
+- Bookmarks.
+- Personal notes.
+
+### Add Link
+
+Fields:
+- Title.
+- URL.
+- Subject.
+- Chapter.
+- Description.
+- Tags.
+- Visibility.
+
+Also implement:
+- Pinned resources.
+- Archived resources.
+- Recently opened.
+- Recently uploaded.
+- Favourites.
+- Bookmarks.
+- Version history.
+- Storage meter.
+
+Private notes and files must remain private unless explicitly shared.
+
+## 13. TOGETHER — STUDY PARTNER SYSTEM
+
+Create a private communication and study-partner section.
+
+### Private PIN
+
+- Four-digit numeric PIN.
+- Numeric keypad.
+- Separate PIN for each student.
+- Forgot PIN recovery through account password.
+- Secure PIN verification.
+- Failed-attempt protection.
+- Lockout after repeated incorrect attempts.
+
+Never store a PIN in plaintext.
+
+### Private chat
+
+Support:
+- Text messages.
+- PDFs.
+- Images.
+- Documents.
+- Links.
+- Timestamps.
+- Delivery status.
+- Reply.
+- Search.
+- Pin.
+- Save Message.
+- Edit.
+- Delete for me.
+- Delete for everyone.
+
+Message actions:
+- Reply.
+- Copy.
+- Pin.
+- Save Message.
+- Edit.
+- Delete for me.
+- Delete for everyone.
+
+Provide clear deletion rules and confirmation.
+
+Search by:
+- Words.
+- Date.
+- Sender.
+- Saved messages.
+- Pinned messages.
+
+### Study Buddy profile
+
+Display:
+- Name.
+- Online/offline status.
+- Today's study time.
+- Total study time.
+- Daily goal.
+- Language.
+- Shared target campus.
+- JEE target.
+
+Allow editing of shared target information.
+
+### Study partnership
+
+Include:
+- Shared daily goal.
+- Shared weekly goal.
+- Combined study time.
+- Individual study time.
+- Streak comparison.
+- Progress.
+- Milestones.
+- Study achievements.
+
+Integrate with Timer and Dashboard.
+
+### Together settings
+
+- Lock Together.
+- Change/recover PIN.
+- Hide notification previews.
+- Biometric quick unlock where supported.
+- Lock Together Now.
+- Mute notifications.
+- Attachment permissions.
+- Wallpaper.
+- Random Gallery.
+- Clear History.
+
+Clearly distinguish hiding a message locally from deleting it for everyone.
+
+Support offline message queues and later synchronisation.
+
+## 14. SETTINGS
+
+Create the complete settings section.
+
+### Profile preferences
+- Profile picture.
+- Display name.
+- Buddy name.
+- Language.
+- Exam target.
+- Preparation level.
+- Daily goal.
+- Weekly goal.
+- Default timer duration.
+
+### Account security
+- Update password.
+- Recovery tools.
+- Recovery key.
+- Buddy code.
+- Session management.
+- Sign out.
+
+### Theme and visual comfort
+- Light mode.
+- Dark mode.
+- Eye Comfort mode.
+- Warmth.
+- Dimming overlay.
+- Large text.
+- High contrast focus outlines.
+- Reduced motion.
+
+### Connected devices
+
+Display:
+- Device name.
+- Device type.
+- Last active time.
+- Last sync.
+- Connection status.
+
+Allow:
+- Remove device.
+- Revoke session.
+- Add device.
+- Replace device.
+
+Enforce the maximum two authorised devices per student.
+
+### Notifications
+
+Provide separate controls for:
+- Study reminders.
+- Timer completion.
+- Daily goal.
+- Revision reminders.
+- Library notifications.
+- Together messages.
+- Mock reminders.
+- Browser/app alerts.
+
+### Storage and backups
+
+Include:
+- JSON export.
+- CSV export.
+- Encrypted backup export.
+- Restore preview.
+- Select backup file.
+- Local study bucket reset.
+- Delete account.
+- Sign out.
+
+Use SHA-256 only as an integrity verification hash, not as encryption.
+
+Never delete data without explicit confirmation and an appropriate recovery process.
+
+### Architecture readiness
+
+Display actual status for:
+- Authentication.
+- Sessions.
+- Local storage.
+- Realtime.
+- PIN protection.
+- PDF/audio storage.
+- Security.
+- Data isolation.
+- Notifications.
+
+Show actual status, last checked time and errors. Never display a false green success indicator.
+
+### Daily security and maintenance
+
+Provide a configurable daily maintenance process, with 4:00 AM IST as the default schedule where supported.
+
+Check:
+- Data integrity.
+- Storage consistency.
+- Failed uploads.
+- Orphaned files.
+- Backup verification.
+- Sync health.
+- Security updates.
+- Archives.
+
+Never automatically delete or rewrite user data without a recoverable process and audit record.
+
+## 15. DATABASE AND BACKEND
+
+Build a real persistent backend.
+
+Preferred backend for this Google-based project:
+
+- Firebase Authentication.
+- Cloud Firestore.
+- Firebase Storage.
+- Cloud Functions or an appropriate trusted server-side environment.
+- Firebase Security Rules.
+- Firebase App Check where supported.
+
+If the environment already contains a configured backend, inspect it and reuse it instead of creating a conflicting second backend.
+
+Create a well-organised data model for:
+
+- Users.
+- Student profiles.
+- Authorised devices.
+- Sessions.
+- Study records.
+- Timer sessions.
+- Subjects.
+- Chapters.
+- Syllabus progress.
+- Revision records.
+- PYQ attempts.
+- Question banks.
+- Question sources.
+- Practice sheets.
+- Practice attempts.
+- Mock papers.
+- Mock attempts.
+- Results.
+- Mistakes.
+- Library notes.
+- Library files.
+- Library links.
+- Messages.
+- Message attachments.
+- PIN verification records.
+- Notifications.
+- Backups.
+- Audit events.
+
+Every record must include appropriate ownership, timestamps and sharing permissions.
+
+Use server-enforced access control. Hiding a button in the frontend is not sufficient security.
+
+## 16. FOUR-DEVICE SYNCHRONISATION
+
+This is a mandatory feature.
+
+All four authorised devices must connect to the same backend.
+
+Requirements:
+- Realtime sync when online.
+- Offline reading where possible.
+- Offline write queue.
+- Automatic sync after reconnection.
+- Sync status indicator.
+- Retry failed operations.
+- Prevent duplicate records.
+- Conflict detection.
+- Conflict resolution.
+- Server timestamps.
+- Safe session recovery.
+
+Maintain separate private records for Riman and Annu.
+
+Shared records must be explicitly marked as shared.
+
+Do not overwrite newer data with older offline data.
+
+Use stable record IDs and idempotent writes.
+
+## 17. TECHNICAL IMPLEMENTATION
+
+Choose a maintainable architecture compatible with Google AI Studio's application-building environment.
+
+Preferred web application stack:
+- React.
+- TypeScript.
+- Responsive CSS or a consistent component framework.
+- Firebase client SDK.
+- Modular components.
+- Centralised data services.
+- Strong type definitions.
+- Reusable forms.
+- Error boundaries.
+- Automated tests.
+
+If native Android functionality is required, structure the project so an Android application can later use the same backend and data model.
+
+The laptop experience must support responsive layouts and installability as a Progressive Web App where supported.
+
+Do not place secret keys or privileged credentials in frontend code.
+
+Use environment variables and secure server-side configuration.
+
+Do not expose Firebase Admin credentials or service-account private keys to the browser.
+
+## 18. UI/UX QUALITY REQUIREMENTS
+
+The application must feel like a polished, professional JEE preparation product.
+
+Requirements:
+- Preserve the visual identity of the reference screenshots.
+- Consistent colours, spacing and typography.
+- Clear information hierarchy.
+- Responsive layouts.
+- Readable question text.
+- Proper mathematical notation.
+- Clear question palettes.
+- Accessible contrast.
+- Keyboard navigation.
+- Touch-friendly controls.
+- Loading skeletons.
+- Empty states.
+- Error states.
+- Success feedback.
+- Confirmation before destructive actions.
+
+All buttons must work.
+
+All forms must validate input.
+
+All navigation items must open the correct screens.
+
+Do not use placeholder buttons that do nothing.
+
+Do not use fake data as if it were real student progress.
+
+If sample data is necessary for development, label it clearly as DEMO DATA.
+
+## 19. PRIVACY AND SECURITY
+
+Implement:
+- Separate authentication.
+- User-specific access control.
+- Server-side permissions.
+- Secure password handling.
+- Secure PIN verification.
+- Device limits.
+- Session revocation.
+- File access control.
+- Private and shared visibility.
+- Input validation.
+- Upload validation.
+- Audit logging for important actions.
+- Backup and recovery.
+
+Never expose one student's private notes, messages, attempts or personal study records to the other student.
+
+Never expose backend administrative credentials in frontend code.
+
+## 20. TESTING AND ACCEPTANCE CRITERIA
+
+Do not declare the app complete just because the preview loads.
+
+Test the following:
+
+1. Riman can sign in.
+2. Annu can sign in independently.
+3. Both students can use their two authorised devices.
+4. A fifth device is rejected or requires an authorised replacement.
+5. Private data remains private.
+6. Explicitly shared data appears for the other student.
+7. Timer records persist after refresh.
+8. Offline timer records sync correctly.
+9. Syllabus progress persists.
+10. Revision reminders work.
+11. Single-choice questions work.
+12. Multiple-choice questions work.
+13. Integer questions work.
+14. Question palette navigation works.
+15. Review and clear response work.
+16. Practice submission and results work.
+17. Actual imported mock papers can be attempted.
+18. Mock marking schemes are paper-specific.
+19. Manual mock records calculate scores correctly.
+20. Mistake records persist.
+21. Library uploads and downloads work.
+22. PDF reader functions work.
+23. Together messages sync.
+24. PIN protection works.
+25. Device revocation works.
+26. Backup export and restore are tested.
+27. The app works at mobile and laptop screen sizes.
+28. Failed network operations recover safely.
+
+Provide a test report showing:
+- Passed.
+- Failed.
+- Not tested.
+- Known limitations.
+- Required configuration.
+
+Never claim a test passed unless it was actually performed.
+
+## 21. DEVELOPMENT ORDER
+
+Build the application in the following order:
+
+**Phase 1 — Foundation**
+- Project structure.
+- Design system.
+- Responsive navigation.
+- Login.
+- Student profiles.
+- Backend connection.
+- Security rules.
+
+**Phase 2 — Core study experience**
+- Dashboard.
+- Timer.
+- Syllabus.
+- Revision tracking.
+- PYQ Tracker.
+
+**Phase 3 — Examination systems**
+- Practice.
+- JEE Replica sheets.
+- PYQ Practice Sheets.
+- Question bank ingestion.
+- Mock Test.
+- Actual JEE Main and Advanced full-paper imports.
+
+**Phase 4 — Collaboration**
+- Shared Library.
+- Together.
+- Chat.
+- Study Buddy.
+- Shared goals.
+
+**Phase 5 — Settings and reliability**
+- Device management.
+- Notifications.
+- Storage.
+- Backup and restore.
+- Offline support.
+- Four-device sync.
+
+**Phase 6 — Testing and deployment**
+- Security testing.
+- Functional testing.
+- Responsive testing.
+- Four-device testing.
+- Production build.
+- Deployment documentation.
+
+Do not skip phases or silently replace difficult functionality with a static mockup.
+
+## 22. IMPORTANT BUILD INSTRUCTIONS
+
+Before coding:
+
+1. Inspect the uploaded reference files.
+2. Report which files are accessible.
+3. Summarise the original screen structure.
+4. Identify missing assets or unclear requirements.
+5. Propose the project architecture.
+6. Identify required backend configuration.
+7. Create a development checklist.
+
+Then begin implementation.
+
+Build real functionality incrementally.
+
+Keep code modular and maintainable.
+
+Do not generate an enormous single-file application.
+
+Do not discard existing working code when adding a new module.
+
+After each phase:
+- Explain what was implemented.
+- List files created or modified.
+- List backend configuration still needed.
+- List tests performed.
+- List unresolved issues.
+- State the next development step.
+
+If you cannot implement a feature in the current environment, explain the limitation and provide the correct integration approach. Never pretend it is working.
+
+## 23. FINAL PRODUCT GOAL
+
+Deliver JEE STUDY 2027 as a complete, secure, reliable and responsive study application for Riman and Annu.
+
+The finished product must include all ten modules, preserve the original design identity, support the 86-chapter syllabus, maintain the separate Practice and Mock Test systems, support private and shared resources, and synchronise across four authorised devices.
+
+Prioritise correctness, data safety, usability, maintainability and actual working functionality over merely producing an attractive preview.
+
+**Start by inspecting the uploaded files and preparing the project foundation. Do not skip the inspection stage.**

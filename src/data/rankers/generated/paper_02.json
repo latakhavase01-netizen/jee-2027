@@ -1,0 +1,3258 @@
+{
+  "id": "jee_rankers_2026_p2",
+  "testCode": "JRTS-002",
+  "paperNumber": 2,
+  "name": "JEE Rankers Test Series 2 – Paper 02",
+  "shortName": "Paper 02",
+  "badge": "Part Syllabus Test",
+  "isFullSyllabus": false,
+  "hasVerifiedChapters": true,
+  "seriesLabel": "JEE Rankers Test Series 2026",
+  "pdfUrl": "/assets/aistudio/1000033691_4fc477e5.pdf",
+  "totalPages": 10,
+  "answerKeyPage": 10,
+  "totalQuestions": 75,
+  "durationMin": 180,
+  "maxMarks": 300,
+  "markingScheme": {
+    "correct": 4,
+    "incorrect": -1,
+    "unattempted": 0
+  },
+  "syllabus": {
+    "Physics": [
+      "Mechanical Properties of Solids",
+      "Mechanical Properties of Fluids",
+      "Thermal Properties of Matter",
+      "Thermodynamics",
+      "Kinetic Theory",
+      "Oscillations",
+      "Waves"
+    ],
+    "Chemistry": [
+      "Redox Reactions",
+      "p Block Elements (Group 13 and 14)",
+      "Some Basic Concept of Organic Chemistry",
+      "Hydrocarbon"
+    ],
+    "Mathematics": [
+      "Relations and Functions",
+      "Straight Lines",
+      "Conic Sections",
+      "Introduction to Three Dimensional Geometry",
+      "Limits and Derivatives",
+      "Statistics",
+      "Probability",
+      "Complex Numbers"
+    ]
+  },
+  "questions": [
+    {
+      "qNo": 1,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Mechanical Properties of Fluids",
+      "questionText": "A tank is filled with a liquid of density '$\\rho$' upto height $H$. Water flows out from the tank through a nozzle of uniform cross sectional area \"$a$\". The exit of the nozzle makes an angle of $45^\\circ$ with the horizontal. At a given instant, the tank is in equilibrium and rests against a compressed spring of spring constant $k$. The top of the tank is open to atmosphere. The cross sectional area of the tank is very large in comparison to area of the nozzle. The exit of nozzle is at a height $H/4$ from the base of the tank. The compression of the spring at the given instant is",
+      "figureSlice": {
+        "pageNumber": 1,
+        "rect": {
+          "x": 0.115,
+          "y": 0.595,
+          "w": 0.28,
+          "h": 0.08
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{3\\rho a g H}{2\\sqrt{2}k}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{\\rho a g H}{2\\sqrt{2}k}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{3\\rho a g H}{2k}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "None of the above"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.015,
+            "y": 0.428,
+            "w": 0.478,
+            "h": 0.342
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Height of liquid surface above the nozzle exit is $h = H - \\frac{H}{4} = \\frac{3H}{4}$.\nBy Torricelli's theorem, efflux speed is $v = \\sqrt{2gh} = \\sqrt{\\frac{3gH}{2}}$.\nMagnitude of thrust exerted by the exiting jet is $F_{\\text{thrust}} = \\rho a v^2 = \\frac{3}{2}\\rho a g H$, directed opposite to the jet at $45^\\circ$.\nIts horizontal component compresses the spring:\n$$k x = F_{\\text{thrust}}\\cos 45^\\circ = \\frac{3}{2}\\rho a g H \\cdot \\frac{1}{\\sqrt{2}} \\implies x = \\frac{3\\rho a g H}{2\\sqrt{2}k}$$"
+    },
+    {
+      "qNo": 2,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Thermodynamics",
+      "questionText": "In a thermodynamic process on an ideal diatomic gas, work done by the gas is $\\eta$ times the heat supplied ($\\eta < 1$). The molar heat capacity of the gas for the process is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{5R}{2}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$5\\eta\\dfrac{R}{2}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{5R}{2(1 - \\eta)}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{5R(1 - \\eta)}{2}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.015,
+            "y": 0.775,
+            "w": 0.478,
+            "h": 0.142
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "By the First Law of Thermodynamics, $dQ = dU + dW$. Given $dW = \\eta\\,dQ$, we get:\n$$dU = (1 - \\eta)\\,dQ \\implies n C_v\\,dT = (1 - \\eta)\\,n C\\,dT$$\nFor an ideal diatomic gas, $C_v = \\frac{5R}{2}$, hence:\n$$C = \\frac{C_v}{1 - \\eta} = \\frac{5R}{2(1 - \\eta)}$$"
+    },
+    {
+      "qNo": 3,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Thermodynamics",
+      "questionText": "One mole of an ideal gas undergoes a process $P = \\dfrac{P_0}{1 + \\left(\\dfrac{V_0}{V}\\right)^2}$. Here, $P_0$ and $V_0$ are constants. Change in temperature of the gas when volume is changed from $V = V_0$ to $V = 2V_0$ is: ($R =$ universal gas constant)",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$-\\dfrac{2P_0 V_0}{5R}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{11P_0 V_0}{10R}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$-\\dfrac{5P_0 V_0}{4R}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$P_0 V_0$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.515,
+            "y": 0.405,
+            "w": 0.48,
+            "h": 0.195
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "For $n = 1\\text{ mol}$, $T = \\frac{PV}{R}$.\nAt $V = V_0$: $P_1 = \\frac{P_0}{1 + 1} = \\frac{P_0}{2} \\implies T_1 = \\frac{P_0 V_0}{2R}$.\nAt $V = 2V_0$: $P_2 = \\frac{P_0}{1 + (1/2)^2} = \\frac{4P_0}{5} \\implies T_2 = \\frac{P_2 (2V_0)}{R} = \\frac{8P_0 V_0}{5R}$.\nChange in temperature:\n$$\\Delta T = T_2 - T_1 = \\left(\\frac{8}{5} - \\frac{1}{2}\\right)\\frac{P_0 V_0}{R} = \\frac{11P_0 V_0}{10R}$$"
+    },
+    {
+      "qNo": 4,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Waves",
+      "questionText": "A closed organ pipe of length $L$ and an open organ pipe contain gases of densities $\\rho_1$ and $\\rho_2$ respectively. The compressibility of gases are equal in both the pipes. Both the pipes are vibrating in their first overtone with same frequency. The length of the open organ pipe is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{L}{3}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{4L}{3}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{4L}{3}\\sqrt{\\dfrac{\\rho_1}{\\rho_2}}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{4L}{3}\\sqrt{\\dfrac{\\rho_2}{\\rho_1}}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.515,
+            "y": 0.602,
+            "w": 0.48,
+            "h": 0.168
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Speed of sound is $v = \\sqrt{\\frac{B}{\\rho}} = \\frac{1}{\\sqrt{\\beta\\rho}}$, where compressibility $\\beta$ is equal for both gases, so $\\frac{v_2}{v_1} = \\sqrt{\\frac{\\rho_1}{\\rho_2}}$.\nFirst overtone frequency of closed pipe (length $L$): $f_c = \\frac{3v_1}{4L}$.\nFirst overtone frequency of open pipe (length $L'$): $f_o = \\frac{v_2}{L'}$.\nEquating $f_c = f_o$:\n$$\\frac{3v_1}{4L} = \\frac{v_2}{L'} \\implies L' = \\frac{4L}{3}\\frac{v_2}{v_1} = \\frac{4L}{3}\\sqrt{\\frac{\\rho_1}{\\rho_2}}$$"
+    },
+    {
+      "qNo": 5,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Oscillations",
+      "questionText": "Two blocks of equal masses $m$ are connected by a relaxed spring with a force constant $k$. The blocks rest on a smooth horizontal table. At $t = 0$, the block on the left is given a sharp impulse $J$ towards the right, and the blocks begin to slide along the table. Find the velocity of the left block as a function of time.",
+      "figureSlice": {
+        "pageNumber": 1,
+        "rect": {
+          "x": 0.635,
+          "y": 0.88,
+          "w": 0.245,
+          "h": 0.042
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{J}{2m}[1 + \\cos\\omega t]$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{J}{2m}[\\cos\\omega t]$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{J}{2m}[1 + \\sin\\omega t]$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "None of these"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.515,
+            "y": 0.772,
+            "w": 0.48,
+            "h": 0.155
+          }
+        },
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.052,
+            "y": 0.068,
+            "w": 0.34,
+            "h": 0.08
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Immediately after impulse $J$, left block velocity is $v_1(0) = \\frac{J}{m}$ and right block velocity is $0$.\nCentre-of-mass velocity stays constant: $v_{\\text{cm}} = \\frac{J}{2m}$.\nIn the CM frame, the left block starts at its equilibrium position with velocity $+\\frac{J}{2m}$ and executes SHM with $\\omega = \\sqrt{\\frac{2k}{m}}$, so $v_{1,\\text{cm}}(t) = \\frac{J}{2m}\\cos\\omega t$.\nTherefore, in the ground frame:\n$$v_1(t) = v_{\\text{cm}} + v_{1,\\text{cm}}(t) = \\frac{J}{2m}(1 + \\cos\\omega t)$$"
+    },
+    {
+      "qNo": 6,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Oscillations",
+      "questionText": "The time period of a particle executing linear SHM is $T$. There is a point $P$ at a distance $x$ from the mean position $O$. When the particle passes $P$ towards $O$, it has a speed $v$. The time in which it returns to $P$ again is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{T}{\\pi}\\left[\\pi - \\tan^{-1}\\left(\\dfrac{vT}{2\\pi x}\\right)\\right]$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{T}{\\pi}\\tan^{-1}\\left(\\dfrac{vT}{2\\pi x}\\right)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$T\\sin^{-1}\\left(\\dfrac{vT}{x}\\right)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{T}{2\\pi}\\cot^{-1}\\left(\\dfrac{vT}{2\\pi x}\\right)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.015,
+            "y": 0.155,
+            "w": 0.48,
+            "h": 0.252
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "In SHM with $\\omega = \\frac{2\\pi}{T}$, write $x = A\\cos\\phi$ and speed $v = \\omega A\\sin\\phi$ (where $\\phi \\in (0, \\pi/2)$ is the acute phasor angle measured from the positive extreme).\nThen $\\tan\\phi = \\frac{v}{\\omega x} = \\frac{vT}{2\\pi x} \\implies \\phi = \\tan^{-1}\\left(\\frac{vT}{2\\pi x}\\right)$.\nGoing from $P$ towards $O$, passing the negative extreme, and returning to $P$ sweeps a phase angle $\\Delta\\theta = 2\\pi - 2\\phi$.\nHence time taken:\n$$t = \\frac{\\Delta\\theta}{\\omega} = \\frac{2(\\pi - \\phi)}{2\\pi/T} = \\frac{T}{\\pi}\\left[\\pi - \\tan^{-1}\\left(\\frac{vT}{2\\pi x}\\right)\\right]$$"
+    },
+    {
+      "qNo": 7,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Mechanical Properties of Solids",
+      "questionText": "The gravitational field due to a mass distribution is given by $E = K/x^3$ in $x$-direction. Taking the gravitational potential to be zero at infinity, its value at distance $x$ is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{2K}{x^2}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{K}{2x^2}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{K}{x^2}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{3K}{2x^2}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.015,
+            "y": 0.412,
+            "w": 0.48,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Using $V(x) - V(\\infty) = -\\int_\\infty^x E\\,dx$:\n$$V(x) = -\\int_\\infty^x \\frac{K}{x^3}\\,dx = \\left[\\frac{K}{2x^2}\\right]_\\infty^x = \\frac{K}{2x^2}$$"
+    },
+    {
+      "qNo": 8,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Mechanical Properties of Fluids",
+      "questionText": "A solid ball of density $\\rho_1$ and radius $r$ falls vertically through a liquid of density $\\rho_2$. Assume that the viscous force acting on the ball is $F = krv$, where $k$ is a constant and $v$ its velocity. What is the terminal velocity of the ball?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{4\\pi g r^2(\\rho_1 - \\rho_2)}{3k}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{2\\pi r(\\rho_1 - \\rho_2)}{3gk}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{2\\pi g(\\rho_1 - \\rho_2)}{3gr^2 k}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "None of these"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.015,
+            "y": 0.558,
+            "w": 0.48,
+            "h": 0.162
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "At terminal velocity $v_T$, downward weight equals upward buoyancy plus viscous drag:\n$$\\frac{4}{3}\\pi r^3 \\rho_1 g = \\frac{4}{3}\\pi r^3 \\rho_2 g + k r v_T$$\n$$v_T = \\frac{4\\pi g r^2(\\rho_1 - \\rho_2)}{3k}$$"
+    },
+    {
+      "qNo": 9,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Thermal Properties of Matter",
+      "questionText": "A uniform solid brass sphere of radius $a_0$ and mass $m$ is set spinning with angular speed $\\omega_0$ about a diameter at temperature $T_0$. If its temperature be increased to $T$ without disturbing the sphere, its new angular speed $\\omega$ will be assuming that its new radius is $a$:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\omega = \\omega_0$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\omega = \\dfrac{T}{T_0}\\omega_0$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\omega = \\left(\\dfrac{a_0}{a}\\right)^2 \\omega_0$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\omega = \\left(\\dfrac{T - T_0}{T_0}\\right)\\omega_0$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.015,
+            "y": 0.725,
+            "w": 0.48,
+            "h": 0.195
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "With no external torque, angular momentum is conserved: $I_0 \\omega_0 = I \\omega$.\nFor a solid sphere, $I = \\frac{2}{5}m a^2$, hence:\n$$\\frac{2}{5}m a_0^2 \\omega_0 = \\frac{2}{5}m a^2 \\omega \\implies \\omega = \\left(\\frac{a_0}{a}\\right)^2 \\omega_0$$"
+    },
+    {
+      "qNo": 10,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Oscillations",
+      "questionText": "The total average acceleration over one period of oscillation for a simple harmonic motion is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Zero"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2A\\omega^2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{A\\omega^2}{2}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$A\\omega^2$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.502,
+            "y": 0.068,
+            "w": 0.48,
+            "h": 0.105
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Over one complete time period $T$, the particle returns to its initial velocity ($\\vec{v}(T) = \\vec{v}(0)$).\nTherefore, average acceleration $\\langle \\vec{a} \\rangle = \\frac{\\vec{v}(T) - \\vec{v}(0)}{T} = 0$."
+    },
+    {
+      "qNo": 11,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Oscillations",
+      "questionText": "A smooth tunnel is dug along the radius of the earth that ends at the centre. A ball is released from the surface of earth along the tunnel. If the coefficient of restitution is $0.2$ between the surface and ball then the distance travelled by the ball before second collision at the centre",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{6}{5}R$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{7}{5}R$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{9}{5}R$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{3}{2}R$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.502,
+            "y": 0.175,
+            "w": 0.48,
+            "h": 0.195
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Inside a uniform earth, the ball performs SHM with angular frequency $\\omega = \\sqrt{g/R}$ and initial amplitude $R$.\nSpeed just before first collision at centre: $v_1 = \\omega R$.\nAfter rebound with $e = 0.2$, speed is $v_2 = e v_1 = 0.2\\omega R$, so the new amplitude (maximum distance climbed) is $A_2 = \\frac{v_2}{\\omega} = 0.2 R = \\frac{R}{5}$.\nTotal distance before second collision at centre: $R$ (down) $+ \\frac{R}{5}$ (up) $+ \\frac{R}{5}$ (down) $= \\frac{7}{5}R$."
+    },
+    {
+      "qNo": 12,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Thermodynamics",
+      "questionText": "When unit mass of water boils to become steam at $100^\\circ\\text{C}$, it absorbs $Q$ amount of heat. The densities of water and steam at $100^\\circ\\text{C}$ are $\\rho_1$ and $\\rho_2$ respectively and the atmospheric pressure is $P_0$. The increase in internal energy of the water is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$Q$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$Q + P_0\\left(\\dfrac{1}{\\rho_1} - \\dfrac{1}{\\rho_2}\\right)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$Q + P_0\\left(\\dfrac{1}{\\rho_2} - \\dfrac{1}{\\rho_1}\\right)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$Q - P_0\\left(\\dfrac{1}{\\rho_1} + \\dfrac{1}{\\rho_2}\\right)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.502,
+            "y": 0.378,
+            "w": 0.48,
+            "h": 0.192
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "For unit mass ($m = 1$), initial volume is $V_1 = \\frac{1}{\\rho_1}$ and final volume is $V_2 = \\frac{1}{\\rho_2}$.\nWork done against constant atmospheric pressure $P_0$: $W = P_0(V_2 - V_1) = P_0\\left(\\frac{1}{\\rho_2} - \\frac{1}{\\rho_1}\\right)$.\nBy First Law of Thermodynamics:\n$$\\Delta U = Q - W = Q - P_0\\left(\\frac{1}{\\rho_2} - \\frac{1}{\\rho_1}\\right) = Q + P_0\\left(\\frac{1}{\\rho_1} - \\frac{1}{\\rho_2}\\right)$$"
+    },
+    {
+      "qNo": 13,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Oscillations",
+      "questionText": "A planet of small mass $m$ moves around the sun of mass $M$ along an elliptical orbit such that its minimum and maximum distance from sun are $r$ and $R$ respectively. Its period of revolution will be",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2\\pi\\sqrt{\\dfrac{(r + R)^3}{6GM}}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2\\pi\\sqrt{\\dfrac{(r + R)^3}{3GM}}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\pi\\sqrt{\\dfrac{(r + R)^3}{2GM}}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$2\\pi\\sqrt{\\dfrac{(r + R)^3}{GM}}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.502,
+            "y": 0.58,
+            "w": 0.48,
+            "h": 0.175
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Semi-major axis of the elliptical orbit is $a = \\frac{r + R}{2}$.\nBy Kepler's third law:\n$$T = 2\\pi\\sqrt{\\frac{a^3}{GM}} = 2\\pi\\sqrt{\\frac{(r + R)^3}{8GM}} = \\pi\\sqrt{\\frac{(r + R)^3}{2GM}}$$"
+    },
+    {
+      "qNo": 14,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Oscillations",
+      "questionText": "A particle of mass $10\\text{ gm}$ is placed in a potential field given by $U = (50x^2 + 100)\\text{ J/kg}$. The frequency of oscillation in $\\text{cycle/sec}$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{10}{\\pi}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{5}{\\pi}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{100}{\\pi}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{50}{\\pi}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.502,
+            "y": 0.765,
+            "w": 0.48,
+            "h": 0.155
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Here $U = 50x^2 + 100\\text{ J/kg}$ is the potential (energy per unit mass), so acceleration is:\n$$a = -\\frac{dU}{dx} = -100x = -\\omega^2 x \\implies \\omega = 10\\text{ rad/s}$$\nFrequency of oscillation:\n$$f = \\frac{\\omega}{2\\pi} = \\frac{10}{2\\pi} = \\frac{5}{\\pi}\\text{ cycle/sec}$$"
+    },
+    {
+      "qNo": 15,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Oscillations",
+      "questionText": "What is the radius of the circular orbit of a stationary satellite which remains motionless with respect to earth's surface? ($R =$ radius of earth, $g =$ acceleration due to gravity, $T =$ time period of rotation of earth)",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\left(\\dfrac{gR^2 T^2}{4\\pi^2}\\right)^{\\frac{1}{3}}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\left(\\dfrac{gR}{4\\pi^2 T^2}\\right)^{\\frac{1}{2}}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\left(\\dfrac{gRT}{2\\pi}\\right)^{\\frac{1}{3}}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\left(\\dfrac{gR}{2\\pi T}\\right)^{\\frac{1}{2}}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.015,
+            "y": 0.055,
+            "w": 0.478,
+            "h": 0.178
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "For a circular orbit of radius $r$ around Earth ($GM = gR^2$):\n$$T^2 = \\frac{4\\pi^2 r^3}{GM} = \\frac{4\\pi^2 r^3}{gR^2} \\implies r = \\left(\\frac{gR^2 T^2}{4\\pi^2}\\right)^{1/3}$$"
+    },
+    {
+      "qNo": 16,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Mechanical Properties of Fluids",
+      "questionText": "A square gate of size $1\\text{ m} \\times 1\\text{ m}$ is hinged at its midpoint. A fluid of density $\\rho$ fills the space to the left of the gate. The force $F$ required to hold the gate stationary is ($F$ acts at lower end of gate)",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.205,
+          "y": 0.295,
+          "w": 0.115,
+          "h": 0.072
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{\\rho g}{3}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{\\rho g}{2}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{\\rho g}{6}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{\\rho g}{8}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.015,
+            "y": 0.232,
+            "w": 0.478,
+            "h": 0.212
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Total hydrostatic force on the $1\\text{ m} \\times 1\\text{ m}$ gate is $F_H = \\rho g \\left(\\frac{H}{2}\\right) A = \\frac{\\rho g}{2}$, acting at the centre of pressure at depth $\\frac{2}{3}H = \\frac{2}{3}\\text{ m}$ from the top (i.e., $\\frac{2}{3} - \\frac{1}{2} = \\frac{1}{6}\\text{ m}$ below the midpoint hinge).\nTaking torque about the hinge ($F$ acts at $\\frac{1}{2}\\text{ m}$ below the hinge):\n$$F\\left(\\frac{1}{2}\\right) = F_H\\left(\\frac{1}{6}\\right) = \\frac{\\rho g}{12} \\implies F = \\frac{\\rho g}{6}$$"
+    },
+    {
+      "qNo": 17,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Thermal Properties of Matter",
+      "questionText": "A rod of length $L$ with sides fully insulated is made of a material whose thermal conductivity $K$ varies with temperature as $K = \\dfrac{\\alpha}{T}$ where $\\alpha$ is constant. The ends of rod are kept at temperature $T_1$ and $T_2$ ($T_2 > T_1$). Find the heat flow per unit area of rod.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{\\alpha}{L}\\ln\\left(\\dfrac{T_2}{T_1}\\right)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{\\alpha}{L}\\ln\\left(\\dfrac{T_1}{T_2}\\right)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{\\alpha}{L}\\ln\\left(\\dfrac{2T_2}{T_1}\\right)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{\\alpha}{L}\\ln\\left(\\dfrac{2T_1}{T_2}\\right)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.015,
+            "y": 0.445,
+            "w": 0.478,
+            "h": 0.185
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "In steady state, heat flux $q = \\frac{1}{A}\\frac{dQ}{dt} = -K\\frac{dT}{dx}$ is constant along the rod.\nSubstituting $K = \\frac{\\alpha}{T}$ and integrating from $x = 0$ ($T = T_2$) to $x = L$ ($T = T_1$):\n$$q\\int_0^L dx = -\\alpha\\int_{T_2}^{T_1}\\frac{dT}{T} \\implies qL = \\alpha\\ln\\left(\\frac{T_2}{T_1}\\right) \\implies q = \\frac{\\alpha}{L}\\ln\\left(\\frac{T_2}{T_1}\\right)$$"
+    },
+    {
+      "qNo": 18,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Waves",
+      "questionText": "Two waves are propagating to the point $P$ along a straight line produced by two sources $A$ and $B$ of simple harmonic in nature and of equal frequency. The amplitude of every wave at $P$ is '$a$' and the phase of $A$ is ahead by $\\dfrac{\\pi}{3}$ than that of $B$ and the distance $AP$ is greater than $BP$ by $50\\text{ cm}$. Then the resultant amplitude at the point $P$ will be, if the wavelength is $1\\text{ meter}$:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2a$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$a\\sqrt{3}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$a\\sqrt{2}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$a$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.015,
+            "y": 0.635,
+            "w": 0.478,
+            "h": 0.185
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Initial phase difference: $\\phi_A - \\phi_B = +\\frac{\\pi}{3}$.\nPath difference $\\Delta x = AP - BP = 0.5\\text{ m} = \\frac{\\lambda}{2}$, which causes wave $A$ to lag by $\\frac{2\\pi}{\\lambda}\\Delta x = \\pi$.\nNet phase difference at $P$: $\\Delta\\phi = \\frac{\\pi}{3} - \\pi = -\\frac{2\\pi}{3}$.\nResultant amplitude:\n$$A_{\\text{res}} = \\sqrt{a^2 + a^2 + 2a^2\\cos\\left(-\\frac{2\\pi}{3}\\right)} = \\sqrt{2a^2 + 2a^2\\left(-\\frac{1}{2}\\right)} = a$$"
+    },
+    {
+      "qNo": 19,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Thermal Properties of Matter",
+      "questionText": "A rod of length $l$ and cross-sectional area $A$ has a variable conductivity given by $K = \\alpha T$, where $\\alpha$ is a positive constant and $T$ is temperature in kelvin. Two ends of the rod are maintained at temperatures $T_1$ and $T_2$ ($T_1 > T_2$). Heat current flowing through the rod will be",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{A\\alpha(T_1^2 - T_2^2)}{l}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{A\\alpha(T_1^2 + T_2^2)}{l}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{A\\alpha(T_1^2 + T_2^2)}{3l}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{A\\alpha(T_1^2 - T_2^2)}{2l}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.015,
+            "y": 0.822,
+            "w": 0.478,
+            "h": 0.1
+          }
+        },
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.56,
+            "y": 0.055,
+            "w": 0.34,
+            "h": 0.075
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Heat current $H = -K A\\frac{dT}{dx} = -\\alpha A T\\frac{dT}{dx}$.\nIntegrating across the rod from $x = 0$ ($T = T_1$) to $x = l$ ($T = T_2$):\n$$H l = \\alpha A\\int_{T_2}^{T_1} T\\,dT = \\frac{A\\alpha(T_1^2 - T_2^2)}{2} \\implies H = \\frac{A\\alpha(T_1^2 - T_2^2)}{2l}$$"
+    },
+    {
+      "qNo": 20,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Mechanical Properties of Solids",
+      "questionText": "**Assertion:** Bulk modulus of elasticity can be defined for all three states of matter, solid, liquid and gas.\n**Reason:** Young's modulus is not defined for liquids and gases.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "If both Assertion and Reason are true and the Reason is correct explanation of the Assertion."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "If both Assertion and Reason are true but Reason is not the correct explanation of Assertion."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "If Assertion is true, but the Reason is false."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "If Assertion is false but the Reason is true."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.525,
+            "y": 0.132,
+            "w": 0.47,
+            "h": 0.165
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Solids, liquids, and gases all resist volume change under uniform pressure, so Bulk modulus is defined for all three states (Assertion is True). Liquids and gases cannot sustain tensile/linear stress, so Young's modulus is defined only for solids (Reason is True). However, the Reason does not explain the Assertion."
+    },
+    {
+      "qNo": 21,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Mechanical Properties of Solids",
+      "questionText": "A circular ring of radius $R$ and mass $m$ made of a uniform wire of cross-sectional area $A$ is rotated about a stationary vertical axis passing through its centre and perpendicular to the plane of the ring. If the breaking stress of the material of the ring is $\\sigma_0$, the maximum angular speed $\\omega_{\\max}$ at which the ring may be rotated without failure is $\\sqrt{\\dfrac{x\\pi\\sigma_0 A}{mR}}$. Find $x$.",
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.525,
+            "y": 0.312,
+            "w": 0.47,
+            "h": 0.128
+          }
+        }
+      ],
+      "correctInteger": 2,
+      "solution": "Consider a small element of angular width $d\\theta$ of mass $dm = \\frac{m}{2\\pi}d\\theta$. Centripetal force is provided by the radial component of tension $T$:\n$$2T\\sin\\left(\\frac{d\\theta}{2}\\right) = (dm)\\omega^2 R \\implies T\\,d\\theta = \\frac{m}{2\\pi}\\omega^2 R\\,d\\theta \\implies T = \\frac{m\\omega^2 R}{2\\pi}$$\nAt breaking stress, $T_{\\max} = \\sigma_0 A \\implies \\omega_{\\max} = \\sqrt{\\frac{2\\pi\\sigma_0 A}{mR}}$. Comparing gives $x = 2$."
+    },
+    {
+      "qNo": 22,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Waves",
+      "questionText": "The equation of standing wave in a stretched string is given by $y = 5\\sin\\left(\\dfrac{\\pi x}{3}\\right)\\cos(40\\pi t)$ where $x$ and $y$ are in $\\text{cm}$ and $t$ in second. The separation between two consecutive nodes is (in $\\text{cm}$).",
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.525,
+            "y": 0.44,
+            "w": 0.47,
+            "h": 0.082
+          }
+        }
+      ],
+      "correctInteger": 3,
+      "solution": "Comparing with $y = 2A\\sin(kx)\\cos(\\omega t)$, the wave number is $k = \\frac{2\\pi}{\\lambda} = \\frac{\\pi}{3}\\text{ cm}^{-1} \\implies \\lambda = 6\\text{ cm}$.\nDistance between two consecutive nodes $= \\frac{\\lambda}{2} = \\frac{6}{2} = 3\\text{ cm}$."
+    },
+    {
+      "qNo": 23,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Thermal Properties of Matter",
+      "questionText": "A spherical shell of radius $R$ is filled with water. Temperature of atmosphere is $(-\\theta)^\\circ\\text{C}$, where $\\theta$ is a positive constant. The shell is exposed to atmosphere and all water comes down to $0^\\circ\\text{C}$ and then it starts freezing from outer surface towards the centre of the shell. Assuming shell to be highly conducting, thermal conductivity of ice is $K$ and latent heat of fusion is $L$. Density of water is $\\rho$. Neglect expansion during fusion. If time for which whole mass of water at $0^\\circ\\text{C}$ to freeze is $\\dfrac{\\rho L R^2}{x K \\theta}$ then $x$ is",
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.525,
+            "y": 0.522,
+            "w": 0.47,
+            "h": 0.168
+          }
+        }
+      ],
+      "correctInteger": 6,
+      "solution": "When the ice–water interface is at radius $r$, thermal resistance of the spherical ice shell from $r$ to $R$ is:\n$$R_{\\text{th}} = \\frac{1}{4\\pi K}\\left(\\frac{1}{r} - \\frac{1}{R}\\right)$$\nHeat rate out $= \\frac{\\theta}{R_{\\text{th}}} = \\rho L (-4\\pi r^2\\frac{dr}{dt})$.\nSeparating variables and integrating $r$ from $R$ to $0$:\n$$t = \\frac{\\rho L}{K\\theta}\\int_0^R r^2\\left(\\frac{1}{r} - \\frac{1}{R}\\right)dr = \\frac{\\rho L}{K\\theta}\\left[\\frac{r^2}{2} - \\frac{r^3}{3R}\\right]_0^R = \\frac{\\rho L R^2}{6K\\theta}$$\nHence $x = 6$."
+    },
+    {
+      "qNo": 24,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Mechanical Properties of Solids",
+      "questionText": "Gravitational acceleration on the surface of the planet is $\\dfrac{\\sqrt{6}}{11}g$, where $g$ is the acceleration due to gravity on the surface of earth. The average mass density of the planet is $2/3$ times that of the earth. If the escape speed on the surface of the earth is taken to be $11\\text{ km s}^{-1}$, then find the escape speed on the surface of the planet (in $\\text{km s}^{-1}$).",
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.525,
+            "y": 0.692,
+            "w": 0.47,
+            "h": 0.13
+          }
+        }
+      ],
+      "correctInteger": 3,
+      "solution": "Since $g = \\frac{4}{3}\\pi G \\rho R$, we have $R \\propto \\frac{g}{\\rho}$, so:\n$$\\frac{R_p}{R_e} = \\frac{g_p}{g_e}\\cdot\\frac{\\rho_e}{\\rho_p} = \\frac{\\sqrt{6}}{11}\\cdot\\frac{3}{2}$$\nEscape speed $v_e = \\sqrt{2gR}$, hence:\n$$\\frac{v_p}{v_e} = \\sqrt{\\frac{g_p}{g_e}\\cdot\\frac{R_p}{R_e}} = \\sqrt{\\left(\\frac{\\sqrt{6}}{11}\\right)^2\\cdot\\frac{3}{2}} = \\sqrt{\\frac{6}{121}\\cdot\\frac{3}{2}} = \\sqrt{\\frac{9}{121}} = \\frac{3}{11}$$\nWith $v_e = 11\\text{ km s}^{-1}$, we get $v_p = 3\\text{ km s}^{-1}$."
+    },
+    {
+      "qNo": 25,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Oscillations",
+      "questionText": "The bob of a simple pendulum executes simple harmonic motion in water with a period $t$, while the period of oscillation of the bob is $t_0$ in air. Neglecting frictional force of water and given that the density of the bob is $(4/3) \\times 1000\\text{ kg/m}^3$. Then ratio of $\\dfrac{t}{t_0}$ is",
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.525,
+            "y": 0.822,
+            "w": 0.47,
+            "h": 0.105
+          }
+        }
+      ],
+      "correctInteger": 2,
+      "solution": "In water ($\\rho_w = 1000\\text{ kg/m}^3$), buoyancy reduces effective gravity to:\n$$g_{\\text{eff}} = g\\left(1 - \\frac{\\rho_w}{\\rho_b}\\right) = g\\left(1 - \\frac{3}{4}\\right) = \\frac{g}{4}$$\nSince $T = 2\\pi\\sqrt{l/g}$:\n$$\\frac{t}{t_0} = \\sqrt{\\frac{g}{g_{\\text{eff}}}} = \\sqrt{4} = 2$$"
+    },
+    {
+      "qNo": 26,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Hydrocarbon",
+      "questionText": "The product $A$ and $B$ in the following sequence of reactions, respectively are:",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.068,
+          "y": 0.155,
+          "w": 0.325,
+          "h": 0.045
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Structure (1)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.105,
+              "y": 0.22,
+              "w": 0.265,
+              "h": 0.048
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Structure (2)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.105,
+              "y": 0.27,
+              "w": 0.265,
+              "h": 0.052
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Structure (3)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.105,
+              "y": 0.324,
+              "w": 0.27,
+              "h": 0.048
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Structure (4)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.105,
+              "y": 0.373,
+              "w": 0.27,
+              "h": 0.052
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.015,
+            "y": 0.125,
+            "w": 0.455,
+            "h": 0.315
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Both $-\\text{OMe}$ and $-\\text{Me}$ are electron-donating groups ($+M$ and $+I/+H$), so Birch reduction ($\\text{Li}, \\text{EtOH}/\\text{NH}_3(l)$) reduces the unsubstituted ring positions leaving both substituents on the two $\\text{C}=\\text{C}$ double bonds (giving $A$, the $1,4$-cyclohexadiene with $-\\text{OMe}$ and $-\\text{Me}$ on opposite double bonds).\nIn step 2, $1$ equivalent of $\\text{O}_3$ selectively cleaves the more electron-rich enol-ether double bond ($\\text{C}(\\text{OMe})=\\text{CH}$), followed by $\\text{Zn}/\\text{H}_2\\text{O}$ to yield the methyl ester ($-\\text{CO}_2\\text{Me}$) and aldehyde ($-\\text{CHO}$) product $B$ shown in **Option D**."
+    },
+    {
+      "qNo": 27,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Hydrocarbon",
+      "questionText": "The chemical reactions of an unsaturated compound '$M$' are given below. Determine the possible structural formula of '$M$'.",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.075,
+          "y": 0.502,
+          "w": 0.375,
+          "h": 0.086
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Structure (1)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.115,
+              "y": 0.595,
+              "w": 0.068,
+              "h": 0.042
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Structure (2)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.28,
+              "y": 0.592,
+              "w": 0.055,
+              "h": 0.046
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Structure (3)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.115,
+              "y": 0.646,
+              "w": 0.062,
+              "h": 0.04
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Structure (4)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.28,
+              "y": 0.644,
+              "w": 0.07,
+              "h": 0.044
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.015,
+            "y": 0.448,
+            "w": 0.46,
+            "h": 0.255
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "$M$ ($\\text{C}_8\\text{H}_{14}$, $\\text{DU} = 2$) takes up $1\\text{ mol H}_2$ to give $\\text{C}_8\\text{H}_{16}$ ($O$, $\\text{DU} = 1$, a monocyclic alkane), which gives **only one** monochloro product ($\\text{C}_8\\text{H}_{15}\\text{Cl}$). Thus all hydrogens in $O$ must be equivalent, so $O$ is **cyclooctane**! Hence $M$ is **cyclooctene** (Option C), whose ozonolysis gives a single $\\text{C}_8\\text{H}_{14}\\text{O}_2$ dialdehyde."
+    },
+    {
+      "qNo": 28,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Redox Reactions",
+      "questionText": "A $150\\text{ ml}$ of solution of $\\text{I}_2$ is divided into two unequal parts. Part-1 reacts with hypo solution in acidic medium where $15\\text{ ml}$ of $0.4\\text{ M}$ hypo was consumed. Part-2 was added to $100\\text{ ml}$ of $0.3\\text{ M}$ hot and conc. $\\text{NaOH}$ solution. Residual base required $10\\text{ ml}$ of $0.3\\text{ M H}_2\\text{SO}_4$ solution for complete neutralization. What was the initial concentration of $\\text{I}_2$?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$0.08\\text{ M}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$0.1\\text{ M}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$0.2\\text{ M}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$0.04\\text{ M}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.015,
+            "y": 0.712,
+            "w": 0.46,
+            "h": 0.205
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "**Part 1:** $\\text{I}_2 + 2\\text{S}_2\\text{O}_3^{2-} \\to 2\\text{I}^- + \\text{S}_4\\text{O}_6^{2-}$. Millimoles of hypo $= 15 \\times 0.4 = 6\\text{ mmol} \\implies \\text{mmol of I}_2 = \\frac{6}{2} = 3\\text{ mmol}$.\n**Part 2:** $3\\text{I}_2 + 6\\text{NaOH} \\to 5\\text{NaI} + \\text{NaIO}_3 + 3\\text{H}_2\\text{O}$ ($1\\text{ mol I}_2$ consumes $2\\text{ mol NaOH}$).\nInitial $\\text{NaOH} = 100 \\times 0.3 = 30\\text{ mmol}$. Residual $\\text{NaOH}$ neutralized by $\\text{H}_2\\text{SO}_4 = 2 \\times (10 \\times 0.3) = 6\\text{ mmol}$.\n$\\text{NaOH}$ consumed by $\\text{I}_2 = 30 - 6 = 24\\text{ mmol} \\implies \\text{mmol of I}_2 = \\frac{24}{2} = 12\\text{ mmol}$.\nTotal $\\text{I}_2 = 3 + 12 = 15\\text{ mmol}$ in $150\\text{ mL} \\implies M = \\frac{15}{150} = 0.1\\text{ M}$."
+    },
+    {
+      "qNo": 29,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Some Basic Concept of Organic Chemistry",
+      "questionText": "IUPAC name of following compound is:",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.66,
+          "y": 0.125,
+          "w": 0.145,
+          "h": 0.095
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "2-Chloro-3-methoxy cyclohex-5-ene carboxylic acid"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "6-Chloro-5-methoxy cyclohex-2-ene carboxylic acid"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "6-Chloro-5-methoxy cyclohex-2-enoic acid"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "2-Chloro-3-methoxy cyclohex-5-enoic acid"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.515,
+            "y": 0.105,
+            "w": 0.475,
+            "h": 0.24
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "The $-\\text{COOH}$ group is attached directly to the cyclohexene ring, so the suffix is **carboxylic acid** and its attached ring carbon is C-1. Numbering towards the double bond gives the double bond locant $2$ (higher priority than substituents), placing $-\\text{OCH}_3$ at C-5 and $-\\text{Cl}$ at C-6.\nHence: **6-Chloro-5-methoxy cyclohex-2-ene carboxylic acid**."
+    },
+    {
+      "qNo": 30,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Hydrocarbon",
+      "questionText": "Identify the product:",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.568,
+          "y": 0.368,
+          "w": 0.165,
+          "h": 0.082
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Structure (1)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.6,
+              "y": 0.45,
+              "w": 0.068,
+              "h": 0.078
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Structure (2)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.768,
+              "y": 0.45,
+              "w": 0.062,
+              "h": 0.078
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Structure (3)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.6,
+              "y": 0.528,
+              "w": 0.1,
+              "h": 0.08
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Structure (4)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.768,
+              "y": 0.53,
+              "w": 0.095,
+              "h": 0.082
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.515,
+            "y": 0.348,
+            "w": 0.475,
+            "h": 0.265
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "In $p$-xylene ($1,4$-dimethylbenzene), all four unsubstituted ring positions are equivalent (each is ortho to one $-\\text{CH}_3$ and meta to the other). Electrophilic sulfonation with conc. $\\text{H}_2\\text{SO}_4$ at $80^\\circ\\text{C}$ introduces $-\\text{SO}_3\\text{H}$ at position $2$ to give **2,5-dimethylbenzenesulfonic acid** (**Option C**)."
+    },
+    {
+      "qNo": 31,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Redox Reactions",
+      "questionText": "Match the following compounds with their equivalent weights and choose the correct code given below:",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.578,
+          "y": 0.66,
+          "w": 0.388,
+          "h": 0.192
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "I-R, II-P, III-Q, IV-S"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "I-P, II-Q, III-R, IV-S"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "I-S, II-R, III-Q, IV-P"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "I-R, II-P, III-S, IV-Q"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.515,
+            "y": 0.612,
+            "w": 0.475,
+            "h": 0.312
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "- (I) $\\text{Na}_3\\text{PO}_4$ ($M = 164$) accepts $2\\text{ H}^+$ ($n = 2$): $E = 164/2 = 82$ ($\\to \\text{R}$).\n- (II) $\\text{Ca}_3(\\text{PO}_4)_2$ ($M = 310$, total cationic charge $n = 6$): $E = 310/6 = 51.67$ ($\\to \\text{P}$).\n- (III) $\\text{Na}_2\\text{CO}_3$ ($M = 106$) reacts with $1\\text{ H}^+$ to form $\\text{NaHCO}_3$ ($n = 1$): $E = 106/1 = 106$ ($\\to \\text{S}$).\n- (IV) $\\text{H}_2\\text{C}_2\\text{O}_4\\cdot 2\\text{H}_2\\text{O}$ ($M = 126$, dibasic acid $n = 2$): $E = 126/2 = 63$ ($\\to \\text{Q}$).\nCode: **I-R, II-P, III-S, IV-Q**."
+    },
+    {
+      "qNo": 32,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Some Basic Concept of Organic Chemistry",
+      "questionText": "Percent of carbon in an organic compound from combustion analysis is given as (If $M =$ molecular mass, $m =$ weight)",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{M_{\\text{C}}}{M_{\\text{CO}_2}} \\cdot \\dfrac{m_{\\text{CO}_2}}{m_{\\text{compound}}} \\times 100$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{M_{\\text{C}}}{M_{\\text{CO}_2}} \\cdot \\dfrac{m_{\\text{compound}}}{m_{\\text{CO}_2}} \\times 100$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{M_{\\text{CO}_2}}{M_{\\text{C}}} \\cdot \\dfrac{m_{\\text{compound}}}{m_{\\text{CO}_2}} \\times 100$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{M_{\\text{C}}}{M_{\\text{CO}_2}} \\cdot \\dfrac{m_{\\text{compound}}}{m_{\\text{C}}} \\times 100$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.015,
+            "y": 0.062,
+            "w": 0.478,
+            "h": 0.228
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Mass of carbon in $m_{\\text{CO}_2}$ of $\\text{CO}_2$ is $\\frac{M_{\\text{C}}}{M_{\\text{CO}_2}} \\cdot m_{\\text{CO}_2} = \\frac{12}{44} m_{\\text{CO}_2}$.\nTherefore:\n$$\\%\\text{ C} = \\frac{M_{\\text{C}}}{M_{\\text{CO}_2}} \\cdot \\frac{m_{\\text{CO}_2}}{m_{\\text{compound}}} \\times 100$$"
+    },
+    {
+      "qNo": 33,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "p Block Elements (Group 13 and 14)",
+      "questionText": "**Statement-1:** $\\text{Pb}^{4+}$ compounds are stronger oxidizing agents than $\\text{Sn}^{4+}$ compounds.\n**Statement-2:** The higher oxidation states for the group 14 elements are more stable for the heavier members of the group due to 'inert pair effect'.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Statement-1 is True, Statement-2 is True; Statement-2 is a correct explanation for Statement-1."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Statement-1 is True, Statement-2 is True; Statement-2 is NOT a correct explanation for Statement-1."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Statement-1 is True, Statement-2 is False"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Statement-1 is False, Statement-2 is True"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.015,
+            "y": 0.295,
+            "w": 0.478,
+            "h": 0.232
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Due to the inert pair effect, the **lower** oxidation state ($+2$) becomes more stable down Group 14, so $\\text{Pb}^{4+}$ readily reduces to $\\text{Pb}^{2+}$ and is a stronger oxidizing agent than $\\text{Sn}^{4+}$ (**Statement-1 is True**). Statement-2 reverses this fact by claiming higher oxidation states are more stable for heavier members (**Statement-2 is False**)."
+    },
+    {
+      "qNo": 34,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Hydrocarbon",
+      "questionText": "The product formed in the reaction (with high yield) is:",
+      "figureSlice": {
+        "pageNumber": 5,
+        "rect": {
+          "x": 0.082,
+          "y": 0.556,
+          "w": 0.27,
+          "h": 0.048
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$(\\text{BrCH}_2)_3\\text{CCH}_2\\text{CH}_2\\text{C}(\\text{CH}_2\\text{Br})_3$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Structure (2)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.12,
+              "y": 0.628,
+              "w": 0.165,
+              "h": 0.036
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Structure (3)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.12,
+              "y": 0.665,
+              "w": 0.178,
+              "h": 0.032
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Spiropentane",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.12,
+              "y": 0.698,
+              "w": 0.07,
+              "h": 0.03
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.015,
+            "y": 0.535,
+            "w": 0.478,
+            "h": 0.2
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Intramolecular Wurtz-type coupling of pentaerythrityl tetrabromide $\\text{C}(\\text{CH}_2\\text{Br})_4$ with $\\text{Na}$ (or $\\text{Zn}$) in ether/heat forms two cyclopropane rings sharing the central spiro carbon, yielding **spiropentane** (**Option D**)."
+    },
+    {
+      "qNo": 35,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Redox Reactions",
+      "questionText": "$\\text{H}_2\\text{O}_2$ acts as both oxidising as well as reducing agent. As oxidising agent, its product is $\\text{H}_2\\text{O}$, but as reducing agent, its product is $\\text{O}_2$. Volume strength has great significance for chemical reactions. The strength of '$10\\text{ V}$' means $1$ volume (or litre) of $\\text{H}_2\\text{O}_2$ on decomposition $\\left(\\text{H}_2\\text{O}_2 \\to \\text{H}_2\\text{O} + \\dfrac{1}{2}\\text{O}_2\\right)$ gives $10$ volumes (or litre) of oxygen at NTP.\n$15\\text{ gm Ba}(\\text{MnO}_4)_2$ sample containing inert impurity is completely reacting with '$100\\text{ ml}$' of '$11.2\\text{ V}$' $\\text{H}_2\\text{O}_2$, in acidic medium then what will be the $\\%$ purity of $\\text{Ba}(\\text{MnO}_4)_2$ in the sample? (Atomic mass $\\text{Ba} = 137$, $\\text{Mn} = 55$)",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$5\\%$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$10\\%$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$50\\%$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "none"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.015,
+            "y": 0.742,
+            "w": 0.478,
+            "h": 0.18
+          }
+        },
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.56,
+            "y": 0.062,
+            "w": 0.425,
+            "h": 0.085
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Normality of $11.2\\text{ V H}_2\\text{O}_2$: $N = \\frac{11.2}{5.6} = 2\\text{ N}$.\nEquivalents of $\\text{H}_2\\text{O}_2 = 2 \\times 0.1\\text{ L} = 0.2\\text{ eq}$.\nFor $\\text{Ba}(\\text{MnO}_4)_2$, molar mass $M = 137 + 2(55 + 64) = 375\\text{ g/mol}$. In acidic medium, each $\\text{MnO}_4^- \\to \\text{Mn}^{2+}$ ($5e^-$), so $n$-factor $= 2 \\times 5 = 10$.\nEquivalent weight $E = \\frac{375}{10} = 37.5\\text{ g/eq}$.\nMass of pure $\\text{Ba}(\\text{MnO}_4)_2 = 0.2 \\times 37.5 = 7.5\\text{ g}$.\n$$\\%\\text{ purity} = \\frac{7.5}{15} \\times 100\\% = 50\\%$$"
+    },
+    {
+      "qNo": 36,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Redox Reactions",
+      "questionText": "$10\\text{ ml}$ of $0.1\\text{ M}$ acidified $\\text{K}_2\\text{Cr}_2\\text{O}_7$ is needed to completely oxidize $20\\text{ ml}$ of an $\\text{FeCl}_2$ solution leaving $\\text{Cr}^{+3}$ and $\\text{Fe}^{+3}$ ions in aqueous medium. How much volume of $\\text{Cl}_2$ is released at STP?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$11.2\\text{ CC}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$22.4\\text{ CC}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$44.8\\text{ CC}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$67.2\\text{ CC}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.525,
+            "y": 0.145,
+            "w": 0.468,
+            "h": 0.1
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Milliequivalents of $\\text{K}_2\\text{Cr}_2\\text{O}_7$ ($n = 6$): $10 \\times 0.1 \\times 6 = 6\\text{ meq}$.\nFor complete oxidation of $\\text{FeCl}_2$ to $\\text{Fe}^{3+} + \\text{Cl}_2$: $1\\text{ mol FeCl}_2$ loses $1e^-$ (from $\\text{Fe}^{2+}$) $+ 2e^-$ (from $2\\text{Cl}^- \\to \\text{Cl}_2$) $= 3\\text{ eq}$.\nThus millimoles of $\\text{FeCl}_2$ oxidized $= \\frac{6}{3} = 2\\text{ mmol}$, which releases $2\\text{ mmol}$ of $\\text{Cl}_2$.\nVolume of $\\text{Cl}_2$ at STP $= 2 \\times 22.4\\text{ mL} = 44.8\\text{ cc}$."
+    },
+    {
+      "qNo": 37,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Some Basic Concept of Organic Chemistry",
+      "questionText": "Correct statement about (I) & (II) is:",
+      "figureSlice": {
+        "pageNumber": 5,
+        "rect": {
+          "x": 0.59,
+          "y": 0.25,
+          "w": 0.165,
+          "h": 0.098
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "I has higher resonance energy than II."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "I has lower resonance energy than II."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Resonance energy of I & II are equal."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Both I & II are antiaromatic compounds."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.525,
+            "y": 0.248,
+            "w": 0.468,
+            "h": 0.182
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "(I) is **anthracene** ($4$ Kekulé structures, $1$ Clar aromatic sextet, RE $\\approx 84\\text{ kcal/mol}$) and (II) is **phenanthrene** ($5$ Kekulé structures, $2$ Clar aromatic sextets, RE $\\approx 92\\text{ kcal/mol}$). Angular fusion in phenanthrene confers greater aromatic stabilization, so **I has lower resonance energy than II**."
+    },
+    {
+      "qNo": 38,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Hydrocarbon",
+      "questionText": "Identify the incorrect statement / statements:\n(i) Alkynes are more reactive than alkenes towards electrophilic addition reaction\n(ii) Alkynes are less reactive than alkenes towards electrophilic addition reaction\n(iii) Alkynes decolourise $\\text{Br}_2$ water\n(iv) Addition of $\\text{HBr}$ to alkenes in presence of peroxide proceeds via Markownikoff's rule",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "(i) & (ii) only"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "(ii) & (iii) only"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "(i) & (iv) only"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "(ii) & (iv) only"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.525,
+            "y": 0.432,
+            "w": 0.468,
+            "h": 0.165
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "- (i) **Incorrect:** Alkynes are less reactive than alkenes toward electrophilic addition because the vinyl carbocation intermediate is less stable and $sp$-carbons hold $\\pi$-electrons tighter.\n- (ii) Correct.\n- (iii) Correct (alkynes undergo bromination and decolourise bromine water).\n- (iv) **Incorrect:** Addition of $\\text{HBr}$ in presence of peroxide follows the **anti-Markownikoff** (Kharasch free-radical) rule.\nHence incorrect statements are **(i) & (iv) only**."
+    },
+    {
+      "qNo": 39,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Some Basic Concept of Organic Chemistry",
+      "questionText": "Which of the following carbon will be deprotonated first on treatment with base.",
+      "figureSlice": {
+        "pageNumber": 5,
+        "rect": {
+          "x": 0.59,
+          "y": 0.63,
+          "w": 0.22,
+          "h": 0.055
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$4$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$5$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$3$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.525,
+            "y": 0.598,
+            "w": 0.468,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Deprotonation at carbon **4** forms a carbanion conjugated with **both** the electron-withdrawing $-\\text{C}\\equiv\\text{N}$ group and the $\\text{C}=\\text{O}$ group (via the alkene / $\\alpha$-position stabilization, making the proton at C-4 the most acidic). Hence carbon **4** is deprotonated first."
+    },
+    {
+      "qNo": 40,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Hydrocarbon",
+      "questionText": "$$\\text{CH}_3-\\text{C}\\equiv\\text{C}-\\text{CH}_3 \\xrightarrow{\\text{Na}/\\text{NH}_3(l)} P \\xrightarrow{\\text{CH}_2\\text{I}_2,\\,\\text{Zn},\\,\\Delta} \\text{final product is:}$$",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Structure (1)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.625,
+              "y": 0.768,
+              "w": 0.095,
+              "h": 0.068
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Structure (2)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.795,
+              "y": 0.768,
+              "w": 0.105,
+              "h": 0.068
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Structure (3)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.625,
+              "y": 0.848,
+              "w": 0.105,
+              "h": 0.076
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Structure (4)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.795,
+              "y": 0.848,
+              "w": 0.108,
+              "h": 0.076
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.525,
+            "y": 0.728,
+            "w": 0.468,
+            "h": 0.2
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "1. Birch reduction ($\\text{Na}/\\text{NH}_3(l)$) reduces $2$-butyne stereoselectively to **trans-2-butene** ($P$).\n2. Simmons–Smith reaction ($\\text{CH}_2\\text{I}_2, \\text{Zn}, \\Delta$) adds a methylene ($:\\text{CH}_2$) stereospecifically *syn* across the double bond, preserving the *trans* geometry of the methyl groups to give **trans-1,2-dimethylcyclopropane** (**Option D**)."
+    },
+    {
+      "qNo": 41,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Some Basic Concept of Organic Chemistry",
+      "questionText": "Give the correct order of initials T or F for following statements. Use T if statement is true and F if it is false.\nI. $\\text{Me}-\\text{CH}=\\text{C}=\\text{C}=\\text{CH}-\\text{Br}$ is optically active.\nII. All optically active compounds are chiral.\nIII. All chiral pyramidal molecules are optically inactive.\nIV. $\\text{CH}_3-\\text{CH}_2-\\text{CH}_2-\\text{COOH}$ and $\\text{CH}_3-\\text{CH}(\\text{COOH})-\\text{CH}_3$ are positional isomers.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "TTTF"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "FTFT"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "FTFF"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "TFTT"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.015,
+            "y": 0.07,
+            "w": 0.478,
+            "h": 0.238
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "- **I (F):** Cumulene with $3$ (odd) consecutive double bonds is planar and has a plane of symmetry (shows geometrical, not optical, isomerism).\n- **II (T):** Every optically active compound is chiral.\n- **III (F):** Chiral pyramidal molecules with high inversion barrier (e.g. chiral phosphines, sulfoxides, rigid bridgehead amines) are optically active.\n- **IV (F):** Butanoic acid and 2-methylpropanoic acid differ in carbon chain skeleton, so they are **chain isomers**, not positional isomers.\nCode: **FTFF**."
+    },
+    {
+      "qNo": 42,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Redox Reactions",
+      "questionText": "$10^{-3}$ mole mixture of ozonized oxygen is used for oxidation of $\\text{I}^{-1/3}$ ($\\text{I}_3^-$) to $\\text{I}_2$ which on reacting with $0.1\\text{ M}$ hypo solution required $48\\text{ ml}$ for complete reaction. Calculate mole $\\%$ of $\\text{O}_3$ in the mixture. [Assume $\\text{O}_2$ does not interfere in the reaction]",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$80\\%$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$20\\%$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$60\\%$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$40\\%$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.015,
+            "y": 0.32,
+            "w": 0.478,
+            "h": 0.132
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Each mole of $\\text{O}_3$ ($n$-factor $= 2$) oxidizes $2\\text{ mol I}_3^-$ to $3\\text{ mol I}_2$, which in turn reacts with $6\\text{ mol}$ hypo ($\\text{Na}_2\\text{S}_2\\text{O}_3$). Moles of hypo consumed $= 0.1 \\times 0.048 = 4.8 \\times 10^{-3}\\text{ mol}$, so moles of $\\text{O}_3 = \\frac{4.8 \\times 10^{-3}}{6} = 0.8 \\times 10^{-3}\\text{ mol}$. Therefore, mole $\\%$ of $\\text{O}_3 = \\frac{0.8 \\times 10^{-3}}{10^{-3}} \\times 100\\% = 80\\%$."
+    },
+    {
+      "qNo": 43,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Some Basic Concept of Organic Chemistry",
+      "questionText": "Which of following represent pair of Diastereomers?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Pair (1)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.11,
+              "y": 0.485,
+              "w": 0.225,
+              "h": 0.068
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Pair (2)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.11,
+              "y": 0.56,
+              "w": 0.285,
+              "h": 0.058
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Pair (3)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.11,
+              "y": 0.62,
+              "w": 0.155,
+              "h": 0.06
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Pair (4)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.11,
+              "y": 0.682,
+              "w": 0.165,
+              "h": 0.056
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.015,
+            "y": 0.46,
+            "w": 0.478,
+            "h": 0.288
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Checking each pair:\n- (1) Both represent *meso*-tartaric acid (identical).\n- (2) *Cis* vs *trans* geometrical isomers across the alkene double bond (with chiral centre) — non-superimposable, non-mirror images $\\implies$ **Diastereomers**!\n- (3) and (4) are identical / enantiomeric pairs.\nHence **Option B**."
+    },
+    {
+      "qNo": 44,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Redox Reactions",
+      "questionText": "Equivalent weight of $\\text{Mn}_2\\text{O}_3$ when it disproportionates to give $\\text{Mn}^{2+}$ and $\\text{Mn}^{+7}$ will be ($M$ represents molecular weight of $\\text{Mn}_2\\text{O}_3$)",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{M}{2}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{M}{8}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{5M}{4}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{5M}{8}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.015,
+            "y": 0.755,
+            "w": 0.478,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "In $\\text{Mn}_2\\text{O}_3$, oxidation state of $\\text{Mn}$ is $+3$ (two $\\text{Mn}$ atoms per molecule).\n- Reduction to $\\text{Mn}^{2+}$: $n_1 = 2 \\times (3 - 2) = 2$.\n- Oxidation to $\\text{Mn}^{+7}$: $n_2 = 2 \\times (7 - 3) = 8$.\nFor disproportionation, equivalent weight is:\n$$E = \\frac{M}{n_1} + \\frac{M}{n_2} = \\frac{M}{2} + \\frac{M}{8} = \\frac{5M}{8}$$"
+    },
+    {
+      "qNo": 45,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Hydrocarbon",
+      "questionText": "When isopentane is subjected to monochlorination, what will be the number of monochlorinated products that contain chiral carbon?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$3$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$1$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$5$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.515,
+            "y": 0.07,
+            "w": 0.475,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Isopentane is $(\\text{CH}_3)_2\\text{CH}-\\text{CH}_2-\\text{CH}_3$. Its $4$ structural monochloro products are:\n1. $\\text{ClCH}_2-\\text{CH}(\\text{CH}_3)-\\text{CH}_2\\text{CH}_3$ (**1-chloro-2-methylbutane** — C-2 is **chiral**).\n2. $(\\text{CH}_3)_2\\text{C}(\\text{Cl})-\\text{CH}_2\\text{CH}_3$ (achiral).\n3. $(\\text{CH}_3)_2\\text{CH}-\\text{CH}(\\text{Cl})-\\text{CH}_3$ (**2-chloro-3-methylbutane** — C-2 is **chiral**).\n4. $(\\text{CH}_3)_2\\text{CH}-\\text{CH}_2-\\text{CH}_2\\text{Cl}$ (achiral).\nThus **2** structural monochlorinated products contain a chiral carbon."
+    },
+    {
+      "qNo": 46,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Redox Reactions",
+      "questionText": "$$\\text{M}^{x+} + \\text{MnO}_4^- \\to \\text{MO}_3^- + \\text{Mn}^{+2} + \\frac{1}{2}\\text{O}_2$$\nIf one mole of $\\text{MnO}_4^-$ oxidises $1.67$ moles of $\\text{M}^{x+}$ to $\\text{MO}_3^-$, what is the value of '$x$' in the reaction?",
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.515,
+            "y": 0.192,
+            "w": 0.475,
+            "h": 0.072
+          }
+        }
+      ],
+      "correctInteger": 2,
+      "solution": "In $\\text{MO}_3^-$, oxidation state of $\\text{M}$ is $+5$. Each $\\text{M}^{x+}$ loses $(5 - x)$ electrons. Each $\\text{MnO}_4^-$ gains $5$ electrons ($\\text{Mn}^{+7} \\to \\text{Mn}^{+2}$).\nEquating equivalents:\n$$1 \\times 5 = 1.67 \\times (5 - x) \\approx \\frac{5}{3}(5 - x) \\implies 5 - x = 3 \\implies x = 2$$"
+    },
+    {
+      "qNo": 47,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Some Basic Concept of Organic Chemistry",
+      "questionText": "$0.2\\text{ gm}$ of an organic compound was analysed by Kjeldahl's method. Ammonia evolved was absorbed in $60\\text{ mL}$ $\\text{N}/5$ $\\text{H}_2\\text{SO}_4$. Unused acid required $40\\text{ ml}$ of $\\text{N}/10$ $\\text{NaOH}$ for complete neutralisation. The percentage of nitrogen in the compound is? [Nearest integer]",
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.515,
+            "y": 0.27,
+            "w": 0.475,
+            "h": 0.112
+          }
+        }
+      ],
+      "correctInteger": 56,
+      "solution": "Total meq of $\\text{H}_2\\text{SO}_4 = 60 \\times \\frac{1}{5} = 12\\text{ meq}$.\nUnused acid meq $= 40 \\times \\frac{1}{10} = 4\\text{ meq}$.\nAcid consumed by $\\text{NH}_3 = 12 - 4 = 8\\text{ meq}$.\n$$\\%\\text{ N} = \\frac{1.4 \\times \\text{meq of NH}_3}{w} = \\frac{1.4 \\times 8}{0.2} = 56\\%$$"
+    },
+    {
+      "qNo": 48,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Some Basic Concept of Organic Chemistry",
+      "questionText": "How many of the following molecules/ions show correct direction of inductive effect?",
+      "figureSlice": {
+        "pageNumber": 6,
+        "rect": {
+          "x": 0.568,
+          "y": 0.43,
+          "w": 0.325,
+          "h": 0.165
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.515,
+            "y": 0.39,
+            "w": 0.475,
+            "h": 0.212
+          }
+        }
+      ],
+      "correctInteger": 7,
+      "solution": "Evaluating the arrow direction (pointing toward the more electronegative / electron-withdrawing group):\n- I ($-\\text{F}$ withdraws): **Correct**.\n- II ($-\\text{CH}_2^-$ pushes $+I$ toward $\\text{CH}_3$): **Correct**.\n- III ($\\text{Cl}$ withdraws from $\\text{CH}=\\text{CH}_2$, arrow wrongly points away from Cl): Incorrect.\n- IV ($sp^2$ vinyl carbon pulls electrons from $sp^3$ $\\text{CH}_3$): **Correct**.\n- V ($\\text{Li}$ is electropositive, pushes toward $\\text{CH}_3$; arrow wrongly points toward Li): Incorrect.\n- VI ($\\text{MgBr}$ pushes $+I$ toward $\\text{CH}_3$): **Correct**.\n- VII ($-\\text{OH}$ pulls $-I$ along chain): **Correct**.\n- VIII ($-\\text{O}^-$ pushes $+I$ toward $\\text{CH}_3$): **Correct**.\n- IX ($-\\text{NH}_3^+$ pulls $-I$): **Correct**.\n- X ($-\\text{C}^-$ pushes outward; arrow points inward): Incorrect.\nTotal correct $= 7$."
+    },
+    {
+      "qNo": 49,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Hydrocarbon",
+      "questionText": "Calculate the number of different carbonyl compounds formed upon reductive ozonolysis of following compound.",
+      "figureSlice": {
+        "pageNumber": 6,
+        "rect": {
+          "x": 0.625,
+          "y": 0.656,
+          "w": 0.235,
+          "h": 0.104
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.515,
+            "y": 0.605,
+            "w": 0.475,
+            "h": 0.16
+          }
+        }
+      ],
+      "correctInteger": 4,
+      "solution": "Cleaving all $\\text{C}=\\text{C}$ double bonds in the given polyene (replacing each $=\\text{C}$ with $=\\text{O}$) produces **4** distinct carbonyl compounds (formaldehyde/acetaldehyde, acetone/ketone fragments, and dicarbonyl fragments from the rings and central chain). Official key: **4**."
+    },
+    {
+      "qNo": 50,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "p Block Elements (Group 13 and 14)",
+      "questionText": "For Boron family ($\\text{B, Al, Ga, In}$ and $\\text{Tl}$):\n$x$: Number of elements which are solid at $40^\\circ\\text{C}$.\n$y$: Period number of element which has highest ionization energy.\n$z$: Period number of most abundant element of group 13.\nReport your answer as $x + 2y + 3z$.",
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.515,
+            "y": 0.772,
+            "w": 0.475,
+            "h": 0.118
+          }
+        }
+      ],
+      "correctInteger": 17,
+      "solution": "- $x = 4$: Gallium melts at $29.8^\\circ\\text{C}$ (liquid at $40^\\circ\\text{C}$), while $\\text{B, Al, In, Tl}$ are all solids at $40^\\circ\\text{C}$.\n- $y = 2$: Boron (Period 2) has the highest first ionization energy in Group 13.\n- $z = 3$: Aluminium (Period 3) is the most abundant metal / Group 13 element in Earth's crust.\nTherefore: $x + 2y + 3z = 4 + 2(2) + 3(3) = 4 + 4 + 9 = 17$."
+    },
+    {
+      "qNo": 51,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Straight Lines",
+      "questionText": "Through the point $P(4, 1)$ a line is drawn to meet the line $3x - y = 0$ at $Q$ where $PQ = \\dfrac{11}{2\\sqrt{2}}$. The equation of line is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$x + y = 5,\\; x - 7y + 3 = 0$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$x - y = 5,\\; x - 7y + 3 = 0$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$x + y = 5,\\; x + 7y + 3 = 0$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$x - y = 5,\\; x + 7y + 3 = 0$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.112,
+            "w": 0.478,
+            "h": 0.135
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Parametrize $Q = (4 + r\\cos\\theta,\\, 1 + r\\sin\\theta)$ with $r = \\pm\\frac{11}{2\\sqrt{2}}$. Substituting into $3x - y = 0$:\n$$3(4 + r\\cos\\theta) - (1 + r\\sin\\theta) = 0 \\implies 11 + r(3\\cos\\theta - \\sin\\theta) = 0$$\nHence $|3\\cos\\theta - \\sin\\theta| = \\frac{11}{|r|} = 2\\sqrt{2}$.\nSquaring: $9\\cos^2\\theta - 6\\sin\\theta\\cos\\theta + \\sin^2\\theta = 8(\\cos^2\\theta + \\sin^2\\theta) \\implies 7\\tan^2\\theta + 6\\tan\\theta - 1 = 0 \\implies (7\\tan\\theta - 1)(\\tan\\theta + 1) = 0$.\nThus slope $m = -1$ (line $x + y = 5$) or $m = \\frac{1}{7}$ (line $x - 7y + 3 = 0$)."
+    },
+    {
+      "qNo": 52,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Limits and Derivatives",
+      "questionText": "$\\displaystyle\\lim_{x \\to 0^+} \\frac{(4^x - 1)^3}{\\sin\\left(\\dfrac{x}{p}\\right)\\ln\\left(1 + \\dfrac{x^2}{3}\\right)}$ is equal to",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$9p(\\ln 4)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$3p(\\ln 4)^3$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$12p(\\ln 4)^3$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$27p(\\ln 4)^2$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.252,
+            "w": 0.478,
+            "h": 0.11
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Using standard limits as $x \\to 0$: $4^x - 1 \\sim x\\ln 4$, $\\sin(x/p) \\sim x/p$, and $\\ln(1 + x^2/3) \\sim x^2/3$:\n$$L = \\lim_{x \\to 0^+} \\frac{(x\\ln 4)^3}{(x/p)(x^2/3)} = 3p(\\ln 4)^3$$"
+    },
+    {
+      "qNo": 53,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Conic Sections",
+      "questionText": "The length of the axes of the conic $9x^2 + 4y^2 - 6x + 4y + 1 = 0$, are",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{1}{2},\\; 9$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$3,\\; \\dfrac{2}{5}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$1,\\; \\dfrac{2}{3}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$3,\\; 2$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.368,
+            "w": 0.478,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Completing the square:\n$$(3x - 1)^2 + (2y + 1)^2 = 1 \\implies \\frac{(x - 1/3)^2}{(1/3)^2} + \\frac{(y + 1/2)^2}{(1/2)^2} = 1$$\nSemi-axes are $a = \\frac{1}{2}$ and $b = \\frac{1}{3}$.\nHence lengths of the major and minor axes are $2a = 1$ and $2b = \\frac{2}{3}$."
+    },
+    {
+      "qNo": 54,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Probability",
+      "questionText": "Consider four boxes, each containing $10$ balls labelled $1, 2, \\dots, 10$. Suppose one ball is randomly drawn from each of the boxes. Denoted by $n_i$, the label of the ball drawn from the $i^{\\text{th}}$ box, ($i = 1, 2, 3, 4$). Then, the number of ways in which the balls can be chosen such that $n_1 < n_2 < n_3 < n_4$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$210$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$82$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$240$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$164$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.468,
+            "w": 0.478,
+            "h": 0.13
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Any selection of $4$ distinct labels from $\\{1, 2, \\dots, 10\\}$ corresponds to a unique strictly increasing sequence $n_1 < n_2 < n_3 < n_4$.\nNumber of ways $= {^{10}C_4} = \\frac{10 \\times 9 \\times 8 \\times 7}{24} = 210$."
+    },
+    {
+      "qNo": 55,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Straight Lines",
+      "questionText": "Match the columns:",
+      "figureSlice": {
+        "pageNumber": 7,
+        "rect": {
+          "x": 0.102,
+          "y": 0.614,
+          "w": 0.39,
+          "h": 0.238
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{I} \\to \\text{P};\\; \\text{II} \\to \\text{Q};\\; \\text{III} \\to \\text{S};\\; \\text{IV} \\to \\text{R}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{I} \\to \\text{R};\\; \\text{II} \\to \\text{S};\\; \\text{III} \\to \\text{Q};\\; \\text{IV} \\to \\text{P}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{I} \\to \\text{R};\\; \\text{II} \\to \\text{Q};\\; \\text{III} \\to \\text{S};\\; \\text{IV} \\to \\text{P}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{I} \\to \\text{Q};\\; \\text{II} \\to \\text{S};\\; \\text{III} \\to \\text{P};\\; \\text{IV} \\to \\text{R}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.6,
+            "w": 0.48,
+            "h": 0.318
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "- **I:** With orthocentre $(0,0)$ and vertices $A(5,-1), B(-2,3)$, $C(h,k)$ satisfies $OC \\perp AB \\implies \\frac{k}{h}\\left(\\frac{4}{-7}\\right) = -1 \\implies 4k = 7h$, and $AC \\perp OB \\implies \\frac{k+1}{h-5}\\left(-\\frac{3}{2}\\right) = -1 \\implies 3k+3 = 2h-10$. Solving gives $(-4,-7)$ ($\\text{I} \\to \\text{P}$).\n- **II:** Point $(-7, 11)$ lies on $x+y=4$ and its distance from $4x+3y-10=0$ is $\\frac{|-28+33-10|}{5} = 1$ ($\\text{II} \\to \\text{Q}$).\n- **III:** $x+y-1=0$ and $x-y+3=0$ are perpendicular; their intersection $(-1,2)$ is the orthocentre ($\\text{III} \\to \\text{S}$).\n- **IV:** $a, c, b$ in AP $\\implies 2c = a + b \\implies \\frac{1}{2}a + \\frac{1}{2}b = c$, concurrent at $\\left(\\frac{1}{2}, \\frac{1}{2}\\right)$ ($\\text{IV} \\to \\text{R}$)."
+    },
+    {
+      "qNo": 56,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Probability",
+      "questionText": "From a well-shuffled pack of $52$ cards, four cards are selected at random. The probability of drawing exactly $2$ spades and exactly $2$ aces is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{1494}{270725}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{1594}{270725}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{1296}{270725}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{1396}{270725}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.525,
+            "y": 0.102,
+            "w": 0.468,
+            "h": 0.14
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Total outcomes $= {^{52}C_4} = 270725$. Split into two disjoint cases:\n- **Case 1 (Ace of spades is chosen):** Choose $1$ more spade from $12$ non-ace spades, $1$ more ace from $3$ non-spade aces, and $1$ card from the remaining $36$ cards: ${^{12}C_1}\\cdot {^3C_1}\\cdot {^{36}C_1} = 12 \\times 3 \\times 36 = 1296$.\n- **Case 2 (Ace of spades is NOT chosen):** Choose $2$ non-ace spades and $2$ non-spade aces: ${^{12}C_2}\\cdot {^3C_2} = 66 \\times 3 = 198$.\nFavourable ways $= 1296 + 198 = 1494$, so $P = \\frac{1494}{270725}$."
+    },
+    {
+      "qNo": 57,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Probability",
+      "questionText": "A moving particle starts at the point $(4, 4)$ and moves until it hits one of the coordinate axes for the first time. When the particle is at the point $(a, b)$, it moves at random to one of the points $(a - 1, b)$, $(a, b - 1)$ or $(a - 1, b - 1)$ each with probability $\\dfrac{1}{3}$, independent of its previous moves. The probability that it will hit the coordinate axes at $(0, 0)$ is $\\dfrac{x}{3^y}$ where $x$ and $y$ are positive integers such that $x$ is not divisible by $3$. Then value of $x + y$ is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$252$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$253$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$152$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$353$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.525,
+            "y": 0.252,
+            "w": 0.468,
+            "h": 0.25
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "To hit the axes for the **first** time at $(0,0)$, the last step must be from $(1,1)$ to $(0,0)$ (diagonal move, prob $1/3$), and the particle must go from $(4,4)$ to $(1,1)$ staying strictly inside $x \\ge 1, y \\ge 1$ — i.e., moving from $(3,3)$ to $(0,0)$ using $d$ diagonal moves, $(3-d)$ left moves, and $(3-d)$ down moves ($0 \\le d \\le 3$):\n$$P = \\frac{1}{3}\\sum_{d=0}^{3} \\frac{(6-d)!}{d!\\,(3-d)!\\,(3-d)!} \\left(\\frac{1}{3}\\right)^{6-d} = \\frac{1}{3^7}\\left(20 + 30\\cdot 3 + 12\\cdot 9 + 1\\cdot 27\\right) = \\frac{20 + 90 + 108 + 27}{3^7} = \\frac{245}{3^7}$$\nSince $245$ is not divisible by $3$, $x = 245$ and $y = 7$, so $x + y = 252$."
+    },
+    {
+      "qNo": 58,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Relations and Functions",
+      "questionText": "If $\\dfrac{1}{a_1}, \\dfrac{1}{a_2}, \\dfrac{1}{a_3}, \\dots, \\dfrac{1}{a_n}$ are in A.P. and $a_1 a_2 + a_2 a_3 + a_3 a_4 + \\dots + a_{n-1} a_n = k a_1 a_n$ then $k$ is equal to",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$n + 1$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$n - 1$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.525,
+            "y": 0.512,
+            "w": 0.468,
+            "h": 0.1
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Let $d = \\frac{1}{a_{i+1}} - \\frac{1}{a_i} = \\frac{a_i - a_{i+1}}{a_i a_{i+1}} \\implies a_i a_{i+1} = \\frac{a_i - a_{i+1}}{d}$.\nSumming from $i = 1$ to $n - 1$:\n$$\\sum_{i=1}^{n-1} a_i a_{i+1} = \\frac{a_1 - a_n}{d} = \\frac{a_1 a_n\\left(\\frac{1}{a_n} - \\frac{1}{a_1}\\right)}{d} = \\frac{a_1 a_n (n - 1)d}{d} = (n - 1)a_1 a_n$$\nHence $k = n - 1$."
+    },
+    {
+      "qNo": 59,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Conic Sections",
+      "questionText": "If the circle $C_1 : x^2 + y^2 = 16$ intersects another circle $C_2$ of radius $5$ in such a manner that the common chord is of maximum length and has a slope equal to $3/4$, then the coordinates of the centre of $C_2$ are:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\left(\\pm\\dfrac{9}{5},\\; \\pm\\dfrac{12}{5}\\right)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\left(\\pm\\dfrac{9}{5},\\; \\mp\\dfrac{12}{5}\\right)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\left(\\pm\\dfrac{12}{5},\\; \\pm\\dfrac{9}{5}\\right)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\left(\\pm\\dfrac{12}{5},\\; \\mp\\dfrac{9}{5}\\right)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.525,
+            "y": 0.62,
+            "w": 0.468,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Maximum length of common chord is the diameter of the smaller circle $C_1$ ($r_1 = 4$, centre $(0,0)$). Thus the line of centres passes through $(0,0)$ perpendicular to the common chord.\nDistance between centres: $d = \\sqrt{r_2^2 - r_1^2} = \\sqrt{5^2 - 4^2} = 3$.\nSlope of common chord is $3/4$, so slope of the line of centres is $-4/3$ ($\\cos\\theta = \\pm\\frac{3}{5}, \\sin\\theta = \\mp\\frac{4}{5}$).\nCentre of $C_2 = \\left(3\\left(\\pm\\frac{3}{5}\\right),\\, 3\\left(\\mp\\frac{4}{5}\\right)\\right) = \\left(\\pm\\frac{9}{5},\\, \\mp\\frac{12}{5}\\right)$."
+    },
+    {
+      "qNo": 60,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Conic Sections",
+      "questionText": "$F_1$ and $F_2$ are the two foci of the ellipse $\\dfrac{x^2}{9} + \\dfrac{y^2}{4} = 1$. Let $P$ be a point on the ellipse such that $|PF_1| = 2|PF_2|$ where $F_1$ and $F_2$ are the two foci of the ellipse. The area of $\\triangle PF_1 F_2$ is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$3$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$4$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\sqrt{5}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{\\sqrt{13}}{2}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.525,
+            "y": 0.77,
+            "w": 0.468,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Here $a = 3, b = 2$, so $c = \\sqrt{a^2 - b^2} = \\sqrt{5}$ and $F_1 F_2 = 2\\sqrt{5}$.\nAlso $PF_1 + PF_2 = 2a = 6$ and $PF_1 = 2PF_2 \\implies PF_1 = 4, PF_2 = 2$.\nCheck Pythagoras: $PF_1^2 + PF_2^2 = 16 + 4 = 20 = (2\\sqrt{5})^2 = F_1 F_2^2$!\nSo $\\triangle PF_1 F_2$ is right-angled at $P$, and its area is $\\frac{1}{2}(4)(2) = 4$."
+    },
+    {
+      "qNo": 61,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Probability",
+      "questionText": "**Statement-1:** Since sample space of the experiment 'A coin is tossed. If it turns up head, a die is thrown' is $\\{(H,1), (H,2), (H,3), (H,4), (H,5), (H,6), T\\}$. $\\therefore$ Prob. of the event $\\{(H,1), (H,2), (H,5)\\}$ is $\\dfrac{3}{7}$.\n**Statement-2:** If all the sample points in the sample space of an experiment are pair wise mutually exclusive, equally likely and exhaustive, then probability of an event $E$ is defined as $P(E) = \\dfrac{\\text{Number of sample points favourable to the event } E}{\\text{Total number of sample points in the sample space}}$.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Statement-1 is true, Statement-2 is true; Statement-2 is not a correct explanation for Statement-1."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Statement-1 is true, Statement-2 is false."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Statement-1 is false, Statement-2 is true."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Statement-1 is true, Statement-2 is true; Statement-2 is a correct explanation for Statement-1."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.075,
+            "w": 0.478,
+            "h": 0.35
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "The sample points are **not equally likely**: $P(T) = \\frac{1}{2}$, whereas $P(H, k) = \\frac{1}{12}$ for each $k$. Hence the true probability of $\\{(H,1),(H,2),(H,5)\\}$ is $\\frac{3}{12} = \\frac{1}{4} \\neq \\frac{3}{7}$ (**Statement-1 is False**). Statement-2 is the exact classical definition of probability (**Statement-2 is True**)."
+    },
+    {
+      "qNo": 62,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Straight Lines",
+      "questionText": "The figure formed by the lines $2x + 5y + 4 = 0$, $5x + 2y + 7 = 0$, $2x + 5y + 3 = 0$ and $5x + 2y + 6 = 0$ is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Square"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Rectangle"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Rhombus"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "None of these"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.435,
+            "w": 0.478,
+            "h": 0.088
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Distance between parallel lines $2x + 5y + 4 = 0$ and $2x + 5y + 3 = 0$ is $d_1 = \\frac{|4 - 3|}{\\sqrt{29}} = \\frac{1}{\\sqrt{29}}$.\nDistance between parallel lines $5x + 2y + 7 = 0$ and $5x + 2y + 6 = 0$ is $d_2 = \\frac{|7 - 6|}{\\sqrt{29}} = \\frac{1}{\\sqrt{29}}$.\nSince $d_1 = d_2$ and the pairs are not perpendicular ($2(5) + 5(2) = 20 \\neq 0$), the parallelogram is a **Rhombus**."
+    },
+    {
+      "qNo": 63,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Conic Sections",
+      "questionText": "The latus rectum of a parabola whose focal chord is $PSQ$ such that $SP = 3$ and $SQ = 2$, is given by:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$24/5$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$12/5$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$6/5$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "None of these"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.53,
+            "w": 0.478,
+            "h": 0.122
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "The semi-latus rectum $2a$ is the harmonic mean of the focal chord segments $SP$ and $SQ$:\n$$\\frac{1}{SP} + \\frac{1}{SQ} = \\frac{1}{a} \\implies \\text{Latus rectum } (4a) = \\frac{4\\,SP\\cdot SQ}{SP + SQ} = \\frac{4 \\times 3 \\times 2}{3 + 2} = \\frac{24}{5}$$"
+    },
+    {
+      "qNo": 64,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Limits and Derivatives",
+      "questionText": "$\\displaystyle\\lim_{x \\to \\infty} \\left(\\sqrt{(x + a)(x + b)} - x\\right) =$",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{a - b}{2}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{a - b}{3}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{a + b}{2}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{a + b}{3}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.652,
+            "w": 0.478,
+            "h": 0.115
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Rationalize the numerator:\n$$\\lim_{x \\to \\infty} \\frac{(x + a)(x + b) - x^2}{\\sqrt{(x + a)(x + b)} + x} = \\lim_{x \\to \\infty} \\frac{(a + b)x + ab}{x\\left(\\sqrt{(1 + a/x)(1 + b/x)} + 1\\right)} = \\frac{a + b}{2}$$"
+    },
+    {
+      "qNo": 65,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Statistics",
+      "questionText": "If the standard deviation of $x_1, x_2, \\dots, x_n$ is $3.5$, then the standard deviation of $-2x_1 - 3, -2x_2 - 3, \\dots, -2x_n - 3$ is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$-7$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$-4$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$7$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$1.75$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.772,
+            "w": 0.478,
+            "h": 0.105
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Standard deviation is unaffected by shift ($-3$) and scales by the absolute value of the multiplier ($|-2| = 2$):\n$$\\sigma_{\\text{new}} = |-2| \\times 3.5 = 7$$"
+    },
+    {
+      "qNo": 66,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Probability",
+      "questionText": "$A, B, C$ in order draw a card from a pack of cards, replacing them after each draw, on condition that the first who draws a spade shall win a prize. Their respective chances of winning are",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{16}{37},\\; \\dfrac{12}{37},\\; \\dfrac{9}{37}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{16}{37},\\; \\dfrac{9}{37},\\; \\dfrac{11}{37}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{1}{2},\\; \\dfrac{1}{3},\\; \\dfrac{1}{6}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "None of these"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.878,
+            "w": 0.478,
+            "h": 0.045
+          }
+        },
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.515,
+            "y": 0.068,
+            "w": 0.475,
+            "h": 0.12
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Probability of drawing a spade is $p = \\frac{1}{4}$ and not drawing a spade is $q = \\frac{3}{4}$.\n$$P(A) = p + q^3 p + q^6 p + \\dots = \\frac{p}{1 - q^3} = \\frac{1/4}{1 - 27/64} = \\frac{16}{37}$$\n$$P(B) = q\\,P(A) = \\frac{3}{4}\\cdot\\frac{16}{37} = \\frac{12}{37}, \\qquad P(C) = q^2\\,P(A) = \\frac{9}{37}$$"
+    },
+    {
+      "qNo": 67,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Relations and Functions",
+      "questionText": "If $a, b$ and $c$ are distinct terms in arithmetic progression and $\\dfrac{1}{a^2}, \\dfrac{1}{b^2}$ and $\\dfrac{1}{c^2}$ are in arithmetic progression, then",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$a = b = c$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$a, b, \\dfrac{c}{2}$ are in A.P."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$-a, b, \\dfrac{c}{2}$ are in G.P."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$-a, b, \\dfrac{c}{2}$ are in A.P."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.502,
+            "y": 0.192,
+            "w": 0.48,
+            "h": 0.24
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Given $2b = a + c$ and $\\frac{2}{b^2} = \\frac{1}{a^2} + \\frac{1}{c^2} = \\frac{(a+c)^2 - 2ac}{a^2 c^2} = \\frac{4b^2 - 2ac}{a^2 c^2}$.\nMultiplying out:\n$$2a^2 c^2 = 4b^4 - 2acb^2 \\implies (ac)^2 + b^2(ac) - 2b^4 = 0 \\implies (ac + 2b^2)(ac - b^2) = 0$$\nSince $a, b, c$ are distinct, $ac \\neq b^2$ (otherwise $(a-c)^2 = 4(b^2 - ac) = 0$). Hence $ac = -2b^2 \\implies b^2 = (-a)\\left(\\frac{c}{2}\\right)$, so $-a, b, \\frac{c}{2}$ are in G.P."
+    },
+    {
+      "qNo": 68,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Conic Sections",
+      "questionText": "The circle $x^2 + y^2 = 4$ cuts the circle $x^2 + y^2 + 2x + 3y - 5 = 0$ in $A$ & $B$. Then the equation of the circle on $AB$ as a diameter is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$13(x^2 + y^2) - 4x - 6y - 50 = 0$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$9(x^2 + y^2) + 8x - 4y + 25 = 0$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$x^2 + y^2 - 5x + 2y + 72 = 0$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$x^2 + y^2 + 5x - 2y = 0$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.502,
+            "y": 0.44,
+            "w": 0.48,
+            "h": 0.15
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Equation of the common chord $AB$ ($S_2 - S_1 = 0$): $2x + 3y - 1 = 0$.\nAny circle through $A, B$ is $(x^2 + y^2 - 4) + \\lambda(2x + 3y - 1) = 0$, whose centre is $(-\\lambda, -\\frac{3\\lambda}{2})$.\nFor $AB$ to be a diameter, the centre must lie on $2x + 3y - 1 = 0$:\n$$2(-\\lambda) + 3\\left(-\\frac{3\\lambda}{2}\\right) - 1 = 0 \\implies -\\frac{13\\lambda}{2} = 1 \\implies \\lambda = -\\frac{2}{13}$$\nSubstituting $\\lambda = -\\frac{2}{13}$ and multiplying by $13$ gives:\n$$13(x^2 + y^2) - 4x - 6y - 50 = 0$$"
+    },
+    {
+      "qNo": 69,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Statistics",
+      "questionText": "If the co-efficient of variation of two distributions are $60\\%$ and $75\\%$ and their standard deviations are $45$ and $40$, then the ratio of their arithmetic means is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$45 : 32$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$9 : 10$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$7 : 8$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$7 : 10$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.502,
+            "y": 0.598,
+            "w": 0.48,
+            "h": 0.105
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Using $\\text{CV} = \\frac{\\sigma}{\\bar{x}} \\times 100$:\n$$\\bar{x}_1 = \\frac{45}{60} \\times 100 = 75, \\qquad \\bar{x}_2 = \\frac{40}{75} \\times 100 = \\frac{160}{3}$$\nRatio $\\frac{\\bar{x}_1}{\\bar{x}_2} = \\frac{75}{160/3} = \\frac{225}{160} = \\frac{45}{32} = 45 : 32$."
+    },
+    {
+      "qNo": 70,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Limits and Derivatives",
+      "questionText": "If $y = \\dfrac{1}{1 + x^{a-b} + x^{c-b}} + \\dfrac{1}{1 + x^{b-c} + x^{a-c}} + \\dfrac{1}{1 + x^{b-a} + x^{c-a}}$ then find $\\dfrac{dy}{dx}$ at $e^{a^{b^c}}$.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$0$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$abc$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2a^b b^c c^a$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$3a^a b^b c^c$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.502,
+            "y": 0.705,
+            "w": 0.48,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Multiply numerator and denominator of the three fractions by $x^b, x^c, x^a$ respectively:\n$$y = \\frac{x^b}{x^b + x^a + x^c} + \\frac{x^c}{x^c + x^b + x^a} + \\frac{x^a}{x^a + x^b + x^c} = 1$$\nSince $y$ is identically constant ($y = 1$), $\\frac{dy}{dx} = 0$ at every point."
+    },
+    {
+      "qNo": 71,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Conic Sections",
+      "questionText": "Let us consider an ellipse whose major and minor axes are $3x + 4y - 7 = 0$ and $4x - 3y - 1 = 0$ respectively. '$P$' is a variable point on the ellipse at any instance; it is given that distance of '$P$' from major and minor axes are $4$ and $5$ respectively. It is also given that maximum distance of '$P$' from minor axis is $5\\sqrt{2}$. If its eccentricity is $\\dfrac{\\lambda}{5}$, then the value of $\\lambda$ is",
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.502,
+            "y": 0.852,
+            "w": 0.48,
+            "h": 0.068
+          }
+        },
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.052,
+            "y": 0.345,
+            "w": 0.435,
+            "h": 0.115
+          }
+        }
+      ],
+      "correctInteger": 3,
+      "solution": "Maximum distance of any point on an ellipse from its minor axis is the semi-major axis $a$, so $a = 5\\sqrt{2} \\implies a^2 = 50$.\nFor point $P$, its coordinates relative to the major/minor axes are $X = 5$ (distance from minor axis) and $Y = 4$ (distance from major axis). Substituting into $\\frac{X^2}{a^2} + \\frac{Y^2}{b^2} = 1$:\n$$\\frac{25}{50} + \\frac{16}{b^2} = 1 \\implies \\frac{16}{b^2} = \\frac{1}{2} \\implies b^2 = 32$$\nEccentricity:\n$$e = \\sqrt{1 - \\frac{b^2}{a^2}} = \\sqrt{1 - \\frac{32}{50}} = \\sqrt{\\frac{18}{50}} = \\sqrt{\\frac{9}{25}} = \\frac{3}{5} \\implies \\lambda = 3$$"
+    },
+    {
+      "qNo": 72,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Limits and Derivatives",
+      "questionText": "$\\displaystyle\\lim_{x \\to 0} \\frac{1 - \\cos mx}{1 - \\cos nx} = \\frac{m^A}{n^B}$, then $A + B$ is",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.015,
+            "y": 0.462,
+            "w": 0.47,
+            "h": 0.06
+          }
+        }
+      ],
+      "correctInteger": 4,
+      "solution": "Using $1 - \\cos\\theta = 2\\sin^2(\\theta/2) \\sim \\frac{\\theta^2}{2}$ as $\\theta \\to 0$:\n$$\\lim_{x \\to 0} \\frac{1 - \\cos mx}{1 - \\cos nx} = \\frac{m^2}{n^2}$$\nComparing with $\\frac{m^A}{n^B}$ gives $A = 2, B = 2$, hence $A + B = 4$."
+    },
+    {
+      "qNo": 73,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Conic Sections",
+      "questionText": "If any two chords be drawn through two points $A$ and $B$ on major axis of an ellipse such that $A$ and $B$ are equidistant from centre of ellipse, then $\\tan\\left(\\dfrac{\\alpha}{2}\\right)\\tan\\left(\\dfrac{\\beta}{2}\\right)\\tan\\left(\\dfrac{\\gamma}{2}\\right)\\tan\\left(\\dfrac{\\delta}{2}\\right) =$ _____, (where $\\alpha, \\beta, \\gamma, \\delta$ are eccentric angles of extremities of chords).",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.015,
+            "y": 0.525,
+            "w": 0.47,
+            "h": 0.075
+          }
+        },
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.55,
+            "y": 0.345,
+            "w": 0.425,
+            "h": 0.075
+          }
+        }
+      ],
+      "correctInteger": 1,
+      "solution": "Let $A = (d, 0)$ and $B = (-d, 0)$. For a chord joining $\\alpha, \\beta$ passing through $(d, 0)$:\n$$\\frac{d}{a}\\cos\\frac{\\alpha + \\beta}{2} = \\cos\\frac{\\alpha - \\beta}{2} \\implies \\tan\\frac{\\alpha}{2}\\tan\\frac{\\beta}{2} = \\frac{d - a}{d + a}$$\nFor the chord joining $\\gamma, \\delta$ passing through $(-d, 0)$:\n$$\\tan\\frac{\\gamma}{2}\\tan\\frac{\\delta}{2} = \\frac{-d - a}{-d + a} = \\frac{d + a}{d - a}$$\nMultiplying both gives $\\tan\\frac{\\alpha}{2}\\tan\\frac{\\beta}{2}\\tan\\frac{\\gamma}{2}\\tan\\frac{\\delta}{2} = 1$."
+    },
+    {
+      "qNo": 74,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Relations and Functions",
+      "questionText": "If $S$ denotes the sum to infinity and $S_n$ the sum of $n$ terms of the series $1 + \\dfrac{1}{2} + \\dfrac{1}{4} + \\dfrac{1}{8} + \\dots$ such that $S - S_n < \\dfrac{1}{1000}$, then the least value of $n$ is",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.505,
+            "y": 0.425,
+            "w": 0.48,
+            "h": 0.105
+          }
+        }
+      ],
+      "correctInteger": 11,
+      "solution": "Here $S = \\frac{1}{1 - 1/2} = 2$ and $S_n = 2\\left(1 - \\frac{1}{2^n}\\right)$, so:\n$$S - S_n = \\frac{2}{2^n} = \\frac{1}{2^{n-1}} < \\frac{1}{1000} \\implies 2^{n-1} > 1000$$\nSince $2^9 = 512 < 1000$ and $2^{10} = 1024 > 1000$, we need $n - 1 \\ge 10 \\implies n = 11$."
+    },
+    {
+      "qNo": 75,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Conic Sections",
+      "questionText": "Equation of circle touching the line $2x - y - 1 = 0$ at $(3, 5)$ & having centre lying on $x + y - 5 = 0$ is $x^2 + y^2 + 2gx + 2fy + c = 0$, then $\\dfrac{5c}{|g + f|}$ is equal to",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.505,
+            "y": 0.53,
+            "w": 0.48,
+            "h": 0.082
+          }
+        }
+      ],
+      "correctInteger": 28,
+      "solution": "The normal to $2x - y - 1 = 0$ at $(3, 5)$ has slope $-\\frac{1}{2}$, so its equation is $x + 2y = 13$.\nIntersecting the normal $x + 2y = 13$ with the centre line $x + y = 5$ gives centre $(-3, 8)$, so $g = 3$ and $f = -8$.\nRadius squared: $r^2 = (3 - (-3))^2 + (5 - 8)^2 = 36 + 9 = 45$.\nThus $c = g^2 + f^2 - r^2 = 9 + 64 - 45 = 28$.\nTherefore:\n$$\\frac{5c}{|g + f|} = \\frac{5 \\times 28}{|3 - 8|} = \\frac{140}{5} = 28$$"
+    }
+  ]
+}

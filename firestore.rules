@@ -1,0 +1,404 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net (Default Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Reusable Hardened Primitives
+    function isSignedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isWorkspaceMember(workspaceId) {
+      return isSignedIn() && exists(/databases/$(database)/documents/workspaces/$(workspaceId)/members/$(request.auth.uid));
+    }
+
+    // Validation Blueprints
+    function isValidWorkspace(data) {
+      return data.keys().hasAll(['ownerUid', 'dreamTitle', 'targetCampus', 'jeeMainDate', 'jeeAdvDate', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerUid', 'rimanUid', 'annuUid', 'dreamTitle', 'dreamSubtitle', 'targetCampus', 'jeeMainGoal', 'jeeAdvGoal', 'jeeMainDate', 'jeeAdvDate', 'trophyResetAt', 'sharedDailyGoalMin', 'sharedWeeklyGoalMin', 'createdAt', 'updatedAt'])
+        && isValidId(data.ownerUid)
+        && data.dreamTitle is string && data.dreamTitle.size() >= 1 && data.dreamTitle.size() <= 120
+        && (!('dreamSubtitle' in data) || (data.dreamSubtitle is string && data.dreamSubtitle.size() <= 240))
+        && data.targetCampus is string && data.targetCampus.size() >= 1 && data.targetCampus.size() <= 80
+        && (!('jeeMainGoal' in data) || (data.jeeMainGoal is string && data.jeeMainGoal.size() <= 80))
+        && (!('jeeAdvGoal' in data) || (data.jeeAdvGoal is string && data.jeeAdvGoal.size() <= 80))
+        && data.jeeMainDate is string && data.jeeMainDate.size() >= 8 && data.jeeMainDate.size() <= 40
+        && data.jeeAdvDate is string && data.jeeAdvDate.size() >= 8 && data.jeeAdvDate.size() <= 40
+        && (!('trophyResetAt' in data) || (data.trophyResetAt is string && data.trophyResetAt.size() <= 40))
+        && (!('sharedDailyGoalMin' in data) || (data.sharedDailyGoalMin is number && data.sharedDailyGoalMin >= 60 && data.sharedDailyGoalMin <= 1440))
+        && (!('sharedWeeklyGoalMin' in data) || (data.sharedWeeklyGoalMin is number && data.sharedWeeklyGoalMin >= 300 && data.sharedWeeklyGoalMin <= 10080))
+        && (!('rimanUid' in data) || (data.rimanUid is string && data.rimanUid.size() <= 128))
+        && (!('annuUid' in data) || (data.annuUid is string && data.annuUid.size() <= 128))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidMember(data) {
+      return data.keys().hasAll(['ownerUid', 'studentId', 'accountId', 'displayName', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerUid', 'studentId', 'accountId', 'displayName', 'targetCollege', 'branchGoal', 'statusText', 'avatarColor', 'avatarDataUrl', 'activeTimer', 'metricsSummary', 'createdAt', 'updatedAt'])
+        && isValidId(data.ownerUid)
+        && data.ownerUid == request.auth.uid
+        && data.studentId in ['riman', 'annu']
+        && data.accountId is string && data.accountId.size() >= 3 && data.accountId.size() <= 32
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 60
+        && (!('targetCollege' in data) || (data.targetCollege is string && data.targetCollege.size() <= 80))
+        && (!('branchGoal' in data) || (data.branchGoal is string && data.branchGoal.size() <= 80))
+        && (!('statusText' in data) || (data.statusText is string && data.statusText.size() <= 140))
+        && (!('avatarColor' in data) || (data.avatarColor is string && data.avatarColor.size() <= 32))
+        && (!('avatarDataUrl' in data) || (data.avatarDataUrl is string && data.avatarDataUrl.size() <= 250000))
+        && (!('activeTimer' in data) || data.activeTimer is map)
+        && (!('metricsSummary' in data) || data.metricsSummary is map)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidDevice(data) {
+      return data.keys().hasAll(['ownerUid', 'studentId', 'deviceName', 'deviceType', 'lastActiveAt', 'createdAt'])
+        && data.keys().hasOnly(['ownerUid', 'studentId', 'deviceName', 'deviceType', 'browserInfo', 'lastActiveAt', 'createdAt'])
+        && isValidId(data.ownerUid)
+        && data.ownerUid == request.auth.uid
+        && data.studentId in ['riman', 'annu']
+        && data.deviceName is string && data.deviceName.size() >= 1 && data.deviceName.size() <= 80
+        && data.deviceType in ['laptop', 'phone', 'tablet', 'desktop']
+        && (!('browserInfo' in data) || (data.browserInfo is string && data.browserInfo.size() <= 120))
+        && data.lastActiveAt is timestamp
+        && data.createdAt is timestamp;
+    }
+
+    function isValidPrivateVaultDoc(data) {
+      return data.keys().hasAll(['ownerUid', 'docType', 'payload', 'updatedAt'])
+        && data.keys().hasOnly(['ownerUid', 'docType', 'payload', 'updatedAt'])
+        && isValidId(data.ownerUid)
+        && data.ownerUid == request.auth.uid
+        && data.docType is string && data.docType.size() >= 1 && data.docType.size() <= 48
+        && data.payload is map
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidStudySession(data) {
+      return data.keys().hasAll(['ownerUid', 'studentId', 'studyDayIST', 'weekKeyIST', 'mode', 'subject', 'activity', 'durationSec', 'createdAt'])
+        && data.keys().hasOnly(['ownerUid', 'studentId', 'studyDayIST', 'weekKeyIST', 'mode', 'subject', 'chapterName', 'activity', 'durationSec', 'note', 'createdAt'])
+        && isValidId(data.ownerUid)
+        && data.ownerUid == request.auth.uid
+        && data.studentId in ['riman', 'annu']
+        && data.studyDayIST is string && data.studyDayIST.size() == 10 && data.studyDayIST.matches('^\\d{4}-\\d{2}-\\d{2}$')
+        && data.weekKeyIST is string && data.weekKeyIST.size() >= 8 && data.weekKeyIST.size() <= 16
+        && data.mode in ['pomodoro', 'stopwatch', 'countdown', 'manual']
+        && data.subject in ['Physics', 'Maths', 'IOC', 'OC', 'PC', 'Mock Test']
+        && (!('chapterName' in data) || (data.chapterName is string && data.chapterName.size() <= 120))
+        && data.activity in ['Lecture', 'Theory', 'Practice', 'PYQ', 'Revision', 'Mock review']
+        && data.durationSec is number && data.durationSec >= 1 && data.durationSec <= 86400
+        && (!('note' in data) || (data.note is string && data.note.size() <= 500))
+        && data.createdAt is timestamp;
+    }
+
+    function isValidDailyQuote(data) {
+      return data.keys().hasAll(['ownerUid', 'studentId', 'studyDayIST', 'quote', 'createdAt'])
+        && data.keys().hasOnly(['ownerUid', 'studentId', 'studyDayIST', 'quote', 'author', 'createdAt'])
+        && isValidId(data.ownerUid)
+        && data.ownerUid == request.auth.uid
+        && data.studentId in ['riman', 'annu']
+        && data.studyDayIST is string && data.studyDayIST.size() == 10
+        && data.quote is string && data.quote.size() >= 1 && data.quote.size() <= 400
+        && (!('author' in data) || (data.author is string && data.author.size() <= 80))
+        && data.createdAt is timestamp;
+    }
+
+    function isValidLibraryItem(data) {
+      return data.keys().hasAll(['ownerUid', 'studentId', 'itemType', 'scope', 'subject', 'title', 'pinned', 'archived', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerUid', 'studentId', 'itemType', 'scope', 'subject', 'title', 'content', 'url', 'pinned', 'archived', 'createdAt', 'updatedAt'])
+        && isValidId(data.ownerUid)
+        && data.studentId in ['riman', 'annu']
+        && data.itemType in ['note', 'file', 'link']
+        && data.scope in ['shared', 'private']
+        && data.subject is string && data.subject.size() >= 1 && data.subject.size() <= 40
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 160
+        && (!('content' in data) || (data.content is string && data.content.size() <= 20000))
+        && (!('url' in data) || (data.url is string && data.url.size() <= 1000))
+        && data.pinned is bool
+        && data.archived is bool
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidChatMessage(data) {
+      return data.keys().hasAll(['ownerUid', 'studentId', 'text', 'pinned', 'edited', 'deletedForAll', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerUid', 'studentId', 'clientMessageId', 'text', 'replyToId', 'replyPreview', 'attachmentName', 'attachmentType', 'pinned', 'edited', 'deletedForAll', 'readByBuddyAt', 'createdAt', 'updatedAt'])
+        && isValidId(data.ownerUid)
+        && data.studentId in ['riman', 'annu']
+        && (!('clientMessageId' in data) || (data.clientMessageId is string && data.clientMessageId.size() <= 128))
+        && data.text is string && data.text.size() <= 2000
+        && (!('replyToId' in data) || (data.replyToId is string && data.replyToId.size() <= 128))
+        && (!('replyPreview' in data) || (data.replyPreview is string && data.replyPreview.size() <= 160))
+        && (!('attachmentName' in data) || (data.attachmentName is string && data.attachmentName.size() <= 160))
+        && (!('attachmentType' in data) || (data.attachmentType is string && data.attachmentType.size() <= 120))
+        && (!('readByBuddyAt' in data) || (data.readByBuddyAt is string && data.readByBuddyAt.size() <= 40))
+        && data.pinned is bool
+        && data.edited is bool
+        && data.deletedForAll is bool
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAuditEvent(data) {
+      return data.keys().hasAll(['ownerUid', 'studentId', 'action', 'detail', 'createdAt'])
+        && data.keys().hasOnly(['ownerUid', 'studentId', 'action', 'detail', 'createdAt'])
+        && isValidId(data.ownerUid)
+        && data.ownerUid == request.auth.uid
+        && data.studentId in ['riman', 'annu']
+        && data.action is string && data.action.size() >= 1 && data.action.size() <= 64
+        && data.detail is string && data.detail.size() >= 1 && data.detail.size() <= 240
+        && data.createdAt is timestamp;
+    }
+
+    function isValidTestAttempt(data) {
+      return data.keys().hasAll(['ownerUid', 'studentId', 'kind', 'exam', 'title', 'score', 'maxMarks', 'correct', 'wrong', 'unattempted', 'accuracy', 'studyDayIST', 'weekKeyIST', 'shareWithBuddy', 'createdAt'])
+        && data.keys().hasOnly(['ownerUid', 'studentId', 'kind', 'exam', 'title', 'subject', 'score', 'maxMarks', 'correct', 'wrong', 'unattempted', 'accuracy', 'durationSec', 'studyDayIST', 'weekKeyIST', 'shareWithBuddy', 'createdAt'])
+        && isValidId(data.ownerUid)
+        && data.ownerUid == request.auth.uid
+        && data.studentId in ['riman', 'annu']
+        && data.kind in ['practice_cbt', 'chapter_mock', 'full_mock']
+        && data.exam in ['jee_main', 'jee_advanced', 'practice']
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 160
+        && (!('subject' in data) || (data.subject is string && data.subject.size() <= 40))
+        && data.score is number && data.score >= -500 && data.score <= 1000
+        && data.maxMarks is number && data.maxMarks >= 1 && data.maxMarks <= 1000
+        && data.correct is number && data.correct >= 0 && data.correct <= 300
+        && data.wrong is number && data.wrong >= 0 && data.wrong <= 300
+        && data.unattempted is number && data.unattempted >= 0 && data.unattempted <= 300
+        && data.accuracy is number && data.accuracy >= 0 && data.accuracy <= 100
+        && (!('durationSec' in data) || (data.durationSec is number && data.durationSec >= 0 && data.durationSec <= 43200))
+        && data.studyDayIST is string && data.studyDayIST.size() == 10
+        && data.weekKeyIST is string && data.weekKeyIST.size() >= 8 && data.weekKeyIST.size() <= 16
+        && data.shareWithBuddy is bool
+        && data.createdAt is timestamp;
+    }
+
+    // Connection health check (read-only)
+    match /test/connection {
+      allow get: if isSignedIn();
+    }
+
+    // Workspace Root
+    match /workspaces/{workspaceId} {
+      allow get: if isSignedIn() && isValidId(workspaceId) && (
+        resource == null ||
+        existing().ownerUid == request.auth.uid ||
+        existing().rimanUid == request.auth.uid ||
+        existing().annuUid == request.auth.uid ||
+        isWorkspaceMember(workspaceId)
+      );
+      allow create: if isSignedIn()
+        && isValidId(workspaceId)
+        && isValidWorkspace(incoming())
+        && incoming().ownerUid == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isSignedIn()
+        && isValidId(workspaceId)
+        && isValidWorkspace(incoming())
+        && incoming().ownerUid == existing().ownerUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          // Action 1: Member updates dream/exam dates/shared goals/trophy reset
+          (isWorkspaceMember(workspaceId)
+            && incoming().diff(existing()).affectedKeys().hasOnly(['dreamTitle', 'dreamSubtitle', 'targetCampus', 'jeeMainGoal', 'jeeAdvGoal', 'jeeMainDate', 'jeeAdvDate', 'trophyResetAt', 'sharedDailyGoalMin', 'sharedWeeklyGoalMin', 'updatedAt']))
+          ||
+          // Action 2: Second student claims open slot
+          (incoming().diff(existing()).affectedKeys().hasOnly(['rimanUid', 'updatedAt']) && (!('rimanUid' in existing()) || existing().rimanUid == '') && incoming().rimanUid == request.auth.uid)
+          ||
+          (incoming().diff(existing()).affectedKeys().hasOnly(['annuUid', 'updatedAt']) && (!('annuUid' in existing()) || existing().annuUid == '') && incoming().annuUid == request.auth.uid)
+        );
+
+      // Members subcollection (Public within workspace, zero PII)
+      match /members/{uid} {
+        allow get: if isSignedIn() && isValidId(uid) && (request.auth.uid == uid || isWorkspaceMember(workspaceId));
+        allow list: if isWorkspaceMember(workspaceId) && (existing().studentId in ['riman', 'annu']);
+        allow create: if isOwner(uid)
+          && isValidId(uid)
+          && isValidMember(incoming())
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && exists(/databases/$(database)/documents/workspaces/$(workspaceId));
+        allow update: if isOwner(uid)
+          && isValidId(uid)
+          && isValidMember(incoming())
+          && incoming().ownerUid == existing().ownerUid
+          && incoming().studentId == existing().studentId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'targetCollege', 'branchGoal', 'statusText', 'avatarColor', 'avatarDataUrl', 'activeTimer', 'metricsSummary', 'updatedAt']);
+      }
+
+      // Devices subcollection (Owner manages own devices; member can list workspace devices for transparency)
+      match /devices/{deviceId} {
+        allow get: if isWorkspaceMember(workspaceId) && isValidId(deviceId);
+        allow list: if isWorkspaceMember(workspaceId) && (existing().ownerUid == request.auth.uid || existing().studentId in ['riman', 'annu']);
+        allow create: if isSignedIn()
+          && isValidId(deviceId)
+          && isValidDevice(incoming())
+          && incoming().createdAt == request.time
+          && incoming().lastActiveAt == request.time
+          && isWorkspaceMember(workspaceId);
+        allow update: if isSignedIn()
+          && isValidId(deviceId)
+          && isValidDevice(incoming())
+          && existing().ownerUid == request.auth.uid
+          && incoming().ownerUid == existing().ownerUid
+          && incoming().studentId == existing().studentId
+          && incoming().createdAt == existing().createdAt
+          && incoming().lastActiveAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['deviceName', 'browserInfo', 'lastActiveAt']);
+        allow delete: if isSignedIn() && isValidId(deviceId) && existing().ownerUid == request.auth.uid;
+      }
+
+      // Private Vault (Strictly Owner-Only — PII & Personal Secrets)
+      match /private/{uid}/vault/{docId} {
+        allow get: if isOwner(uid) && isValidId(docId);
+        allow list: if isOwner(uid) && existing().ownerUid == request.auth.uid;
+        allow create: if isOwner(uid)
+          && isValidId(docId)
+          && isValidPrivateVaultDoc(incoming())
+          && incoming().updatedAt == request.time
+          && isWorkspaceMember(workspaceId);
+        allow update: if isOwner(uid)
+          && isValidId(docId)
+          && isValidPrivateVaultDoc(incoming())
+          && existing().ownerUid == request.auth.uid
+          && incoming().ownerUid == existing().ownerUid
+          && incoming().docType == existing().docType
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['payload', 'updatedAt']);
+        allow delete: if isOwner(uid) && isValidId(docId) && existing().ownerUid == request.auth.uid;
+      }
+
+      // Study Sessions
+      match /studySessions/{sessionId} {
+        allow get: if isWorkspaceMember(workspaceId) && isValidId(sessionId);
+        allow list: if isWorkspaceMember(workspaceId) && (existing().studentId in ['riman', 'annu']);
+        allow create: if isSignedIn()
+          && isValidId(sessionId)
+          && isValidStudySession(incoming())
+          && incoming().createdAt == request.time
+          && isWorkspaceMember(workspaceId);
+        allow delete: if isSignedIn() && isValidId(sessionId) && existing().ownerUid == request.auth.uid;
+      }
+
+      // Daily Quote Exchange
+      match /dailyQuotes/{quoteId} {
+        allow get: if isWorkspaceMember(workspaceId) && isValidId(quoteId);
+        allow list: if isWorkspaceMember(workspaceId) && (existing().studentId in ['riman', 'annu']);
+        allow create: if isSignedIn()
+          && isValidId(quoteId)
+          && isValidDailyQuote(incoming())
+          && incoming().createdAt == request.time
+          && isWorkspaceMember(workspaceId);
+        allow delete: if isSignedIn() && isValidId(quoteId) && existing().ownerUid == request.auth.uid;
+      }
+
+      // Shared & Private Library Items
+      match /libraryItems/{itemId} {
+        allow get: if isWorkspaceMember(workspaceId) && isValidId(itemId) && (existing().scope == 'shared' || existing().ownerUid == request.auth.uid);
+        allow list: if isWorkspaceMember(workspaceId) && (existing().scope == 'shared' || existing().ownerUid == request.auth.uid);
+        allow create: if isSignedIn()
+          && isValidId(itemId)
+          && isValidLibraryItem(incoming())
+          && incoming().ownerUid == request.auth.uid
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && isWorkspaceMember(workspaceId);
+        allow update: if isSignedIn()
+          && isValidId(itemId)
+          && isValidLibraryItem(incoming())
+          && incoming().ownerUid == existing().ownerUid
+          && incoming().studentId == existing().studentId
+          && incoming().itemType == existing().itemType
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && (
+            // Tier 1 (Owner): full edit of non-immutable fields
+            (existing().ownerUid == request.auth.uid
+              && incoming().diff(existing()).affectedKeys().hasOnly(['title', 'content', 'url', 'subject', 'scope', 'pinned', 'archived', 'updatedAt']))
+            ||
+            // Tier 2 (Study Buddy on shared item): pin/unpin only
+            (isWorkspaceMember(workspaceId) && existing().scope == 'shared'
+              && incoming().diff(existing()).affectedKeys().hasOnly(['pinned', 'updatedAt']))
+          );
+        allow delete: if isSignedIn() && isValidId(itemId) && existing().ownerUid == request.auth.uid;
+      }
+
+      // Together Chat Messages
+      match /messages/{messageId} {
+        allow get: if isWorkspaceMember(workspaceId) && isValidId(messageId);
+        allow list: if isWorkspaceMember(workspaceId) && (existing().studentId in ['riman', 'annu']);
+        allow create: if isSignedIn()
+          && isValidId(messageId)
+          && isValidChatMessage(incoming())
+          && incoming().ownerUid == request.auth.uid
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time
+          && isWorkspaceMember(workspaceId);
+        allow update: if isSignedIn()
+          && isValidId(messageId)
+          && isValidChatMessage(incoming())
+          && incoming().ownerUid == existing().ownerUid
+          && incoming().studentId == existing().studentId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && (
+            // Tier 1 (Sender): edit text, deleteForAll, or toggle pin
+            (existing().ownerUid == request.auth.uid
+              && incoming().diff(existing()).affectedKeys().hasOnly(['text', 'edited', 'deletedForAll', 'pinned', 'updatedAt']))
+            ||
+            // Tier 2 (Study Buddy): toggle pin or record read receipt only
+            (isWorkspaceMember(workspaceId)
+              && incoming().diff(existing()).affectedKeys().hasOnly(['pinned', 'readByBuddyAt', 'updatedAt']))
+          );
+        allow delete: if isSignedIn() && isValidId(messageId) && existing().ownerUid == request.auth.uid;
+      }
+
+      // Test Attempts (Practice CBT, Chapter Mocks, Full Mocks)
+      match /testAttempts/{attemptId} {
+        allow get: if isWorkspaceMember(workspaceId) && isValidId(attemptId) && (existing().shareWithBuddy == true || existing().ownerUid == request.auth.uid);
+        allow list: if isWorkspaceMember(workspaceId) && (existing().shareWithBuddy == true || existing().ownerUid == request.auth.uid);
+        allow create: if isSignedIn()
+          && isValidId(attemptId)
+          && isValidTestAttempt(incoming())
+          && incoming().createdAt == request.time
+          && isWorkspaceMember(workspaceId);
+        allow delete: if isSignedIn() && isValidId(attemptId) && existing().ownerUid == request.auth.uid;
+      }
+
+      // Together Security & PIN Audit Trail (Strictly Owner-Only Append-Only)
+      match /auditEvents/{eventId} {
+        allow get: if isWorkspaceMember(workspaceId) && isValidId(eventId) && existing().ownerUid == request.auth.uid;
+        allow list: if isWorkspaceMember(workspaceId) && existing().ownerUid == request.auth.uid;
+        allow create: if isSignedIn()
+          && isValidId(eventId)
+          && isValidAuditEvent(incoming())
+          && incoming().createdAt == request.time
+          && isWorkspaceMember(workspaceId);
+      }
+    }
+  }
+}

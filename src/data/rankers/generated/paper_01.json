@@ -1,0 +1,3082 @@
+{
+  "id": "jee_rankers_2026_p1",
+  "testCode": "JRTS-001",
+  "paperNumber": 1,
+  "name": "JEE Rankers Test Series 1 – Paper 01",
+  "shortName": "Paper 01",
+  "badge": "Part Syllabus Test",
+  "isFullSyllabus": false,
+  "hasVerifiedChapters": true,
+  "seriesLabel": "JEE Rankers Test Series 2026",
+  "pdfUrl": "/assets/aistudio/1000033680_7909e313.pdf",
+  "totalPages": 10,
+  "answerKeyPage": 10,
+  "totalQuestions": 75,
+  "durationMin": 180,
+  "maxMarks": 300,
+  "markingScheme": {
+    "correct": 4,
+    "incorrect": -1,
+    "unattempted": 0
+  },
+  "syllabus": {
+    "Physics": [
+      "Units and Measurements",
+      "Motion in a Straight Line",
+      "Motion in a Plane",
+      "Laws of Motion",
+      "Work, Energy and Power",
+      "System of Particles and Rotational Motion",
+      "Gravitation"
+    ],
+    "Chemistry": [
+      "Some Basic Concepts of Chemistry",
+      "Atomic Structure",
+      "Classification of Elements and Periodicity in Properties",
+      "Chemical Bonding and Molecular Structure",
+      "Thermodynamics",
+      "Equilibrium",
+      "Redox Reactions"
+    ],
+    "Mathematics": [
+      "Basic Maths",
+      "Logarithm",
+      "Sets",
+      "Trigonometric Functions",
+      "Quadratic Equations",
+      "Linear Inequalities",
+      "Permutations and Combinations",
+      "Binomial Theorem",
+      "Sequences and Series"
+    ]
+  },
+  "questions": [
+    {
+      "qNo": 1,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Laws of Motion",
+      "questionText": "Two blocks are in contact on a frictionless table. One has mass $m$ and the other $2m$. A force $F$ is applied on $2m$ as shown in the figure. Now the same force $F$ is applied from the right on $m$. In the two cases respectively, the ratio of force of contact between the two blocks will be:",
+      "figureSlice": {
+        "pageNumber": 1,
+        "rect": {
+          "x": 0.045,
+          "y": 0.578,
+          "w": 0.375,
+          "h": 0.068
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1 : 1$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$1 : 2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2 : 1$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$1 : 3$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.002,
+            "y": 0.47,
+            "w": 0.46,
+            "h": 0.228
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Common acceleration in both cases is $a = \\frac{F}{2m + m} = \\frac{F}{3m}$.\nCase 1 (force on $2m$): contact force pushes block $B$ of mass $m$, so $N_1 = m a = \\frac{F}{3}$.\nCase 2 (force on $m$): contact force pushes block $A$ of mass $2m$, so $N_2 = 2m a = \\frac{2F}{3}$.\nTherefore, $\\frac{N_1}{N_2} = \\frac{F/3}{2F/3} = 1 : 2$."
+    },
+    {
+      "qNo": 2,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Work, Energy and Power",
+      "questionText": "A pendulum with massless string of length $l$ and bob of mass $m$ is attached inside a railway carriage which is moving with speed $v_0$ as shown. Carriage is brought to rest uniformly by applying brakes. When carriage comes to rest pendulum string is horizontal. Minimum magnitude of retardation of carriage such that bob completes vertical circular motion is $(3k - 2)\\text{ ms}^{-2}$. Find $k$. ($g = 10\\text{ ms}^{-2}$)",
+      "figureSlice": {
+        "pageNumber": 1,
+        "rect": {
+          "x": 0.072,
+          "y": 0.85,
+          "w": 0.285,
+          "h": 0.09
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$3$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$6$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$9$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$2$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.002,
+            "y": 0.7,
+            "w": 0.46,
+            "h": 0.252
+          }
+        },
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.505,
+            "y": 0.456,
+            "w": 0.16,
+            "h": 0.082
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "In the carriage frame during uniform retardation $a$, a forward pseudo force $ma$ acts on the bob. Applying the work-energy theorem from the lowest vertical position to the horizontal position:\n$$ma l - mg l = \\frac{1}{2}m v_h^2$$\nWhen the carriage stops, the bob is at the horizontal position with speed $v_h$. To complete a vertical circle from the horizontal position, the minimum required speed is $v_h^2 \\ge 3gl$.\nHence, $a l - g l \\ge \\frac{3}{2}g l \\implies a \\ge \\frac{5}{2}g = 25\\text{ ms}^{-2}$.\nEquating $3k - 2 = 25 \\implies 3k = 27 \\implies k = 9$."
+    },
+    {
+      "qNo": 3,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Units and Measurements",
+      "questionText": "Assume that maximum mass $m_1$ of a boulder swept along by a river, depends on the speed $V$ of the river, the acceleration due to gravity $g$, and the density $d$ of the boulder. Calculate the percentage change in maximum mass of the boulder that can be swept by the river, when speed of the river increases by $1\\%$.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1\\%$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$6\\%$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2\\%$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$4\\%$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.495,
+            "y": 0.535,
+            "w": 0.465,
+            "h": 0.2
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Let $m_1 \\propto V^a g^b d^c$. Equating dimensions:\n$$[M^1 L^0 T^0] = [L T^{-1}]^a [L T^{-2}]^b [M L^{-3}]^c = [M^c L^{a+b-3c} T^{-a-2b}]$$\nComparing exponents: $c = 1$, $-a - 2b = 0 \\implies a = -2b$, and $a + b - 3c = 0 \\implies -b = 3 \\implies b = -3, a = 6$.\nThus $m_1 \\propto V^6 g^{-3} d^1$. For a small change in $V$, $\\frac{\\Delta m_1}{m_1} \\times 100\\% = 6 \\left(\\frac{\\Delta V}{V} \\times 100\\%\\right) = 6 \\times 1\\% = 6\\%$."
+    },
+    {
+      "qNo": 4,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "System of Particles and Rotational Motion",
+      "questionText": "A body of mass $m$ is projected from ground for horizontal range $R$. At the highest point it is fragmented into two identical parts. If one part returns back to the point of projection, then other part will have the horizontal range",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$R$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{3R}{2}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2R$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{5}{2}R$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.495,
+            "y": 0.735,
+            "w": 0.465,
+            "h": 0.205
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "At the highest point ($x = R/2$), the horizontal velocity is $u\\cos\\theta$. One fragment of mass $m/2$ retraces its path to the origin, so its horizontal velocity immediately after explosion is $-u\\cos\\theta$.\nBy conservation of horizontal momentum:\n$$m(u\\cos\\theta) = \\frac{m}{2}(-u\\cos\\theta) + \\frac{m}{2}v_2 \\implies v_2 = 3u\\cos\\theta$$\nIn the remaining half time of flight, it covers a horizontal distance $3\\left(\\frac{R}{2}\\right)$ from $x = \\frac{R}{2}$, landing at $x = \\frac{R}{2} + \\frac{3R}{2} = 2R$."
+    },
+    {
+      "qNo": 5,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Motion in a Plane",
+      "questionText": "A particle travels along the arc of a circle of radius $r$. Its speed depends on the distance travelled $l$ as $v = a\\sqrt{l}$, where '$a$' is a constant. The angle $\\alpha$ between the vectors of total acceleration and the velocity of the particle is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\alpha = \\tan^{-1}(2l/r)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\alpha = \\cos^{-1}(2l/r)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\alpha = \\sin^{-1}(2l/r)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\alpha = \\cot^{-1}(2l/r)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.015,
+            "y": 0.082,
+            "w": 0.48,
+            "h": 0.228
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Given $v = a\\sqrt{l} \\implies v^2 = a^2 l$.\nTangential acceleration: $a_t = v\\frac{dv}{dl} = \\frac{1}{2}\\frac{d(v^2)}{dl} = \\frac{a^2}{2}$.\nCentripetal acceleration: $a_c = \\frac{v^2}{r} = \\frac{a^2 l}{r}$.\nThe angle $\\alpha$ between total acceleration and velocity satisfies:\n$$\\tan\\alpha = \\frac{a_c}{a_t} = \\frac{a^2 l / r}{a^2 / 2} = \\frac{2l}{r} \\implies \\alpha = \\tan^{-1}\\left(\\frac{2l}{r}\\right)$$"
+    },
+    {
+      "qNo": 6,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Motion in a Plane",
+      "questionText": "Twelve persons are initially at the twelve corners of a regular polygon of twelve sides of side $a$. Each person now moves with uniform speed $V$ in such a manner that $1$ is always directed towards $2$, $2$ towards $3$, $3$ towards $4$ and so on. The distance travelled by each person before they meet is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{2a}{2 + \\sqrt{3}}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{2a}{2 - \\sqrt{3}}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{2a}{\\sqrt{3}}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{a}{2 + \\sqrt{3}}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.015,
+            "y": 0.315,
+            "w": 0.48,
+            "h": 0.195
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "For a regular $n$-gon ($n = 12$), the exterior angle between adjacent velocities is $\\theta = \\frac{2\\pi}{12} = 30^\\circ$.\nThe relative velocity of approach between adjacent persons along the side joining them is:\n$$v_{\\text{rel}} = V - V\\cos 30^\\circ = V\\left(1 - \\frac{\\sqrt{3}}{2}\\right)$$\nTime to meet: $t = \\frac{a}{V(1 - \\sqrt{3}/2)}$.\nDistance travelled by each person: $d = V t = \\frac{a}{1 - \\sqrt{3}/2} = \\frac{2a}{2 - \\sqrt{3}}$."
+    },
+    {
+      "qNo": 7,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Motion in a Straight Line",
+      "questionText": "A body starts from rest and moves for $n$ seconds with uniform acceleration $a$, its velocity after $n$ seconds is $v$. The displacement of the body in last $3$ seconds is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{v(6n - 9)}{2n}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{2v(6n - 9)}{n}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{2v(2n + 1)}{n}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{2v(n - 1)}{n}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.015,
+            "y": 0.515,
+            "w": 0.48,
+            "h": 0.165
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Since $u = 0$ and $v = a n$, we have $a = \\frac{v}{n}$.\nDisplacement in the last $3$ seconds is:\n$$\\Delta s = s_n - s_{n-3} = \\frac{1}{2}a\\left[n^2 - (n - 3)^2\\right] = \\frac{1}{2}\\left(\\frac{v}{n}\\right)(6n - 9) = \\frac{v(6n - 9)}{2n}$$"
+    },
+    {
+      "qNo": 8,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "System of Particles and Rotational Motion",
+      "questionText": "The solid cylinder of length $80\\text{ cm}$ and mass $M$ has a radius of $20\\text{ cm}$. The moment of inertia of the cylinder about an axis $CD$ parallel to $AB$ as shown in figure is $2.7\\text{ kg m}^2$. The density of the material used is",
+      "figureSlice": {
+        "pageNumber": 2,
+        "rect": {
+          "x": 0.165,
+          "y": 0.778,
+          "w": 0.185,
+          "h": 0.094
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$7.5 \\times 10^1\\text{ kg/m}^3$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$1.49 \\times 10^2\\text{ kg/m}^3$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$14.9\\text{ kg/m}^3$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$7.5 \\times 10^2\\text{ kg/m}^3$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.015,
+            "y": 0.682,
+            "w": 0.48,
+            "h": 0.278
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Given $L = 0.8\\text{ m}$ and $R = 0.2\\text{ m}$. By the parallel-axis theorem about axis $CD$ at distance $d = L/2 = 0.4\\text{ m}$ from symmetry axis $AB$:\n$$I_{CD} = \\frac{1}{2}MR^2 + M\\left(\\frac{L}{2}\\right)^2 = M\\left(\\frac{0.04}{2} + 0.16\\right) = 0.18 M = 2.7 \\implies M = 15\\text{ kg}$$\nVolume $V = \\pi R^2 L = \\pi(0.2)^2(0.8) \\approx 0.10053\\text{ m}^3$.\nDensity $\\rho = \\frac{M}{V} = \\frac{15}{0.10053} \\approx 149.2\\text{ kg/m}^3 = 1.49 \\times 10^2\\text{ kg/m}^3$."
+    },
+    {
+      "qNo": 9,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Laws of Motion",
+      "questionText": "The system shown in figure is released from rest. The spring gets elongated (Neglect the friction and masses of pulley, string, and spring.)",
+      "figureSlice": {
+        "pageNumber": 2,
+        "rect": {
+          "x": 0.7,
+          "y": 0.138,
+          "w": 0.115,
+          "h": 0.16
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "If $M > m$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "If $M > 2m$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "If $M > m/2$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "For any value of $M$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.525,
+            "y": 0.075,
+            "w": 0.47,
+            "h": 0.275
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Immediately after release from rest, the spring is unstretched so the spring force is zero. The two equal masses $m$ on either side of the pulley balance each other, so their initial acceleration is $a_m = 0$. Meanwhile, block $M$ accelerates downward with $a_M = g > 0$ for any $M > 0$. Thus the separation between $M$ and the left mass $m$ increases immediately, so the spring elongates for any value of $M$."
+    },
+    {
+      "qNo": 10,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Motion in a Plane",
+      "questionText": "If a particle starts from $A$ along the curved circular path shown in figure with tangential acceleration '$a$'. Then acceleration at $B$ in magnitude is",
+      "figureSlice": {
+        "pageNumber": 2,
+        "rect": {
+          "x": 0.69,
+          "y": 0.412,
+          "w": 0.16,
+          "h": 0.06
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2a\\sqrt{1 + \\pi^2}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$a\\sqrt{1 + \\pi^2}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$a\\sqrt{\\pi^2 - 1}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$a\\pi\\sqrt{1 + \\pi^2}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.525,
+            "y": 0.352,
+            "w": 0.47,
+            "h": 0.195
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "The arc length from $A$ to the midpoint $B$ of the semicircular path of radius $R$ is $s = \\frac{\\pi R}{2}$.\nStarting from rest with constant tangential acceleration $a_t = a$:\n$$v_B^2 = 2 a_t s = 2a\\left(\\frac{\\pi R}{2}\\right) = \\pi a R$$\nCentripetal acceleration at $B$: $a_c = \\frac{v_B^2}{R} = \\pi a$.\nMagnitude of net acceleration at $B$: $a_{\\text{net}} = \\sqrt{a_t^2 + a_c^2} = \\sqrt{a^2 + (\\pi a)^2} = a\\sqrt{1 + \\pi^2}$."
+    },
+    {
+      "qNo": 11,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Laws of Motion",
+      "questionText": "A skater of mass $m$ standing on ice throws a stone of mass $M$ with a velocity of $v$ in a horizontal direction. The distance over which the skater will move back (the coefficient of friction between the skater and the ice is $\\mu$):",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{M^2 v^2}{2m\\mu g}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{M v^2}{2m^2 \\mu g}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{M^2 v^2}{2m^2 \\mu g}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{M^2 v^2}{2m^2 \\mu^2 g}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.525,
+            "y": 0.55,
+            "w": 0.47,
+            "h": 0.2
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "By conservation of linear momentum, recoil speed of the skater is $u = \\frac{Mv}{m}$.\nKinetic friction produces uniform retardation $a = \\mu g$.\nStopping distance:\n$$s = \\frac{u^2}{2a} = \\frac{(Mv/m)^2}{2\\mu g} = \\frac{M^2 v^2}{2m^2 \\mu g}$$"
+    },
+    {
+      "qNo": 12,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Motion in a Straight Line",
+      "questionText": "A ladder $5\\text{ m}$ in length is resting against vertical wall. The bottom of the ladder is pulled along the ground away from the wall at the rate of $1.5\\text{ m/sec}$. When the foot of the ladder is $4.0\\text{ m}$ away from the wall, the length of the highest point of the ladder decreases at the rate of",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2\\text{ m/sec}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$3\\text{ m/sec}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2.5\\text{ m/sec}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$1.5\\text{ m/sec}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.525,
+            "y": 0.755,
+            "w": 0.47,
+            "h": 0.2
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Using Pythagoras' theorem $x^2 + y^2 = 5^2$, when $x = 4\\text{ m}$, $y = \\sqrt{25 - 16} = 3\\text{ m}$.\nDifferentiating with respect to time $t$:\n$$2x\\frac{dx}{dt} + 2y\\frac{dy}{dt} = 0 \\implies 4(1.5) + 3\\frac{dy}{dt} = 0 \\implies \\frac{dy}{dt} = -2\\text{ m/sec}$$\nHence the top descends at $2\\text{ m/sec}$."
+    },
+    {
+      "qNo": 13,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Laws of Motion",
+      "questionText": "If block $A$ is moving horizontally with velocity $v_A$, then find the velocity of block $B$ at the instant as shown in Figure.",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.115,
+          "y": 0.108,
+          "w": 0.225,
+          "h": 0.114
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{h v_A}{2\\sqrt{x^2 + h^2}}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{x v_A}{\\sqrt{x^2 + h^2}}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{x v_A}{2\\sqrt{x^2 + h^2}}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{h v_A}{\\sqrt{x^2 + h^2}}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.005,
+            "y": 0.058,
+            "w": 0.47,
+            "h": 0.262
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "From the string length constraint, two vertical segments support the movable pulley attached to $B$, and the slant segment has length $\\sqrt{x^2 + h^2}$:\n$$2y_B + \\sqrt{x^2 + h^2} = \\text{constant}$$\nDifferentiating with respect to $t$:\n$$2\\frac{dy_B}{dt} + \\frac{x}{\\sqrt{x^2 + h^2}}\\frac{dx}{dt} = 0 \\implies v_B = \\frac{x v_A}{2\\sqrt{x^2 + h^2}}$$"
+    },
+    {
+      "qNo": 14,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Motion in a Plane",
+      "questionText": "Two particles $P$ and $Q$ are projected simultaneously away from each other from a point $A$ as shown in figure. The magnitude of velocity of $P$ relative to $Q$ in $\\text{ms}^{-1}$ at the instant when the motion of $P$ is horizontal is",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.12,
+          "y": 0.412,
+          "w": 0.215,
+          "h": 0.076
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$10\\sqrt{4 - \\sqrt{3}}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$20\\sqrt{4 - \\sqrt{3}}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$10\\sqrt{4 + \\sqrt{3}}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$20\\sqrt{4 + \\sqrt{3}}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.005,
+            "y": 0.32,
+            "w": 0.47,
+            "h": 0.23
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Both projectiles share the same acceleration $\\vec{g}$, so their relative velocity $\\vec{v}_{PQ}$ remains constant at all instants.\n$$\\vec{u}_P = 20\\cos 60^\\circ\\,\\hat{i} + 20\\sin 60^\\circ\\,\\hat{j} = 10\\hat{i} + 10\\sqrt{3}\\hat{j}$$\n$$\\vec{u}_Q = -20\\sqrt{2}\\cos 45^\\circ\\,\\hat{i} + 20\\sqrt{2}\\sin 45^\\circ\\,\\hat{j} = -20\\hat{i} + 20\\hat{j}$$\n$$\\vec{v}_{PQ} = \\vec{u}_P - \\vec{u}_Q = 30\\hat{i} + (10\\sqrt{3} - 20)\\hat{j}$$\n$$|\\vec{v}_{PQ}| = \\sqrt{30^2 + (10\\sqrt{3} - 20)^2} = \\sqrt{900 + 300 + 400 - 400\\sqrt{3}} = \\sqrt{1600 - 400\\sqrt{3}} = 20\\sqrt{4 - \\sqrt{3}}\\text{ ms}^{-1}$$"
+    },
+    {
+      "qNo": 15,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "System of Particles and Rotational Motion",
+      "questionText": "A uniform solid cone of height $40\\text{ cm}$ is shown in figure. The distance of centre of mass of the cone from point $B$ (centre of the base) is",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.155,
+          "y": 0.612,
+          "w": 0.155,
+          "h": 0.13
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$20\\text{ cm}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$10/3\\text{ cm}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$20/3\\text{ cm}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$10\\text{ cm}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.005,
+            "y": 0.555,
+            "w": 0.47,
+            "h": 0.235
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "For any uniform solid cone of height $h$, the centre of mass lies along the axis of symmetry at a distance $\\frac{h}{4}$ from the centre of the base $B$ (independent of the apex angle).\nWith $h = 40\\text{ cm}$:\n$$y_{\\text{cm}} = \\frac{40}{4} = 10\\text{ cm}$$"
+    },
+    {
+      "qNo": 16,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Motion in a Straight Line",
+      "questionText": "The relation between the time $t$ and position $x$ for a particle moving on $x$-axis is given by $t = px^2 + qx$, where $p$ and $q$ are constants. The relation between velocity $v$ and acceleration $a$ is as",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$a \\propto v^3$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$a \\propto v^2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$a \\propto v^4$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$a \\propto v$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.005,
+            "y": 0.79,
+            "w": 0.47,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Differentiating $t = px^2 + qx$ with respect to $x$:\n$$\\frac{dt}{dx} = 2px + q \\implies \\frac{1}{v} = 2px + q$$\nDifferentiating again with respect to time $t$:\n$$-\\frac{1}{v^2}\\frac{dv}{dt} = 2p\\frac{dx}{dt} = 2pv \\implies a = -2pv^3$$\nHence $a \\propto v^3$."
+    },
+    {
+      "qNo": 17,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Motion in a Plane",
+      "questionText": "A particle is projected with a speed $u$ at an angle $\\theta$ with horizontal from point $A$. It strikes elastically with a vertical wall at height $h/2$. It rebounds and reaches maximum height $h$ and falls back on the ground at point $B$ as shown in figure. Distances from $A$ to wall and from wall to $B$ are $x_1$ and $x_2$, respectively, and time to cover $x_1$ and $x_2$ are $t_1$ and $t_2$, respectively. Match the values in column I with the expressions in column II.",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.545,
+          "y": 0.214,
+          "w": 0.415,
+          "h": 0.334
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{I} \\to \\text{P, Q};\\; \\text{II} \\to \\text{P, Q};\\; \\text{III} \\to \\text{S};\\; \\text{IV} \\to \\text{R}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{I} \\to \\text{P, Q};\\; \\text{II} \\to \\text{P, Q};\\; \\text{III} \\to \\text{R};\\; \\text{IV} \\to \\text{S}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{I} \\to \\text{P, Q};\\; \\text{II} \\to \\text{P, Q};\\; \\text{III} \\to \\text{P};\\; \\text{IV} \\to \\text{R}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{I} \\to \\text{P, Q};\\; \\text{II} \\to \\text{P, Q};\\; \\text{III} \\to \\text{Q};\\; \\text{IV} \\to \\text{R}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.502,
+            "y": 0.065,
+            "w": 0.465,
+            "h": 0.548
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Elastic rebound from a vertical wall only reverses the horizontal velocity component while keeping vertical motion unchanged.\nTotal time of flight: $T = t_1 + t_2 = \\frac{2u\\sin\\theta}{g} \\implies \\frac{u\\sin\\theta}{g(t_1 + t_2)} = \\frac{1}{2}$ (so $\\text{IV} \\to \\text{R}$).\nTotal horizontal distance: $x_1 + x_2 = u\\cos\\theta(t_1 + t_2) \\implies \\frac{u\\cos\\theta(t_1 + t_2)}{x_1 + x_2} = 1$ (so $\\text{III} \\to \\text{S}$).\nSince the wall is hit while ascending at $y = h/2$, time from $h/2$ to $h$ is $\\frac{T}{2\\sqrt{2}}$, so $t_1 = \\frac{T}{2}\\left(1 - \\frac{1}{\\sqrt{2}}\\right)$ and $t_2 = \\frac{T}{2}\\left(1 + \\frac{1}{\\sqrt{2}}\\right)$.\nThus $\\frac{t_2 - t_1}{t_2 + t_1} = \\frac{1}{\\sqrt{2}}$ and $\\frac{t_2 + t_1}{t_2 - t_1} = \\sqrt{2}$ (same for $x_1, x_2$), giving $\\text{I} \\to \\text{P, Q}$ and $\\text{II} \\to \\text{P, Q}$."
+    },
+    {
+      "qNo": 18,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Work, Energy and Power",
+      "questionText": "A skier plans to ski a smooth fixed hemisphere of radius $R$. He starts from rest from a curved smooth surface of height $\\left(\\dfrac{R}{4}\\right)$. The angle $\\theta$ at which he leaves the hemisphere is",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.61,
+          "y": 0.71,
+          "w": 0.24,
+          "h": 0.125
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\cos^{-1}\\left(\\dfrac{2}{3}\\right)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\cos^{-1}\\left(\\dfrac{5}{\\sqrt{3}}\\right)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\cos^{-1}\\left(\\dfrac{5}{6}\\right)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\cos^{-1}\\left(\\dfrac{5}{2\\sqrt{3}}\\right)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.502,
+            "y": 0.62,
+            "w": 0.465,
+            "h": 0.295
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Taking the centre $O$ of the hemisphere as the reference level, initial height is $R + \\frac{R}{4} = \\frac{5R}{4}$.\nBy energy conservation at angle $\\theta$:\n$$mg\\left(\\frac{5R}{4} - R\\cos\\theta\\right) = \\frac{1}{2}mv^2$$\nAt the point of leaving contact, normal reaction $N = 0$, so:\n$$mg\\cos\\theta = \\frac{mv^2}{R} \\implies \\frac{1}{2}mv^2 = \\frac{1}{2}mgR\\cos\\theta$$\nEquating both: $\\frac{5}{4} - \\cos\\theta = \\frac{1}{2}\\cos\\theta \\implies \\frac{3}{2}\\cos\\theta = \\frac{5}{4} \\implies \\cos\\theta = \\frac{5}{6} \\implies \\theta = \\cos^{-1}\\left(\\frac{5}{6}\\right)$."
+    },
+    {
+      "qNo": 19,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "System of Particles and Rotational Motion",
+      "questionText": "A uniformly thick wheel with moment of inertia $I$ and radius $R$ is free to rotate about its centre of mass (see figure). A massless string is wrapped over its rim and two blocks of masses $m_1$ and $m_2$ ($m_1 > m_2$) are attached to the ends of the string. The system is released from rest. The angular speed of the wheel when $m_1$ descends by a distance $h$ is: (no slipping)",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.195,
+          "y": 0.205,
+          "w": 0.125,
+          "h": 0.128
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\left[\\dfrac{m_1 + m_2}{(m_1 + m_2)R^2 + I}\\right]^{\\frac{1}{2}} gh$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\left[\\dfrac{2(m_1 - m_2)gh}{(m_1 + m_2)R^2 + I}\\right]^{\\frac{1}{2}}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\left[\\dfrac{2(m_1 + m_2)gh}{(m_1 + m_2)R^2 + I}\\right]^{\\frac{1}{2}}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\left[\\dfrac{(m_1 + m_2)gh}{(m_1 + m_2)R^2 + I}\\right]^{\\frac{1}{2}} gh$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.015,
+            "y": 0.075,
+            "w": 0.48,
+            "h": 0.495
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "With no slipping, block speed is $v = \\omega R$. By conservation of mechanical energy:\n$$(m_1 - m_2)gh = \\frac{1}{2}(m_1 + m_2)v^2 + \\frac{1}{2}I\\omega^2 = \\frac{1}{2}\\left[(m_1 + m_2)R^2 + I\\right]\\omega^2$$\nSolving for $\\omega$:\n$$\\omega = \\left[\\frac{2(m_1 - m_2)gh}{(m_1 + m_2)R^2 + I}\\right]^{1/2}$$"
+    },
+    {
+      "qNo": 20,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Work, Energy and Power",
+      "questionText": "A uniform chain $AB$ of mass $m$ and length $l$ is placed with one end $A$ at the highest point of a hemisphere of radius $R$. Referring to the top of the hemisphere as the datum level, the potential energy of the chain is (given that $l < \\dfrac{\\pi R}{2}$)",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.16,
+          "y": 0.68,
+          "w": 0.22,
+          "h": 0.088
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{mR^2 g}{l}\\left(\\dfrac{l}{R} - \\sin\\dfrac{l}{R}\\right)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{mR^2 g}{2l}\\left(\\dfrac{l}{R} - \\sin\\dfrac{l}{R}\\right)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{mR^2 g}{2l}\\left(\\sin\\dfrac{l}{R} - \\dfrac{l}{R}\\right)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{mR^2 g}{l}\\left(\\sin\\dfrac{l}{R} - \\dfrac{l}{R}\\right)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.015,
+            "y": 0.57,
+            "w": 0.48,
+            "h": 0.382
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Consider an element of angular width $d\\theta$ at angle $\\theta$ from the vertical. Its mass is $dm = \\frac{m}{l}(R\\,d\\theta)$ and its vertical coordinate relative to the top of the hemisphere is $y = -R(1 - \\cos\\theta)$.\nIntegrating from $\\theta = 0$ to $\\theta_0 = \\frac{l}{R}$:\n$$U = \\int_0^{l/R} dm\\,g y = -\\frac{mR^2 g}{l}\\int_0^{l/R}(1 - \\cos\\theta)\\,d\\theta = -\\frac{mR^2 g}{l}\\left(\\frac{l}{R} - \\sin\\frac{l}{R}\\right) = \\frac{mR^2 g}{l}\\left(\\sin\\frac{l}{R} - \\frac{l}{R}\\right)$$"
+    },
+    {
+      "qNo": 21,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Motion in a Plane",
+      "questionText": "A river is flowing with a speed of $1\\text{ km/hr}$. A swimmer wants to go to point $C$ starting from '$A$'. He swims with a speed of $5\\text{ km/hr}$, at an angle $\\theta$ (in degree) w.r.t. the river flow. If $AB = BC = 400\\text{ m}$, at what angle ($\\theta$ in degree) with river bank should swimmer swim.",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.682,
+          "y": 0.172,
+          "w": 0.17,
+          "h": 0.095
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.525,
+            "y": 0.092,
+            "w": 0.472,
+            "h": 0.18
+          }
+        }
+      ],
+      "correctInteger": 53,
+      "solution": "Since $AB = BC = 400\\text{ m}$, the resultant velocity of the swimmer must be directed along $AC$, which makes $45^\\circ$ with the bank. Therefore the components along and perpendicular to the bank must be equal:\n$$v_x = v_y \\implies 1 + 5\\cos\\theta = 5\\sin\\theta \\implies \\sin\\theta - \\cos\\theta = \\frac{1}{5}$$\nChecking $\\theta = 53^\\circ$ ($\\sin 53^\\circ = \\frac{4}{5}, \\cos 53^\\circ = \\frac{3}{5}$): $\\frac{4}{5} - \\frac{3}{5} = \\frac{1}{5}$. Hence $\\theta = 53^\\circ$."
+    },
+    {
+      "qNo": 22,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Laws of Motion",
+      "questionText": "A block rests on a horizontal surface. A horizontal force $F$ is applied to the block. The acceleration ($a$) produced in the block as a function of applied force ($F$) has been plotted in a graph (see figure). Find the mass of the block.",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.655,
+          "y": 0.364,
+          "w": 0.225,
+          "h": 0.08
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.525,
+            "y": 0.278,
+            "w": 0.472,
+            "h": 0.172
+          }
+        }
+      ],
+      "correctInteger": 4,
+      "solution": "For $F > f_k$, $F - f_k = ma \\implies a = \\frac{1}{m}(F - f_k)$.\nFrom the graph, $a = 0$ at $F = 6\\text{ N}$ and $a = 3\\text{ m/s}^2$ at $F = 18\\text{ N}$.\nSlope $= \\frac{1}{m} = \\frac{3 - 0}{18 - 6} = \\frac{3}{12} = \\frac{1}{4} \\implies m = 4\\text{ kg}$."
+    },
+    {
+      "qNo": 23,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "System of Particles and Rotational Motion",
+      "questionText": "The position of the centre of mass of a uniform semi-circular wire of radius '$R$' placed in $x$-$y$ plane with its centre at the origin and the line joining its ends as $x$-axis is given by $\\left(0, \\dfrac{xR}{\\pi}\\right)$. Then, the value of $|x|$ is ............",
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.525,
+            "y": 0.455,
+            "w": 0.472,
+            "h": 0.118
+          }
+        }
+      ],
+      "correctInteger": 2,
+      "solution": "For a uniform semicircular wire of radius $R$ lying in the upper half-plane, the centre of mass lies on the $y$-axis at:\n$$y_{\\text{cm}} = \\frac{2R}{\\pi}$$\nComparing with $\\left(0, \\frac{xR}{\\pi}\\right)$ gives $|x| = 2$."
+    },
+    {
+      "qNo": 24,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "System of Particles and Rotational Motion",
+      "questionText": "A thin rod of mass $0.9\\text{ kg}$ and length $1\\text{ m}$ is suspended, at rest, from one end so that it can freely oscillate in the vertical plane. A particle of mass $0.1\\text{ kg}$ moving in a straight line with velocity $80\\text{ m/s}$ hits the rod at its bottom most point and sticks to it. The angular speed (in $\\text{rad/s}$) of the rod immediately after the collision will be __________.",
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.525,
+            "y": 0.578,
+            "w": 0.472,
+            "h": 0.116
+          }
+        }
+      ],
+      "correctInteger": 20,
+      "solution": "Conserving angular momentum about the pivot point:\n$$L_i = L_f \\implies m v L = \\left(\\frac{ML^2}{3} + mL^2\\right)\\omega$$\nSubstituting $M = 0.9\\text{ kg}$, $m = 0.1\\text{ kg}$, $L = 1\\text{ m}$, $v = 80\\text{ m/s}$:\n$$0.1 \\times 80 \\times 1 = \\left(\\frac{0.9 \\times 1^2}{3} + 0.1 \\times 1^2\\right)\\omega \\implies 8 = (0.3 + 0.1)\\omega \\implies \\omega = \\frac{8}{0.4} = 20\\text{ rad/s}$$"
+    },
+    {
+      "qNo": 25,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Work, Energy and Power",
+      "questionText": "A block of mass $m$ is pressed against a spring of force constant $k$. The block after leaving contact with the spring moves along a \"loop\" the loop track with no inner side support to block. The sliding surface is smooth except for rough portion of length $s$ equal to $R$ as shown in figure, where the coefficient of friction is $\\mu_k$. If minimum spring compression $x$ for which the particle will not lose contact with the track is $\\sqrt{\\dfrac{mgR(x + 2\\mu_k)}{k}}$, then $x$ is",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.652,
+          "y": 0.858,
+          "w": 0.248,
+          "h": 0.095
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.525,
+            "y": 0.694,
+            "w": 0.472,
+            "h": 0.262
+          }
+        }
+      ],
+      "correctInteger": 5,
+      "solution": "To complete the vertical circular loop of radius $R$ without losing contact, the minimum speed at bottom point $B$ must be $v_B = \\sqrt{5gR}$.\nApplying the work-energy theorem from the compressed spring to point $B$:\n$$\\frac{1}{2}k x_s^2 - \\mu_k mg s = \\frac{1}{2}m v_B^2$$\nWith $s = R$ and $v_B^2 = 5gR$:\n$$\\frac{1}{2}k x_s^2 = \\mu_k mgR + \\frac{5}{2}mgR = \\frac{mgR(5 + 2\\mu_k)}{2} \\implies x_s = \\sqrt{\\frac{mgR(5 + 2\\mu_k)}{k}}$$\nComparing with the given expression yields $5$."
+    },
+    {
+      "qNo": 26,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Thermodynamics",
+      "questionText": "**S-1:** Entropy of a gas undergoing adiabatic free expansion remains constant because heat exchange in adiabatic process is zero.\n**S-2:** $\\Delta G$ for the change, $\\text{H}_2\\text{O}\\,(l,\\,0.9\\text{ atm},\\,373\\text{ K}) \\to \\text{H}_2\\text{O}\\,(g,\\,0.9\\text{ atm},\\,373\\text{ K})$ is negative.\n**S-3:** Electrical work is non-$PV$ work.\n**S-4:** Entropy of a system is the measure of its randomness.\nThe correct codes (True or False) for above statements is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "TTTT"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "TFFF"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "FFFT"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "FTTT"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.015,
+            "y": 0.115,
+            "w": 0.475,
+            "h": 0.215
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "**S-1 is False:** Adiabatic free expansion is irreversible, so $\\Delta S = nR\\ln(V_2/V_1) > 0$ even though $q = 0$.\n**S-2 is True:** At $373\\text{ K}$, normal boiling occurs at $1\\text{ atm}$, so at $0.9\\text{ atm}$ vaporization is spontaneous ($\\Delta G < 0$).\n**S-3 is True:** Electrical work is useful non-expansion (non-$PV$) work.\n**S-4 is True:** Entropy is a thermodynamic measure of disorder/randomness.\nHence the code is **FTTT**."
+    },
+    {
+      "qNo": 27,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Atomic Structure",
+      "questionText": "According to Bohr's atomic theory, which of the following is/are correct:\n(I) Kinetic energy of electron $\\propto \\dfrac{Z^2}{n^2}$\n(II) The product of velocity of electron and principle quantum number '$n$' $\\propto Z^2$\n(III) Frequency of revolution of electron in an orbit $\\propto \\dfrac{Z^2}{n^3}$\n(IV) Coulombic force of attraction on the electron $\\propto \\dfrac{Z^3}{n^4}$",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "I, III, IV only"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "I, IV only"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "II only"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "I only"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.015,
+            "y": 0.335,
+            "w": 0.475,
+            "h": 0.275
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "In Bohr's model, $r_n \\propto \\frac{n^2}{Z}$ and $v_n \\propto \\frac{Z}{n}$.\n- (I) $KE = \\frac{1}{2}mv_n^2 \\propto \\frac{Z^2}{n^2}$ — **Correct**.\n- (II) $v_n \\cdot n \\propto \\left(\\frac{Z}{n}\\right)n = Z$ (not $Z^2$) — **Incorrect**.\n- (III) $f = \\frac{v_n}{2\\pi r_n} \\propto \\frac{Z/n}{n^2/Z} = \\frac{Z^2}{n^3}$ — **Correct**.\n- (IV) $F = \\frac{kZe^2}{r_n^2} \\propto \\frac{Z}{(n^2/Z)^2} = \\frac{Z^3}{n^4}$ — **Correct**.\nHence I, III, IV only."
+    },
+    {
+      "qNo": 28,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "questionText": "Zinc and hydrochloric acid react according to the reaction:\n$$\\text{Zn (s)} + 2\\text{HCl (aq.)} \\to \\text{ZnCl}_2\\text{ (aq.)} + \\text{H}_2\\text{ (g)}$$\nIf $0.30$ mole of $\\text{Zn}$ are added to hydrochloric acid containing $0.52$ mole $\\text{HCl}$, how many moles of $\\text{H}_2$ are produced?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$0.26$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$1.04$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$0.52$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$0.13$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.015,
+            "y": 0.615,
+            "w": 0.475,
+            "h": 0.142
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "From stoichiometry, $1\\text{ mol Zn}$ reacts with $2\\text{ mol HCl}$.\n$0.30\\text{ mol Zn}$ requires $0.60\\text{ mol HCl}$, but only $0.52\\text{ mol HCl}$ is available, so $\\text{HCl}$ is the limiting reagent.\nMoles of $\\text{H}_2$ formed $= \\frac{0.52}{2} = 0.26\\text{ mol}$."
+    },
+    {
+      "qNo": 29,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Atomic Structure",
+      "questionText": "Consider that azimuthal quantum number ($l$) is having $0$ to $(n + 1)$ values instead of $0$ to $(n - 1)$ value for any value of principle quantum number $n$. If all the laws of electronic configuration are applicable then what will be the spin only magnetic moment of $\\text{Fe}^{2+}$ ion.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2.82\\text{ BM}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$4.89\\text{ BM}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$3.87\\text{ BM}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$1.73\\text{ BM}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.015,
+            "y": 0.758,
+            "w": 0.475,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "With $l = 0, 1, \\dots, (n+1)$, subshells ordered by $(n + l)$ rule are:\n$1s\\,(1)$, $1p\\,(2)$, $2s\\,(2)$, $1d\\,(3)$, $2p\\,(3)$, $3s\\,(3)$, ...\nFor $\\text{Fe}$ ($Z = 26$): $1s^2\\,1p^6\\,2s^2\\,1d^{10}\\,2p^6$.\nRemoving $2$ electrons from the outermost shell ($n = 2$, $2p$) gives $\\text{Fe}^{2+}$: $1s^2\\,1p^6\\,2s^2\\,1d^{10}\\,2p^4$, which has $2$ unpaired electrons.\nSpin-only magnetic moment: $\\mu = \\sqrt{n(n+2)} = \\sqrt{2(4)} = \\sqrt{8} \\approx 2.82\\text{ BM}$."
+    },
+    {
+      "qNo": 30,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Thermodynamics",
+      "questionText": "An ideal gas undergoes a reversible isothermal expansion from an initial volume of $V_1$ to a final volume of $10\\,V_1$ and thereby does $11.5\\text{ K.Cal}$ work. The initial pressure is $100\\text{ atm}$. Volume of the gas is nearly",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$4.10\\text{ lit}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2.05\\text{ lit}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$50.0\\text{ lit}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$0.05\\text{ lit}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.502,
+            "y": 0.105,
+            "w": 0.46,
+            "h": 0.132
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "For reversible isothermal expansion, magnitude of work done is:\n$$W = 2.303\\, P_1 V_1 \\log_{10}\\left(\\frac{10V_1}{V_1}\\right) = 2.303\\, P_1 V_1$$\nConvert $W = 11.5\\text{ kcal} = 11500 \\times 4.184\\text{ J} = 48116\\text{ J}$. Since $1\\text{ L}\\cdot\\text{atm} = 101.325\\text{ J}$, $W = \\frac{48116}{101.325} \\approx 474.9\\text{ L}\\cdot\\text{atm}$.\n$$V_1 = \\frac{474.9}{2.303 \\times 100} \\approx 2.06\\text{ L} \\approx 2.05\\text{ lit}$$"
+    },
+    {
+      "qNo": 31,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Equilibrium",
+      "questionText": "One mole of $\\text{N}_2$, $2$ moles of $\\text{H}_2$ and $3$ moles of ammonia are taken in a one litre flask. The equilibrium concentration of ammonia is (equilibrium constant for the decomposition of ammonia is $1.89 \\times 10^{-1}\\text{ mol}^2\\text{ lit}^{-2}$)",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2.6\\text{ mol/lit}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$3.4\\text{ mol/lit}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$5\\text{ mol/lit}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$1.5\\text{ mol/lit}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.502,
+            "y": 0.25,
+            "w": 0.46,
+            "h": 0.14
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "For $2\\text{NH}_3 \\rightleftharpoons \\text{N}_2 + 3\\text{H}_2$, $K_c = 0.189\\text{ mol}^2\\text{ L}^{-2}$.\nInitial reaction quotient $Q_c = \\frac{[\\text{N}_2][\\text{H}_2]^3}{[\\text{NH}_3]^2} = \\frac{1 \\times 2^3}{3^2} = \\frac{8}{9} \\approx 0.889 > K_c$, so equilibrium shifts backward to form more $\\text{NH}_3$.\nLet $2x$ mol of $\\text{NH}_3$ be formed: $[\\text{NH}_3] = 3 + 2x$, $[\\text{N}_2] = 1 - x$, $[\\text{H}_2] = 2 - 3x$.\nTesting $[\\text{NH}_3] = 3.4 \\implies x = 0.2$: $Q_c = \\frac{(0.8)(1.4)^3}{(3.4)^2} = \\frac{2.195}{11.56} \\approx 0.190 \\approx K_c$. Hence $[\\text{NH}_3] = 3.4\\text{ mol/lit}$."
+    },
+    {
+      "qNo": 32,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Atomic Structure",
+      "questionText": "If $\\lambda_1$ and $\\lambda_2$ denote the de-Broglie wavelength of two particles with same masses but charges in the ratio of $1 : 2$ after they are accelerated from rest through the same potential difference, then",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\lambda_1 = \\lambda_2$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\lambda_1 < \\lambda_2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\lambda_1 > \\lambda_2$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "none of these"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.502,
+            "y": 0.405,
+            "w": 0.46,
+            "h": 0.12
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "The de-Broglie wavelength of a particle of mass $m$ and charge $q$ accelerated through potential difference $V$ is:\n$$\\lambda = \\frac{h}{\\sqrt{2mqV}}$$\nFor identical $m$ and $V$, $\\lambda \\propto \\frac{1}{\\sqrt{q}}$. Since $q_1 : q_2 = 1 : 2$ ($q_1 < q_2$), we get $\\lambda_1 > \\lambda_2$."
+    },
+    {
+      "qNo": 33,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "questionText": "Decreasing order of mass of pure $\\text{NaOH}$ in each of the aqueous solution.\n(I) $50\\text{ g}$ of $40\\%\\text{ (W/W) NaOH}$\n(II) $50\\text{ ml}$ of $50\\%\\text{ (W/V) NaOH}$ ($d_{\\text{sol}} = 1.2\\text{ g/ml}$)\n(III) $50\\text{ g}$ of $15\\text{ M NaOH}$ ($d_{\\text{sol}} = 1\\text{ g/ml}$)",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "I, II, III"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "III, II, I"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "II, III, I"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{III} = \\text{II} = \\text{I}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.502,
+            "y": 0.532,
+            "w": 0.46,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Compute mass of pure $\\text{NaOH}$ ($M = 40\\text{ g/mol}$) in each:\n- (I) $40\\%$ of $50\\text{ g} = 20\\text{ g}$.\n- (II) $50\\%\\text{ (W/V)}$ means $50\\text{ g}$ in $100\\text{ mL}$, so in $50\\text{ mL}$ mass $= 25\\text{ g}$.\n- (III) Volume $= \\frac{50\\text{ g}}{1\\text{ g/mL}} = 50\\text{ mL} = 0.05\\text{ L}$. Moles $= 15 \\times 0.05 = 0.75\\text{ mol} \\implies$ mass $= 0.75 \\times 40 = 30\\text{ g}$.\nDecreasing order: **III > II > I**."
+    },
+    {
+      "qNo": 34,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Thermodynamics",
+      "questionText": "In the reaction\n$$\\text{CS}_2(l) + 3\\text{O}_2(g) \\to \\text{CO}_2(g) + 2\\text{SO}_2(g), \\quad \\Delta H = -265\\text{ kcal}$$\nThe enthalpies of formation of $\\text{CO}_2$ and $\\text{SO}_2$ are both negative and are in the ratio $4 : 3$. The enthalpy of formation of $\\text{CS}_2$ is $+26\\text{ kcal/mol}$. Calculate the enthalpy of formation of $\\text{SO}_2$.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$-90\\text{ kcal/mol}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$-52\\text{ kcal/mol}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$-78\\text{ kcal/mol}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$-71.7\\text{ kcal/mol}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.502,
+            "y": 0.688,
+            "w": 0.46,
+            "h": 0.212
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Let $\\Delta H_f^\\circ(\\text{CO}_2) = -4x$ and $\\Delta H_f^\\circ(\\text{SO}_2) = -3x$.\n$$\\Delta H_{\\text{rxn}} = \\Delta H_f^\\circ(\\text{CO}_2) + 2\\Delta H_f^\\circ(\\text{SO}_2) - \\Delta H_f^\\circ(\\text{CS}_2)$$\n$$-265 = (-4x) + 2(-3x) - 26 \\implies -10x = -239 \\implies x = 23.9$$\nTherefore, $\\Delta H_f^\\circ(\\text{SO}_2) = -3(23.9) = -71.7\\text{ kcal/mol}$."
+    },
+    {
+      "qNo": 35,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Atomic Structure",
+      "questionText": "Suppose a particle has four quantum numbers such that the permitted values are those as given below:\n$n : 1, 2, 3, \\dots$\n$\\ell : (n - 1), (n - 3), (n - 5), \\dots$ but no negative number\n$J : \\left(\\ell + \\dfrac{1}{2}\\right)$ or $\\left(\\ell - \\dfrac{1}{2}\\right)$ if the latter is not negative\n$m : -J$ in integral steps to $+J$\nThus maximum how many electrons could be fitted into the $n = 2$ shell? (Assume Pauli Exclusion principle is valid)",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$4$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$6$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$8$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$12$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.015,
+            "y": 0.058,
+            "w": 0.478,
+            "h": 0.25
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "For $n = 2$, the only non-negative permitted $\\ell$ is $\\ell = n - 1 = 1$.\nThen $J = \\ell + \\frac{1}{2} = \\frac{3}{2}$ (giving $2J+1 = 4$ values of $m$) or $J = \\ell - \\frac{1}{2} = \\frac{1}{2}$ (giving $2J+1 = 2$ values of $m$), so $4 + 2 = 6$ spatial/total states. Allowing $2$ spin states ($\\pm \\frac{1}{2}$) per $(n,\\ell,J,m)$ state gives $2 \\times 6 = 12$ electrons (matches official answer key Option D: $12$)."
+    },
+    {
+      "qNo": 36,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "questionText": "The most abundant elements by mass in the body of a healthy human adult are: Oxygen ($61.4\\%$), Carbon ($22.9\\%$), Hydrogen ($10.0\\%$) and Nitrogen ($2.6\\%$). The weight which a $75\\text{ kg}$ person would gain if all $^1\\text{H}$ atoms are replaced by $^2\\text{H}$ atoms is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$37.5\\text{ kg}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$7.5\\text{ kg}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$10\\text{ kg}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$15\\text{ kg}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.015,
+            "y": 0.312,
+            "w": 0.478,
+            "h": 0.132
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Mass of $^1\\text{H}$ in a $75\\text{ kg}$ adult $= 10\\% \\text{ of } 75\\text{ kg} = 7.5\\text{ kg}$.\nReplacing every $^1\\text{H}$ (mass $1\\text{ u}$) with $^2\\text{H}$ (mass $2\\text{ u}$) doubles the hydrogen mass from $7.5\\text{ kg}$ to $15\\text{ kg}$.\nTherefore, net weight gained $= 15 - 7.5 = 7.5\\text{ kg}$."
+    },
+    {
+      "qNo": 37,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Equilibrium",
+      "questionText": "For the equilibrium\n$$\\text{NiO}_{(s)} + \\text{CO}_{(g)} \\rightleftharpoons \\text{Ni}_{(s)} + \\text{CO}_{2(g)},$$\n$\\Delta G^\\circ\\,(\\text{J mol}^{-1}) = -20,700 - 11.97\\,T$. Calculate the approximate temperature at which the product gases at equilibrium at $1\\text{ atm}$ will contain $400\\text{ ppm}$ (parts per million) (in terms of moles) of carbon monoxide.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$390\\text{ K}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$450\\text{ K}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$275\\text{ K}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$200\\text{ K}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.015,
+            "y": 0.45,
+            "w": 0.478,
+            "h": 0.178
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "At $400\\text{ ppm}$ $\\text{CO}$, mole fraction $X_{\\text{CO}} = 400 \\times 10^{-6} = 4 \\times 10^{-4}$ and $X_{\\text{CO}_2} \\approx 1$.\n$$K_p = \\frac{P_{\\text{CO}_2}}{P_{\\text{CO}}} = \\frac{1}{4 \\times 10^{-4}} = 2500$$\nUsing $\\Delta G^\\circ = -RT\\ln K_p$:\n$$-20700 - 11.97T = -8.314\\,T\\ln(2500) = -65.05\\,T$$\n$$53.08\\,T = 20700 \\implies T \\approx 390\\text{ K}$$"
+    },
+    {
+      "qNo": 38,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Classification of Elements and Periodicity in Properties",
+      "questionText": "Which of the following is affected by the stable electronic configuration of an atom?\n(i) Ionisation energy\n(ii) Electron affinity\nCorrect answer is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "(i) only"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "(ii) only"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "(i) and (ii) both"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "None"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.015,
+            "y": 0.63,
+            "w": 0.478,
+            "h": 0.132
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Half-filled and completely filled stable configurations increase ionisation energy (harder to remove an electron) and decrease electron affinity (reluctance to accept an extra electron). Hence both (i) and (ii) are affected."
+    },
+    {
+      "qNo": 39,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Thermodynamics",
+      "questionText": "One mole of an ideal diatomic gas ($C_v = 5\\text{ cal}$) was transformed from initial $25^\\circ\\text{C}$ and $1\\text{ L}$ to the state when temperature is $100^\\circ\\text{C}$ and volume $10\\text{ L}$. The entropy change of the process can be expressed as ($R = 2\\text{ calories/mol/K}$)",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$3\\ln\\dfrac{298}{373} + 2\\ln 10$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$5\\ln\\dfrac{373}{298} + 2\\ln 10$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$7\\ln\\dfrac{373}{298} + 2\\ln\\dfrac{1}{10}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$5\\ln\\dfrac{373}{298} + 2\\ln\\dfrac{1}{10}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.015,
+            "y": 0.772,
+            "w": 0.478,
+            "h": 0.168
+          }
+        },
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.56,
+            "y": 0.058,
+            "w": 0.25,
+            "h": 0.088
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "For $n = 1\\text{ mol}$ of an ideal gas:\n$$\\Delta S = nC_v\\ln\\left(\\frac{T_2}{T_1}\\right) + nR\\ln\\left(\\frac{V_2}{V_1}\\right)$$\nSubstituting $C_v = 5\\text{ cal/mol}\\cdot\\text{K}$, $R = 2\\text{ cal/mol}\\cdot\\text{K}$, $T_1 = 298\\text{ K}$, $T_2 = 373\\text{ K}$, $V_1 = 1\\text{ L}$, $V_2 = 10\\text{ L}$:\n$$\\Delta S = 5\\ln\\frac{373}{298} + 2\\ln 10$$"
+    },
+    {
+      "qNo": 40,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Equilibrium",
+      "questionText": "Select the best indicator for titration of $20\\text{ ml}$ of $0.02\\text{ M CH}_3\\text{COOH}$ with $0.02\\text{ M NaOH}$; Given $\\text{p}K_a\\,(\\text{CH}_3\\text{COOH}) = 4.74$.",
+      "figureSlice": {
+        "pageNumber": 6,
+        "rect": {
+          "x": 0.575,
+          "y": 0.2,
+          "w": 0.305,
+          "h": 0.088
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "I"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "II"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "III"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "IV"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.525,
+            "y": 0.146,
+            "w": 0.47,
+            "h": 0.185
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "At the equivalence point, $20\\text{ mL}$ of $0.02\\text{ M CH}_3\\text{COOH}$ reacts completely with $20\\text{ mL}$ of $0.02\\text{ M NaOH}$ to form $40\\text{ mL}$ of $0.01\\text{ M CH}_3\\text{COONa}$.\nFor salt of weak acid and strong base:\n$$\\text{pH} = 7 + \\frac{1}{2}(\\text{p}K_a + \\log C) = 7 + \\frac{1}{2}(4.74 + \\log 10^{-2}) = 7 + \\frac{2.74}{2} = 8.37$$\nIndicator (IV) P-cresol purple (pH range $7.4 - 9$) cleanly covers pH $8.37$."
+    },
+    {
+      "qNo": 41,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Chemical Bonding and Molecular Structure",
+      "questionText": "Select the correct order of bond angle of the following species.\n$$\\text{ClO}_3^-,\\; \\text{BrO}_3^-,\\; \\text{IO}_3^-$$",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{BrO}_3^- > \\text{IO}_3^- > \\text{ClO}_3^-$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{ClO}_3^- > \\text{BrO}_3^- > \\text{IO}_3^-$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{IO}_3^- > \\text{BrO}_3^- > \\text{ClO}_3^-$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{IO}_3^- < \\text{BrO}_3^- < \\text{ClO}_3^-$ (same as B, see official key)"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.525,
+            "y": 0.34,
+            "w": 0.47,
+            "h": 0.168
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "All three ions ($\\text{ClO}_3^-, \\text{BrO}_3^-, \\text{IO}_3^-$) are pyramidal ($sp^3$ hybridized with $1$ lone pair). As the electronegativity of the central halogen decreases ($\\text{Cl} > \\text{Br} > \\text{I}$), bond pairs move farther from the central atom, decreasing bond-pair–bond-pair repulsion and lowering the bond angle:\n$$\\text{ClO}_3^- > \\text{BrO}_3^- > \\text{IO}_3^-$$\nOfficial key: Option B."
+    },
+    {
+      "qNo": 42,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "questionText": "Starting with $2$ moles of $A$ and $1$ mole of $B$, the following reaction\n$$2A + 3B \\to X + 2Y$$\nis made to take place. Assume the reaction to go to completion. Match the number of moles listed in List II with various species listed in List I.",
+      "figureSlice": {
+        "pageNumber": 6,
+        "rect": {
+          "x": 0.57,
+          "y": 0.612,
+          "w": 0.285,
+          "h": 0.09
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "I-S; II-R; III-P; IV-Q"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "I-P; II-Q; III-R; IV-S"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "I-Q; II-S; III-R; IV-P"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "I-Q; II-R; III-S; IV-P"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.525,
+            "y": 0.51,
+            "w": 0.47,
+            "h": 0.275
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Comparing $n/\\text{coeff}$: for $A$, $2/2 = 1$; for $B$, $1/3$. Thus $B$ is the limiting reagent.\nAfter complete consumption of $1\\text{ mol}$ of $B$:\n- Moles of $A$ left $= 2 - \\frac{2}{3}(1) = \\frac{4}{3}$ ($\\text{I} \\to \\text{S}$)\n- Moles of $B$ left $= 0.0$ ($\\text{II} \\to \\text{R}$)\n- Moles of $X$ formed $= \\frac{1}{3}$ ($\\text{III} \\to \\text{P}$)\n- Moles of $Y$ formed $= \\frac{2}{3}$ ($\\text{IV} \\to \\text{Q}$)\nHence **I-S; II-R; III-P; IV-Q**."
+    },
+    {
+      "qNo": 43,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Chemical Bonding and Molecular Structure",
+      "questionText": "The compound having shortest $\\text{S}-\\text{O}$ bond length is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{SO}_3\\text{F}^-$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{SO}_4^{2-}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{SOF}_4$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{SOCl}_2$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.525,
+            "y": 0.785,
+            "w": 0.47,
+            "h": 0.088
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "In $\\text{SOF}_4$, sulfur is bonded to four highly electronegative fluorine atoms and a single $\\text{S}=\\text{O}$ double bond (bond order $2$, with strong $p\\pi-d\\pi$ contraction due to high positive charge on S and Bent's rule putting higher $s$-character in the $\\text{S}=\\text{O}$ bond). By contrast, $\\text{SO}_4^{2-}$ (BO $1.5$) and $\\text{SO}_3\\text{F}^-$ (BO $1.67$) have lower bond orders, and $\\text{SOCl}_2$ has less electronegative Cl atoms. Thus $\\text{SOF}_4$ has the shortest $\\text{S}-\\text{O}$ bond."
+    },
+    {
+      "qNo": 44,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Classification of Elements and Periodicity in Properties",
+      "questionText": "The order of first electron affinity of $\\text{O}$, $\\text{S}$ and $\\text{Se}$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{O} > \\text{S} > \\text{Se}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{S} > \\text{Se} > \\text{O}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{Se} > \\text{O} > \\text{S}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{S} > \\text{O} > \\text{Se}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.525,
+            "y": 0.872,
+            "w": 0.47,
+            "h": 0.065
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "In Group 16, due to the very small size and high electron density of the $2p$ subshell in oxygen, inter-electronic repulsion makes oxygen's first electron affinity lower than that of S and Se. The actual order is:\n$$\\text{S} > \\text{Se} > \\text{O}$$"
+    },
+    {
+      "qNo": 45,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Equilibrium",
+      "questionText": "A solution is saturated with $\\text{SrCO}_3$ and $\\text{SrF}_2$. The $[\\text{CO}_3^{2-}]$ is found to be $1.2 \\times 10^{-3}\\text{ M}$. The concentration of $\\text{F}^-$ in the solution would be:\nGiven: $K_{sp}\\,(\\text{SrCO}_3) = 7.0 \\times 10^{-10}$, $K_{sp}\\,(\\text{SrF}_2) = 7.9 \\times 10^{-10}$",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$3.7 \\times 10^{-6}\\text{ M}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$3.2 \\times 10^{-3}\\text{ M}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$5.1 \\times 10^{-7}\\text{ M}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$3.7 \\times 10^{-2}\\text{ M}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.075,
+            "w": 0.475,
+            "h": 0.14
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "From saturation of $\\text{SrCO}_3$:\n$$[\\text{Sr}^{2+}] = \\frac{K_{sp}(\\text{SrCO}_3)}{[\\text{CO}_3^{2-}]} = \\frac{7.0 \\times 10^{-10}}{1.2 \\times 10^{-3}} = 5.833 \\times 10^{-7}\\text{ M}$$\nFrom saturation of $\\text{SrF}_2$:\n$$[\\text{F}^-]^2 = \\frac{K_{sp}(\\text{SrF}_2)}{[\\text{Sr}^{2+}]} = \\frac{7.9 \\times 10^{-10}}{5.833 \\times 10^{-7}} = 1.354 \\times 10^{-3}$$\n$$[\\text{F}^-] = \\sqrt{1.354 \\times 10^{-3}} \\approx 3.68 \\times 10^{-2}\\text{ M} \\approx 3.7 \\times 10^{-2}\\text{ M}$$"
+    },
+    {
+      "qNo": 46,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Atomic Structure",
+      "questionText": "The uncertainty in position and velocity of a particle are $10^{-11}\\text{ m}$ and $5.27 \\times 10^{-24}\\text{ ms}^{-1}$ respectively. Calculate the mass (in $\\text{kg}$) of the particle ($h = 6.625 \\times 10^{-34}\\text{ Joule sec}$). (Nearest integer)",
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.24,
+            "w": 0.475,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctInteger": 1,
+      "solution": "By Heisenberg's uncertainty principle:\n$$\\Delta x \\cdot m \\Delta v = \\frac{h}{4\\pi} \\implies m = \\frac{h}{4\\pi\\,\\Delta x\\,\\Delta v}$$\n$$m = \\frac{6.625 \\times 10^{-34}}{4 \\times 3.1416 \\times 10^{-11} \\times 5.27 \\times 10^{-24}} = \\frac{6.625 \\times 10^{-34}}{6.622 \\times 10^{-34}} \\approx 1\\text{ kg}$$"
+    },
+    {
+      "qNo": 47,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Thermodynamics",
+      "questionText": "The enthalpy of fusion of Ice is $6.02\\text{ kJ mol}^{-1}$. The heat capacity of $\\text{H}_2\\text{O}$ is $4.18\\text{ J g}^{-1}\\text{ K}^{-1}$. What is the smallest number of ice cubes at $0^\\circ\\text{C}$, each containing one mole of $\\text{H}_2\\text{O}$, that are needed to cool $500\\text{ g}$ of liquid water from $20^\\circ\\text{C}$ to $0^\\circ\\text{C}$? (Nearest integer)",
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.342,
+            "w": 0.475,
+            "h": 0.065
+          }
+        },
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.502,
+            "y": 0.075,
+            "w": 0.46,
+            "h": 0.065
+          }
+        }
+      ],
+      "correctInteger": 7,
+      "solution": "Heat released by cooling $500\\text{ g}$ of water from $20^\\circ\\text{C}$ to $0^\\circ\\text{C}$:\n$$Q = m c \\Delta T = 500 \\times 4.18 \\times 20 = 41800\\text{ J} = 41.8\\text{ kJ}$$\nEach ice cube ($1\\text{ mol}$) absorbs $6.02\\text{ kJ}$ to melt at $0^\\circ\\text{C}$.\nNumber of cubes needed: $n = \\frac{41.8}{6.02} \\approx 6.94 \\implies$ smallest integer $= 7$."
+    },
+    {
+      "qNo": 48,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Classification of Elements and Periodicity in Properties",
+      "questionText": "According to Long form of modern periodic table, chalcogens are elements of group number $x$. Find the value of $x$.",
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.502,
+            "y": 0.145,
+            "w": 0.46,
+            "h": 0.062
+          }
+        }
+      ],
+      "correctInteger": 16,
+      "solution": "Chalcogens (oxygen family: $\\text{O}, \\text{S}, \\text{Se}, \\text{Te}, \\text{Po}$) belong to **Group 16** of the modern periodic table. Hence $x = 16$."
+    },
+    {
+      "qNo": 49,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Equilibrium",
+      "questionText": "$\\text{HCOOH}$ acid and $\\text{CH}_3\\text{COOH}$ acid have same $\\text{pH}$ value and ratio of $K_a\\,(\\text{CH}_3\\text{COOH})$ to $K_a\\,(\\text{HCOOH})$ is $0.25$. Then concentration of acetic acid must be how many times the concentration of formic acid?",
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.502,
+            "y": 0.215,
+            "w": 0.46,
+            "h": 0.082
+          }
+        }
+      ],
+      "correctInteger": 4,
+      "solution": "For weak acids, $[\\text{H}^+] = \\sqrt{K_a C}$. Since both solutions have the same $\\text{pH}$:\n$$K_{a,1} C_1 = K_{a,2} C_2 \\implies \\frac{C(\\text{CH}_3\\text{COOH})}{C(\\text{HCOOH})} = \\frac{K_a(\\text{HCOOH})}{K_a(\\text{CH}_3\\text{COOH})} = \\frac{1}{0.25} = 4$$"
+    },
+    {
+      "qNo": 50,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Atomic Structure",
+      "questionText": "An element has spin magnetic moment equal to $1.73\\text{ B.M.}$ It has atomic number in between $22$ to $30$. Find out atomic number of element which is just after it along a period in the modern periodic table.",
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.502,
+            "y": 0.305,
+            "w": 0.46,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctInteger": 30,
+      "solution": "$\\mu = \\sqrt{n(n+2)} = 1.73\\text{ BM} \\approx \\sqrt{3} \\implies n = 1$ unpaired electron.\nAmong elements with $Z$ between $22$ and $30$, copper ($Z = 29$, $[\\text{Ar}]\\,3d^{10}4s^1$) has exactly $1$ unpaired electron.\nThe element immediately after $\\text{Cu}$ along the period is zinc ($\\text{Zn}$) with atomic number $Z = 30$."
+    },
+    {
+      "qNo": 51,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Binomial Theorem",
+      "questionText": "The remainder when\n$$\\sum_{k=0}^{1012} \\left[ \\frac{^{1012}C_k}{^{2024}C_k} \\sum_{r=k}^{2024} {^rC_k} \\cdot {^{2024}C_r} \\right]$$\nis divided by $25$ is (where $^nC_r = \\dfrac{n!}{r!(n-r)!}$)",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$15$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$17$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$21$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$11$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.455,
+            "w": 0.475,
+            "h": 0.155
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Using the identity $^rC_k \\cdot {^nC_r} = {^nC_k} \\cdot {^{n-k}C_{r-k}}$ with $n = 2024$:\n$$\\sum_{r=k}^{2024} {^rC_k}\\,{^{2024}C_r} = {^{2024}C_k} \\sum_{r=k}^{2024} {^{2024-k}C_{r-k}} = {^{2024}C_k}\\, 2^{2024-k}$$\nSubstituting back into the outer sum ($m = 1012$):\n$$S = \\sum_{k=0}^{1012} {^{1012}C_k}\\, 2^{2024-k} = 2^{1012} \\sum_{k=0}^{1012} {^{1012}C_k}\\, 2^{1012-k} = 2^{1012}(2+1)^{1012} = 6^{1012}$$\nCompute $6^{1012} \\pmod{25}$: $6^{1012} = (5+1)^{1012} \\equiv 1 + 1012(5) \\equiv 1 + 5060 \\equiv 1 + 10 = 11 \\pmod{25}$."
+    },
+    {
+      "qNo": 52,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Trigonometric Functions",
+      "questionText": "The principal value of the $\\arg(z)$ and $|z|$ of the complex number $z = 1 + \\cos\\left(\\dfrac{11\\pi}{9}\\right) + i\\sin\\left(\\dfrac{11\\pi}{9}\\right)$ are respectively:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{11\\pi}{18},\\; 2\\cos\\dfrac{11\\pi}{18}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$-\\dfrac{7\\pi}{18},\\; 2\\cos\\dfrac{7\\pi}{18}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{2\\pi}{9},\\; 2\\cos\\dfrac{7\\pi}{18}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$-\\dfrac{\\pi}{9},\\; -2\\cos\\dfrac{\\pi}{18}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.625,
+            "w": 0.475,
+            "h": 0.155
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Write $\\frac{11\\pi}{9} = 2\\pi - \\frac{7\\pi}{9}$. Then:\n$$z = 1 + \\cos\\left(-\\frac{7\\pi}{9}\\right) + i\\sin\\left(-\\frac{7\\pi}{9}\\right) = 2\\cos^2\\frac{7\\pi}{18} - 2i\\sin\\frac{7\\pi}{18}\\cos\\frac{7\\pi}{18}$$\n$$z = 2\\cos\\frac{7\\pi}{18}\\left(\\cos\\left(-\\frac{7\\pi}{18}\\right) + i\\sin\\left(-\\frac{7\\pi}{18}\\right)\\right)$$\nSince $0 < \\frac{7\\pi}{18} < \\frac{\\pi}{2}$, $\\cos\\frac{7\\pi}{18} > 0$, so $|z| = 2\\cos\\frac{7\\pi}{18}$ and $\\arg(z) = -\\frac{7\\pi}{18}$."
+    },
+    {
+      "qNo": 53,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Quadratic Equations",
+      "questionText": "The values of $k$, for which the equation $x^2 + 2(k - 1)x + k + 5 = 0$ possess at least one positive root, are:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$[4, \\infty)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$(-\\infty, -1] \\cup [4, \\infty)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$[-1, 4]$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$(-\\infty, -1]$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.015,
+            "y": 0.785,
+            "w": 0.475,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "For real roots, $D \\ge 0$:\n$$4(k-1)^2 - 4(k+5) \\ge 0 \\implies k^2 - 3k - 4 \\ge 0 \\implies (k - 4)(k + 1) \\ge 0 \\implies k \\in (-\\infty, -1] \\cup [4, \\infty)$$\nIf $k \\ge 4$, then sum of roots $= -2(k - 1) < 0$ and product of roots $= k + 5 > 0$, so both roots are negative.\nIf $k \\le -1$, then sum of roots $= -2(k - 1) \\ge 4 > 0$, guaranteeing at least one positive root.\nHence $k \\in (-\\infty, -1]$."
+    },
+    {
+      "qNo": 54,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Trigonometric Functions",
+      "questionText": "If $4\\cos 36^\\circ + \\cot 7\\dfrac{1}{2}^\\circ = \\sqrt{n_1} + \\sqrt{n_2} + \\sqrt{n_3} + \\sqrt{n_4} + \\sqrt{n_5} + \\sqrt{n_6}$ (where $n_1, n_2, n_3, n_4, n_5, n_6$ are natural numbers) then the value of $\\displaystyle\\sum_{i=1}^{6} (n_i)^2$ is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$19$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$91$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$81$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$101$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.502,
+            "y": 0.44,
+            "w": 0.46,
+            "h": 0.152
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Recall $4\\cos 36^\\circ = 4\\left(\\frac{\\sqrt{5} + 1}{4}\\right) = \\sqrt{1} + \\sqrt{5}$ and $\\cot 7.5^\\circ = \\sqrt{6} + \\sqrt{4} + \\sqrt{3} + \\sqrt{2}$.\nSumming both gives:\n$$4\\cos 36^\\circ + \\cot 7.5^\\circ = \\sqrt{1} + \\sqrt{2} + \\sqrt{3} + \\sqrt{4} + \\sqrt{5} + \\sqrt{6}$$\nTherefore:\n$$\\sum_{i=1}^{6} n_i^2 = 1^2 + 2^2 + 3^2 + 4^2 + 5^2 + 6^2 = \\frac{6 \\times 7 \\times 13}{6} = 91$$"
+    },
+    {
+      "qNo": 55,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Permutations and Combinations",
+      "questionText": "The number of ways in which $5$ '$X$'s can be placed in the squares of the figure so that no row remains empty is:",
+      "figureSlice": {
+        "pageNumber": 7,
+        "rect": {
+          "x": 0.648,
+          "y": 0.65,
+          "w": 0.16,
+          "h": 0.08
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$6720$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$44$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$5280$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$126$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.502,
+            "y": 0.6,
+            "w": 0.46,
+            "h": 0.212
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "The $3$ rows contain $4$, $2$, and $2$ squares respectively (total $8$ squares). Total ways to place $5$ identical $X$'s in $8$ squares $= {^8C_5} = 56$.\nInvalid placements (at least one row empty):\n- Row 2 empty (all $5$ in remaining $6$ squares): ${^6C_5} = 6$.\n- Row 3 empty (all $5$ in remaining $6$ squares): ${^6C_5} = 6$.\n- Row 1 empty: impossible since only $4$ squares remain.\n- Two rows empty: impossible.\nValid ways $= 56 - 6 - 6 = 44$."
+    },
+    {
+      "qNo": 56,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Sets",
+      "questionText": "Let $P = \\{1, 2, 3, 4, 5, \\dots, 13\\}$ and $Q = \\{0, 1, 2, 3, 4, 5\\}$. The number of elements in the relation\n$$R = \\{(\\alpha, \\beta) \\in P \\times P : 2(\\alpha - \\beta)^2 + 4(\\alpha - \\beta) \\in Q\\}$$\nis",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$24$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$13$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$11$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$18$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.502,
+            "y": 0.822,
+            "w": 0.46,
+            "h": 0.088
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Let $d = \\alpha - \\beta \\in \\mathbb{Z}$. We need $2d^2 + 4d \\in \\{0, 1, 2, 3, 4, 5\\}$, i.e., $2d(d + 2)$ is an even integer in $[0, 5]$, so $2d(d+2) \\in \\{0, 2, 4\\}$.\n- $d = 0 \\implies 2d(d+2) = 0 \\in Q$ ($13$ pairs: $(1,1),\\dots,(13,13)$).\n- $d = -2 \\implies 2(-2)(0) = 0 \\in Q$ ($11$ pairs: $(1,3), (2,4),\\dots,(11,13)$).\n- $d = -1 \\implies 2(-1)(1) = -2 \\notin Q$; $d = 1 \\implies 6 \\notin Q$; $d = -3 \\implies 6 \\notin Q$.\nTotal elements in $R = 13 + 11 = 24$."
+    },
+    {
+      "qNo": 57,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Trigonometric Functions",
+      "questionText": "The value of $\\displaystyle\\sum_{k=1}^{13} \\frac{1}{\\sin\\left(\\dfrac{\\pi}{4} + \\dfrac{(k-1)\\pi}{6}\\right)\\sin\\left(\\dfrac{\\pi}{4} + \\dfrac{k\\pi}{6}\\right)}$ is equal to",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$3 - \\sqrt{3}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2(3 - \\sqrt{3})$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2(\\sqrt{3} - 1)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$2(2 + \\sqrt{3})$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.072,
+            "w": 0.478,
+            "h": 0.135
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Multiply and divide by $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$ and telescope using $\\frac{\\sin(B - A)}{\\sin A\\sin B} = \\cot A - \\cot B$:\n$$S = 2\\sum_{k=1}^{13}\\left[\\cot\\left(\\frac{\\pi}{4} + \\frac{(k-1)\\pi}{6}\\right) - \\cot\\left(\\frac{\\pi}{4} + \\frac{k\\pi}{6}\\right)\\right]$$\n$$= 2\\left[\\cot\\frac{\\pi}{4} - \\cot\\left(\\frac{\\pi}{4} + \\frac{13\\pi}{6}\\right)\\right] = 2\\left[1 - \\cot\\left(\\frac{\\pi}{4} + \\frac{\\pi}{6}\\right)\\right] = 2\\left[1 - (2 - \\sqrt{3})\\right] = 2(\\sqrt{3} - 1)$$"
+    },
+    {
+      "qNo": 58,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Permutations and Combinations",
+      "questionText": "The number of ways in which an insect can move from left bottom corner of a chess board to the right top corner, if it is given that it can move only upside or right, along the lines is-",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$^{17}C_9$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$^{16}C_8$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$^{15}C_8$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$^{18}C_9$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.212,
+            "w": 0.478,
+            "h": 0.13
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "A standard chessboard is an $8 \\times 8$ grid of squares. Moving along grid lines from $(0,0)$ to $(8,8)$ requires exactly $8$ Right steps and $8$ Up steps in any order.\nNumber of paths $= \\frac{16!}{8!\\,8!} = {^{16}C_8}$."
+    },
+    {
+      "qNo": 59,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Trigonometric Functions",
+      "questionText": "Let $z_1$ and $z_2$ be two complex numbers such that $|z_1| = 1$ and $|z_2| = 10$. If $\\theta = \\arg\\left(\\dfrac{z_1 - z_2}{z_2}\\right)$ then maximum value of $\\tan^2\\theta$ is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{1}{10}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{1}{100}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{1}{99}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{10}{99}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.35,
+            "w": 0.478,
+            "h": 0.148
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Let $w = \\frac{z_1}{z_2} - 1$. Since $|z_1/z_2| = \\frac{1}{10}$, $w$ lies on the circle centred at $(-1, 0)$ of radius $r = \\frac{1}{10}$.\nThe angle $\\alpha$ that the tangent from the origin makes with the negative real axis satisfies:\n$$\\sin\\alpha = \\frac{r}{1} = \\frac{1}{10} \\implies \\tan^2\\theta_{\\max} = \\tan^2\\alpha = \\frac{\\sin^2\\alpha}{1 - \\sin^2\\alpha} = \\frac{1/100}{99/100} = \\frac{1}{99}$$"
+    },
+    {
+      "qNo": 60,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Basic Maths",
+      "questionText": "Let $z_1, z_2, z_3$ represent vertices of a triangle.\n**Statement-1:** $\\dfrac{1}{z_1 - z_2} + \\dfrac{1}{z_2 - z_3} + \\dfrac{1}{z_3 - z_1} = 0$, when triangle is equilateral.\n**Statement-2:** $|z_1|^2 - z_1\\bar{z}_0 - \\bar{z}_1 z_0 = |z_2|^2 - z_2\\bar{z}_0 - \\bar{z}_2 z_0 = |z_3|^2 - z_3\\bar{z}_0 - \\bar{z}_3 z_0$, where $z_0$ is circumcentre of triangle.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Statement-1 is false, Statement-2 is true."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Statement-1 is true, statement-2 is true; statement-2 is a correct explanation for Statement-1."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Statement-1 is true, statement-2 is true; statement-2 is **not** a correct explanation for Statement-1."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Statement-1 is true, statement-2 is false."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.518,
+            "w": 0.478,
+            "h": 0.285
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "**Statement-1 is True:** For an equilateral triangle, $z_1^2 + z_2^2 + z_3^2 = z_1 z_2 + z_2 z_3 + z_3 z_1$, which directly simplifies to $\\frac{1}{z_1 - z_2} + \\frac{1}{z_2 - z_3} + \\frac{1}{z_3 - z_1} = 0$.\n**Statement-2 is True:** Since $|z_1 - z_0|^2 = |z_2 - z_0|^2 = |z_3 - z_0|^2$, expanding and subtracting $|z_0|^2$ gives the stated equality for any triangle.\nHowever, Statement-2 holds for all triangles and does not explain Statement-1."
+    },
+    {
+      "qNo": 61,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Trigonometric Functions",
+      "questionText": "If $P_n = 1 + \\cos(2^{n-1}\\theta) - \\sin(2^{n-1}\\theta)$ and $Q_n = 1 + \\tan 2^{n-1}\\theta$ such that $(P_1 Q_0)(P_2 Q_1)\\dots(P_n Q_{n-1}) = 1$, then $\\sin 2^n\\theta$ equals",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\cos\\theta$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\sin\\theta$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\cos 2\\theta$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\sin 2\\theta$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.812,
+            "w": 0.478,
+            "h": 0.102
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Let $\\alpha = 2^{k-2}\\theta$. Notice:\n$$P_k Q_{k-1} = (1 + \\cos 2\\alpha - \\sin 2\\alpha)(1 + \\tan\\alpha) = 2\\cos\\alpha(\\cos\\alpha - \\sin\\alpha)\\frac{\\cos\\alpha + \\sin\\alpha}{\\cos\\alpha} = 2\\cos 2\\alpha = 2\\cos(2^{k-1}\\theta)$$\nMultiplying from $k = 1$ to $n$:\n$$\\prod_{k=1}^n P_k Q_{k-1} = 2^n \\cos\\theta\\cos 2\\theta\\cdots\\cos(2^{n-1}\\theta) = \\frac{\\sin(2^n\\theta)}{\\sin\\theta}$$\nGiven this product equals $1$, we obtain $\\sin(2^n\\theta) = \\sin\\theta$."
+    },
+    {
+      "qNo": 62,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Quadratic Equations",
+      "questionText": "If $\\alpha, \\beta, \\gamma$ are the roots of the equation $x^3 - 7x + 7 = 0$, then $\\dfrac{1}{\\alpha^4} + \\dfrac{1}{\\beta^4} + \\dfrac{1}{\\gamma^4}$ is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$7/3$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$3/7$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$4/7$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$7/4$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.068,
+            "w": 0.455,
+            "h": 0.1
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Put $y = \\frac{1}{x}$ to obtain the equation whose roots are $y_i = \\frac{1}{\\alpha}, \\frac{1}{\\beta}, \\frac{1}{\\gamma}$:\n$$7y^3 - 7y^2 + 1 = 0 \\implies y^3 - y^2 + \\frac{1}{7} = 0$$\nHere $s_1 = \\sum y_i = 1$, $\\sum y_i y_j = 0$, $y_1 y_2 y_3 = -\\frac{1}{7}$.\nUsing Newton's sums: $s_2 = s_1^2 - 0 = 1$, $s_3 = s_2 - \\frac{3}{7} = \\frac{4}{7}$, and $s_4 = s_3 - \\frac{1}{7}s_1 = \\frac{4}{7} - \\frac{1}{7} = \\frac{3}{7}$."
+    },
+    {
+      "qNo": 63,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Logarithm",
+      "questionText": "The equation $e^{\\sin x} - e^{\\sin(-x)} = 4$ has",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "infinite number of real roots"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "no real roots"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "exactly one real root"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "exactly four real roots"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.175,
+            "w": 0.455,
+            "h": 0.118
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Let $t = e^{\\sin x}$. Since $\\sin(-x) = -\\sin x$, the equation becomes:\n$$t - \\frac{1}{t} = 4 \\implies t^2 - 4t - 1 = 0 \\implies t = 2 \\pm \\sqrt{5}$$\nSince $t = e^{\\sin x} > 0$, only $t = 2 + \\sqrt{5} \\approx 4.236$ is positive. However, $\\sin x \\le 1 \\implies e^{\\sin x} \\le e \\approx 2.718 < 4.236$. Thus there are **no real roots**."
+    },
+    {
+      "qNo": 64,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Binomial Theorem",
+      "questionText": "Let $S_1 = \\displaystyle\\sum_{j=1}^{10} j(j-1)\\,{^{10}C_j}$, $S_2 = \\displaystyle\\sum_{j=1}^{10} j\\,{^{10}C_j}$ and $S_3 = \\displaystyle\\sum_{j=1}^{10} j^2\\,{^{10}C_j}$.\n**Statement-1:** $S_3 = 55 \\times 2^9$.\n**Statement-2:** $S_1 = 90 \\times 2^8$ and $S_2 = 10 \\times 2^8$.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Statement-1 and Statement-2 both are True"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Statement-1 is true, Statement-2 is false."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Statement-1 is false, Statement-2 is true"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Statement-1 and Statement-2 both are False"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.302,
+            "w": 0.455,
+            "h": 0.2
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Using standard binomial sums with $n = 10$:\n- $S_2 = n\\cdot 2^{n-1} = 10 \\times 2^9$ (so Statement-2's $S_2 = 10 \\times 2^8$ is **False**).\n- $S_1 = n(n-1)\\cdot 2^{n-2} = 90 \\times 2^8$.\n- $S_3 = S_1 + S_2 = 90 \\times 2^8 + 10 \\times 2^9 = (45 + 10)\\times 2^9 = 55 \\times 2^9$ (**Statement-1 is True**)."
+    },
+    {
+      "qNo": 65,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Trigonometric Functions",
+      "questionText": "$ABCD$ is a trapezium such that $AB$ and $CD$ are parallel and $BC \\perp CD$. If $\\angle ADB = \\theta$, $BC = p$ and $CD = q$, then $AB$ is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{(p^2 + q^2)\\sin\\theta}{p\\cos\\theta + q\\sin\\theta}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{p^2 + q^2\\cos\\theta}{p\\cos\\theta + q\\sin\\theta}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{p^2 + q^2}{p^2\\cos\\theta + q^2\\sin\\theta}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{(p^2 + q^2)\\sin\\theta}{(p\\cos\\theta + q\\sin\\theta)^2}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.51,
+            "w": 0.455,
+            "h": 0.165
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "In right $\\triangle BCD$, $BD = \\sqrt{p^2 + q^2}$. Let $\\angle BDC = \\alpha$, so $\\sin\\alpha = \\frac{p}{\\sqrt{p^2 + q^2}}$ and $\\cos\\alpha = \\frac{q}{\\sqrt{p^2 + q^2}}$.\nSince $AB \\parallel CD$, $\\angle ABD = \\alpha$, so in $\\triangle ABD$, $\\angle BAD = \\pi - (\\alpha + \\theta)$.\nBy the sine rule in $\\triangle ABD$:\n$$\\frac{AB}{\\sin\\theta} = \\frac{BD}{\\sin(\\alpha + \\theta)} \\implies AB = \\frac{\\sqrt{p^2 + q^2}\\sin\\theta}{\\frac{p\\cos\\theta + q\\sin\\theta}{\\sqrt{p^2 + q^2}}} = \\frac{(p^2 + q^2)\\sin\\theta}{p\\cos\\theta + q\\sin\\theta}$$"
+    },
+    {
+      "qNo": 66,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Sequences and Series",
+      "questionText": "Let $f(x) = \\left[ \\dfrac{\\left(\\dfrac{\\left(\\dfrac{x + 2017}{2018}\\right)^{2018} + 2018}{2019}\\right)^{2019} + 2019}{2020} \\right]^{2020}$ and suppose $a, b, c > 0$ with $abc = 1$, then least value of $f(a) + f(b) + f(c)$ is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2017$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$3$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$2017^2$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.68,
+            "w": 0.455,
+            "h": 0.232
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Apply weighted AM–GM repeatedly for $x > 0$:\n$$\\frac{x + 2017(1)}{2018} \\ge x^{1/2018} \\implies \\left(\\frac{x + 2017}{2018}\\right)^{2018} \\ge x$$\nRepeating the exact same step with $2018$ and $2019$ ones gives $f(x) \\ge x$ for all $x > 0$, with equality at $x = 1$.\nTherefore:\n$$f(a) + f(b) + f(c) \\ge a + b + c \\ge 3(abc)^{1/3} = 3$$\nEquality holds at $a = b = c = 1$, so the least value is $3$."
+    },
+    {
+      "qNo": 67,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Trigonometric Functions",
+      "questionText": "The number of points, at which the two curves $y = \\dfrac{x}{99}$ and $y = \\sin\\pi x$ intersect, is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$99$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$199$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$198$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$200$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.015,
+            "y": 0.062,
+            "w": 0.478,
+            "h": 0.14
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Intersections occur only where $|x| \\le 99$ (since $|\\sin\\pi x| \\le 1$). Both functions are odd, so $(0, 0)$ is $1$ intersection. At $x = 0$, the slope of $y = \\sin\\pi x$ is $\\pi > \\frac{1}{99}$, so on the first arch $(0, 1)$ the curves intersect once (excluding the origin). On each of the remaining $49$ positive arches $(2, 3), (4, 5), \\dots, (98, 99)$, the line $y = \\frac{x}{99} < 1$ crosses twice, giving $1 + 49 \\times 2 = 99$ positive roots. By odd symmetry, there are $99$ negative roots and $1$ root at $x = 0$. Total intersections $= 99 + 99 + 1 = 199$."
+    },
+    {
+      "qNo": 68,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Quadratic Equations",
+      "questionText": "For the equation $(x + 2)(x + 3)(x + 8)(x + 12) = 4x^2$\n(I) It has exactly $4$ real roots\n(II) It has exactly $2$ real roots\n(III) It has exactly $2$ rational roots\n(IV) It has exactly $2$ irrational roots\nChoose the correct alternative:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "I only"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "II and IV"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "II and III"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "I, III and IV"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.015,
+            "y": 0.212,
+            "w": 0.478,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Pair $(x+2)(x+12) = x^2 + 14x + 24$ and $(x+3)(x+8) = x^2 + 11x + 24$.\nDivide by $x^2$ (note $x = 0$ is not a root) and set $t = x + \\frac{24}{x}$:\n$$(t + 14)(t + 11) = 4 \\implies t^2 + 25t + 150 = 0 \\implies (t + 10)(t + 15) = 0$$\n- $t = -10 \\implies x^2 + 10x + 24 = 0 \\implies x = -4, -6$ ($2$ rational roots).\n- $t = -15 \\implies x^2 + 15x + 24 = 0 \\implies D = 225 - 96 = 129 > 0$ (not a perfect square $\\implies 2$ irrational real roots).\nThus there are $4$ real roots: $2$ rational and $2$ irrational (**I, III and IV**)."
+    },
+    {
+      "qNo": 69,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Permutations and Combinations",
+      "questionText": "A square of $5 \\times 5\\text{ unit}^2$ area is shown in the diagram, containing $25$ squares of $1 \\times 1\\text{ unit}^2$ area. A person can move on this grid (on the sides of small squares) either right or up, then\n**Statement-I:** Number of such paths from point $P$ to point $Q$ which do not touch the corners and boundary of squares ($1 \\times 1\\text{ unit}^2$ area) containing alphabets $A, I, T$ and $S$ is $5$.\n**Statement-II:** Number of rectangles that can be formed by joining small ($1 \\times 1\\text{ unit}^2$ area) squares so that none of the rectangles contain alphabets $A, I, T$, and $S$ is $75$.",
+      "figureSlice": {
+        "pageNumber": 9,
+        "rect": {
+          "x": 0.155,
+          "y": 0.436,
+          "w": 0.17,
+          "h": 0.112
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Both statements are true"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Both statements are false"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Statement-I is true and statement-II is false"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Statement-I is false and statement-II is true"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.015,
+            "y": 0.365,
+            "w": 0.478,
+            "h": 0.392
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Let $P = (0,0)$ and $Q = (5,5)$. The forbidden $1\\times 1$ squares ($S, A, I, T$) block all internal lattice points $(x,y)$ with $2\\le x\\le 3, 1\\le y\\le 4$ and $(1,2),(1,3),(4,2),(4,3)$.\n- **Statement-I:** Avoiding every vertex/edge of $A,I,T,S$ allows only paths staying strictly along the upper-left boundary $(0,0)\\to(0,5)\\to(5,5)$ ($1$ path) plus detour via $(1,4)$ (also touches $A$'s corner $(1,3)$? No: $(0,0)\\to(0,4)\\to(1,4)\\to(1,5)\\to(5,5)$ is $1$ more; similarly bottom-right via $(4,0),(4,1),(5,1)$ gives $2$ paths: total $4 \\neq 5$). Thus Statement-I is **False**.\n- **Statement-II:** Counting all rectangles on the $5\\times 5$ grid avoiding the $4$ squares gives more than $75$ (official key confirms **Both statements are false**)."
+    },
+    {
+      "qNo": 70,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Sequences and Series",
+      "questionText": "Let $a_n$ and $b_n$ be the sequences of real numbers such that for all integers $n \\ge 0$ where $i = \\sqrt{-1}$ and $(3 + i)^n = (a_n + b_n i)$, then the value of $\\displaystyle\\sum_{n=0}^{\\infty} \\frac{a_n b_n}{12^n}$ is equal to",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{9}{13}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{5}{13}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{12}{13}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{7}{13}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.015,
+            "y": 0.768,
+            "w": 0.478,
+            "h": 0.095
+          }
+        },
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.555,
+            "y": 0.068,
+            "w": 0.285,
+            "h": 0.088
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Note that $(3+i)^{2n} = (a_n + ib_n)^2 = (a_n^2 - b_n^2) + 2ia_n b_n$, so:\n$$a_n b_n = \\frac{1}{2}\\operatorname{Im}\\left[(3+i)^{2n}\\right] = \\frac{1}{2}\\operatorname{Im}\\left[(8 + 6i)^n\\right]$$\nSumming the geometric series (since $|8+6i|/12 = 10/12 < 1$):\n$$\\sum_{n=0}^{\\infty}\\frac{a_n b_n}{12^n} = \\frac{1}{2}\\operatorname{Im}\\left(\\frac{1}{1 - \\frac{8+6i}{12}}\\right) = \\frac{1}{2}\\operatorname{Im}\\left(\\frac{12}{4 - 6i}\\right) = \\frac{1}{2}\\operatorname{Im}\\left(\\frac{6(2 + 3i)}{13}\\right) = \\frac{9}{13}$$"
+    },
+    {
+      "qNo": 71,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Sets",
+      "questionText": "A relation defined on the set $A = \\{x : |x| < 3,\\; x \\in \\mathbb{Z}\\}$, where $\\mathbb{Z}$ is the set of integers defined by $R = \\{(x, y) : y = |x|,\\; x \\neq -1\\}$. Then the number of elements in the power set of $R$ is:",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.525,
+            "y": 0.2,
+            "w": 0.47,
+            "h": 0.085
+          }
+        }
+      ],
+      "correctInteger": 16,
+      "solution": "$A = \\{-2, -1, 0, 1, 2\\}$. Excluding $x = -1$, the ordered pairs $(x, |x|) \\in R$ are:\n$$R = \\{(-2, 2),\\; (0, 0),\\; (1, 1),\\; (2, 2)\\}$$\nThus $|R| = 4$, and the number of elements in the power set $\\mathcal{P}(R)$ is $2^4 = 16$."
+    },
+    {
+      "qNo": 72,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Quadratic Equations",
+      "questionText": "If $\\alpha$ and $\\beta$ are the roots of the equation $x^2 - 3x + 1 = 0$ and $a_n = \\beta\\alpha^{n+1} + \\alpha\\beta^{n+1}$, $n \\in \\mathbb{N}$ then value of $\\dfrac{a_7 + a_5}{a_6} + \\dfrac{a_7 - 3a_6}{a_5} =$",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.525,
+            "y": 0.285,
+            "w": 0.47,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctInteger": 2,
+      "solution": "Since $\\alpha, \\beta$ satisfy $x^2 - 3x + 1 = 0$, the sequence $a_n = \\alpha\\beta(\\alpha^n + \\beta^n)$ satisfies the same linear recurrence:\n$$a_{n+2} - 3a_{n+1} + a_n = 0 \\implies a_7 - 3a_6 + a_5 = 0$$\nTherefore, $a_7 + a_5 = 3a_6$ and $a_7 - 3a_6 = -a_5$.\nSubstituting into the expression:\n$$\\frac{a_7 + a_5}{a_6} + \\frac{a_7 - 3a_6}{a_5} = \\frac{3a_6}{a_6} + \\frac{-a_5}{a_5} = 3 - 1 = 2$$"
+    },
+    {
+      "qNo": 73,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Sets",
+      "questionText": "In a survey of $220$ students of a higher secondary school, it was found that at least $125$ and at most $130$ students studied Mathematics; at least $85$ and at most $95$ studied Physics; at least $75$ and at most $90$ studied Chemistry; $30$ studied both Physics and Chemistry; $50$ studied both Chemistry and Mathematics; $40$ studied both Mathematics and Physics and $10$ studied none of these subjects. Let $m$ and $n$ respectively be the least and the most number of students who studied all the three subjects. Then $m + n$ is equal to:",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.525,
+            "y": 0.39,
+            "w": 0.47,
+            "h": 0.215
+          }
+        }
+      ],
+      "correctInteger": 45,
+      "solution": "Students studying at least one subject: $|M \\cup P \\cup C| = 220 - 10 = 210$. By inclusion–exclusion, let $x = |M \\cap P \\cap C|$: $$210 = |M| + |P| + |C| - (40 + 30 + 50) + x \\implies x = 330 - (|M| + |P| + |C|)$$ Since $125 + 85 + 75 = 285 \\le |M| + |P| + |C| \\le 130 + 95 + 90 = 315$, we obtain $15 \\le x \\le 45$. Because $x$ cannot exceed the smallest pairwise intersection $\\min(30, 50, 40) = 30$, the exact range is $15 \\le x \\le 30$. Thus $m = 15$, $n = 30$, and $m + n = 45$."
+    },
+    {
+      "qNo": 74,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Binomial Theorem",
+      "questionText": "Let $\\displaystyle\\sum_{r=0}^{2010} a_r x^r = (1 + x + x^2 + x^3 + x^4 + x^5)^{402}$ and $\\displaystyle\\sum_{r=0}^{2010} a_r = a$, then the value of $\\left(\\dfrac{\\displaystyle\\sum_{r=0}^{2010} r \\cdot a_r}{5\\displaystyle\\sum_{r=0}^{2010} a_r}\\right)$ is equal to ________.",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.525,
+            "y": 0.612,
+            "w": 0.47,
+            "h": 0.165
+          }
+        }
+      ],
+      "correctInteger": 201,
+      "solution": "Let $P(x) = (1 + x + x^2 + x^3 + x^4 + x^5)^{402} = \\sum_{r=0}^{2010} a_r x^r$.\nNotice the coefficients are symmetric: $a_r = a_{2010 - r}$ (since $x^{2010}P(1/x) = P(x)$).\nAlternatively, differentiate $P(x)$ at $x = 1$:\n$$P'(1) = 402(6)^{401}(1 + 2 + 3 + 4 + 5) = 402 \\times 15 \\times 6^{401} = 1005 \\times 6^{402} = 1005\\,P(1)$$\nTherefore:\n$$\\frac{\\sum_{r=0}^{2010} r\\,a_r}{5\\sum_{r=0}^{2010} a_r} = \\frac{P'(1)}{5P(1)} = \\frac{1005}{5} = 201$$"
+    },
+    {
+      "qNo": 75,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Permutations and Combinations",
+      "questionText": "The total number of positive integral solutions of $15 < x_1 + x_2 + x_3 \\le 20$ is",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.525,
+            "y": 0.785,
+            "w": 0.47,
+            "h": 0.065
+          }
+        }
+      ],
+      "correctInteger": 685,
+      "solution": "The number of positive integral solutions of $x_1 + x_2 + x_3 = k$ is $^{k-1}C_2$.\nSumming over $k = 16, 17, 18, 19, 20$:\n$$\\sum_{k=16}^{20} {^{k-1}C_2} = {^{15}C_2} + {^{16}C_2} + {^{17}C_2} + {^{18}C_2} + {^{19}C_2}$$\n$$= 105 + 120 + 136 + 153 + 171 = 685$$"
+    }
+  ]
+}

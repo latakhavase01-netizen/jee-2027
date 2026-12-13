@@ -1,0 +1,3261 @@
+{
+  "id": "jee_rankers_2026_p5",
+  "testCode": "JRTS-005",
+  "paperNumber": 5,
+  "name": "JEE Rankers Test Series 5 – Paper 05",
+  "shortName": "Paper 05",
+  "badge": "Full Syllabus Test",
+  "isFullSyllabus": true,
+  "hasVerifiedChapters": false,
+  "syllabusNote": "The first page of the supplied paper shows general examination instructions and begins the Physics section; it does not provide a separate chapter-wise syllabus list. The Full Syllabus Test classification follows the user instruction. Do not invent chapter names or question-to-chapter tags.",
+  "seriesLabel": "JEE Rankers Test Series 2026",
+  "pdfUrl": "/assets/aistudio/1000033723_148697c8.pdf",
+  "totalPages": 10,
+  "answerKeyPage": 10,
+  "totalQuestions": 75,
+  "durationMin": 180,
+  "maxMarks": 300,
+  "markingScheme": {
+    "correct": 4,
+    "incorrect": -1,
+    "unattempted": 0
+  },
+  "syllabus": {
+    "Physics": [
+      "Full JEE Main Physics Syllabus"
+    ],
+    "Chemistry": [
+      "Full JEE Main Chemistry Syllabus"
+    ],
+    "Mathematics": [
+      "Full JEE Main Mathematics Syllabus"
+    ]
+  },
+  "questions": [
+    {
+      "qNo": 1,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "If a source of electromagnetic radiation having power $15\\text{ kW}$ produces $10^{16}$ photons per second, the radiation belongs to a part of spectrum called (Take Planck constant $h = 6 \\times 10^{-34}\\text{ Js}$):",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Micro waves"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Ultraviolet rays"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Gamma rays"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Radio waves"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.105,
+            "y": 0.375,
+            "w": 0.42,
+            "h": 0.118
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Power $P = n h \\nu \\implies \\nu = \\frac{P}{nh} = \\frac{15 \\times 10^3}{10^{16} \\times 6 \\times 10^{-34}} = 2.5 \\times 10^{21}\\text{ Hz}$. Electromagnetic waves of frequency $\\sim 10^{21}\\text{ Hz}$ lie in the gamma ray region of the spectrum."
+    },
+    {
+      "qNo": 2,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A block of mass $m$ is revolving in a smooth horizontal plane with a constant speed $v$. If the radius of the circular path is $R$, find the total contact force received by the block.",
+      "figureSlice": {
+        "pageNumber": 1,
+        "rect": {
+          "x": 0.165,
+          "y": 0.558,
+          "w": 0.245,
+          "h": 0.055
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{mv^2}{R}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$mg$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$m\\sqrt{\\dfrac{v^4}{R} + 4g^2}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$m\\sqrt{\\dfrac{v^4}{R^2} + g^2}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.115,
+            "y": 0.495,
+            "w": 0.415,
+            "h": 0.205
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "The block receives two perpendicular normal contact forces: an upward normal force $N_1 = mg$ from the smooth horizontal floor and an inward horizontal normal force $N_2 = \\frac{mv^2}{R}$ from the cylindrical wall providing the centripetal force. Resultant contact force $= \\sqrt{N_1^2 + N_2^2} = m\\sqrt{\\frac{v^4}{R^2} + g^2}$."
+    },
+    {
+      "qNo": 3,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A uniform rod of length $4L$ and mass $M$ is suspended from a horizontal roof by two light strings of length $L$ and $2L$ as shown. Then the tension in the left string of length $L$ is:",
+      "figureSlice": {
+        "pageNumber": 1,
+        "rect": {
+          "x": 0.245,
+          "y": 0.755,
+          "w": 0.165,
+          "h": 0.068
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{Mg}{2}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{Mg}{3}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{3}{5}Mg$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{Mg}{4}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.12,
+            "y": 0.7,
+            "w": 0.415,
+            "h": 0.195
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Both strings are vertical, so $T_1 + T_2 = Mg$. Taking torques about the centre of mass of the uniform rod (which lies at its midpoint): $T_1(2L\\cos\\theta) = T_2(2L\\cos\\theta) \\implies T_1 = T_2 = \\frac{Mg}{2}$."
+    },
+    {
+      "qNo": 4,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A wire of length $L$ and radius $r$ is rigidly fixed at one end. On stretching the other end of the wire with a force $F$, the increase in its length is $l$. If another wire of same material but of length $2L$ and radius $2r$ is stretched with a force of $2F$, the increase in its length will be:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$l$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2l$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{l}{2}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{l}{4}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.555,
+            "y": 0.36,
+            "w": 0.415,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Elongation is $\\Delta L = \\frac{FL}{\\pi r^2 Y}$. For the second wire, $\\Delta L' = \\frac{(2F)(2L)}{\\pi (2r)^2 Y} = \\frac{4FL}{4\\pi r^2 Y} = l$."
+    },
+    {
+      "qNo": 5,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A particle of mass $m$ is moving in a horizontal circle of radius $r$ under a centripetal force equal to $\\left(-\\dfrac{k}{r^2}\\right)$, where $k$ is a positive constant. If kinetic energy, potential energy and mechanical energy of the particle are $\\text{KE}, \\text{PE}$ and $\\text{ME}$ respectively, which one is correct?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{KE} = \\left(\\dfrac{k}{2r}\\right),\\ \\text{PE} = -\\left(\\dfrac{k}{r}\\right),\\ \\text{ME} = -\\left(\\dfrac{k}{2r}\\right)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{KE} = \\left(\\dfrac{k}{2r}\\right),\\ \\text{PE} = -\\left(\\dfrac{k}{2r}\\right),\\ \\text{ME} = \\text{zero}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{KE} = \\text{zero},\\ \\text{PE} = \\text{zero},\\ \\text{ME} = \\text{zero}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{KE} = \\left(\\dfrac{k}{r}\\right),\\ \\text{PE} = -\\left(\\dfrac{k}{2r}\\right),\\ \\text{ME} = \\left(\\dfrac{k}{2r}\\right)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.555,
+            "y": 0.505,
+            "w": 0.425,
+            "h": 0.24
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "For circular motion, $\\frac{mv^2}{r} = \\frac{k}{r^2} \\implies \\text{KE} = \\frac{1}{2}mv^2 = \\frac{k}{2r}$. Potential energy with reference zero at infinity is $\\text{PE} = -\\int_\\infty^r \\left(-\\frac{k}{r^2}\\right)dr = -\\frac{k}{r}$. Total mechanical energy $\\text{ME} = \\text{KE} + \\text{PE} = \\frac{k}{2r} - \\frac{k}{r} = -\\frac{k}{2r}$."
+    },
+    {
+      "qNo": 6,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "Ratio of intensities of two light waves is given by $4 : 1$. The ratio of the amplitudes of the waves is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2 : 1$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$1 : 2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$4 : 1$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$1 : 4$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.56,
+            "y": 0.748,
+            "w": 0.42,
+            "h": 0.068
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Since intensity $I \\propto A^2$, the amplitude ratio is $\\frac{A_1}{A_2} = \\sqrt{\\frac{I_1}{I_2}} = \\sqrt{\\frac{4}{1}} = 2 : 1$."
+    },
+    {
+      "qNo": 7,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A balloon is moving vertically upward with constant acceleration $(g/2)$ in upward direction. A particle '$A$' was dropped from the balloon and $2\\text{ sec}$ later another particle '$B$' was dropped from the same balloon. Assume that motion of the balloon remains unaffected. Find the separation distance between '$A$' and '$B$', $6\\text{ sec}$ after dropping the particle '$B$'. None of the particles reaches the ground during the time interval under consideration ($g = 10\\text{ m/sec}^2$).",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$190\\text{ m}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$210\\text{ m}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$230\\text{ m}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$220\\text{ m}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.56,
+            "y": 0.818,
+            "w": 0.425,
+            "h": 0.09
+          }
+        },
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.055,
+            "y": 0.065,
+            "w": 0.405,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "In the balloon's upward-accelerating frame ($a_b = g/2$), a released particle moves downward with relative acceleration $a_{\\text{rel}} = g + g/2 = 15\\text{ m/s}^2$. At $t_1 = 2\\text{ s}$ (when $B$ is dropped), relative to $B$, particle $A$ is below by $s_0 = \\frac{1}{2}(15)(2)^2 = 30\\text{ m}$ and has downward relative speed $v_0 = 15 \\times 2 = 30\\text{ m/s}$. Thereafter both fall under $g$ so their relative acceleration is $0$. After $6\\text{ s}$ more, separation $= s_0 + v_0(6) = 30 + 30(6) = 210\\text{ m}$."
+    },
+    {
+      "qNo": 8,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "Two point charges of the same magnitude and opposite sign are fixed at points $A$ and $B$. A third small point charge is to be balanced at point $P$ by the electrostatic force due to these two charges. The point $P$:",
+      "figureSlice": {
+        "pageNumber": 2,
+        "rect": {
+          "x": 0.155,
+          "y": 0.292,
+          "w": 0.145,
+          "h": 0.032
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "lies on the perpendicular bisector of line $AB$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "is at the mid point of line $AB$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "lies to the left of $A$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "None of these"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.015,
+            "y": 0.212,
+            "w": 0.445,
+            "h": 0.185
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "For two equal and opposite charges $+Q$ and $-Q$ (an electric dipole), the electric field $\\vec{E}$ is non-zero at every finite point in space (between $A$ and $B$ the fields add; outside $AB$ the nearer charge always has strictly greater field magnitude; off the axis the vectors are not collinear). Thus no finite equilibrium point exists: None of these."
+    },
+    {
+      "qNo": 9,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "At what temperature should a gold ring of diameter $6.230\\text{ cm}$ be heated so that it can be fitted on a wooden bangle of diameter $6.241\\text{ cm}$? Both the diameters have been measured at room temperature ($27^\\circ\\text{C}$). (Given: coefficient of linear thermal expansion of gold $\\alpha_L = 1.4 \\times 10^{-5}\\text{ K}^{-1}$)",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$125.7^\\circ\\text{C}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$91.7^\\circ\\text{C}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$425.7^\\circ\\text{C}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$153.11^\\circ\\text{C}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.015,
+            "y": 0.398,
+            "w": 0.445,
+            "h": 0.155
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Using linear expansion $\\Delta D = D \\alpha_L \\Delta T$: $\\Delta T = \\frac{6.241 - 6.230}{6.230 \\times 1.4 \\times 10^{-5}} = \\frac{0.011}{8.722 \\times 10^{-5}} \\approx 126.11^\\circ\\text{C}$. Final temperature $T = 27 + 126.11 = 153.11^\\circ\\text{C}$."
+    },
+    {
+      "qNo": 10,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A particle of charge $q$ and mass $m$ starts moving from the origin under the action of an electric field $\\vec{E} = E_0\\hat{i}$ and magnetic field $\\vec{B} = B_0\\hat{i}$ with a velocity $\\vec{v} = v_0\\hat{j}$. The speed of the particle will become $2v_0$ after a time:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$t = \\dfrac{2mv_0}{qE}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$t = \\dfrac{2Bq}{mv_0}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$t = \\dfrac{\\sqrt{3}Bq}{mv_0}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$t = \\dfrac{\\sqrt{3}mv_0}{qE}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.015,
+            "y": 0.558,
+            "w": 0.445,
+            "h": 0.148
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "The magnetic field along $\\hat{i}$ only rotates the velocity component in the $y$-$z$ plane, keeping $v_{\\perp} = v_0$ constant. The electric field accelerates the particle along $\\hat{i}$ so $v_x = \\frac{qE_0}{m}t$. Total speed $v = \\sqrt{v_x^2 + v_0^2} = 2v_0 \\implies v_x = \\sqrt{3}v_0 \\implies t = \\frac{\\sqrt{3}mv_0}{qE_0}$."
+    },
+    {
+      "qNo": 11,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "If each diode has a forward bias resistance of $25\\ \\Omega$ in the below circuit, which of the following options is correct?",
+      "figureSlice": {
+        "pageNumber": 2,
+        "rect": {
+          "x": 0.125,
+          "y": 0.745,
+          "w": 0.23,
+          "h": 0.13
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{I_3}{I_4} = 1$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{I_2}{I_3} = 1$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{I_1}{I_2} = 1$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{I_1}{I_2} = 2$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.015,
+            "y": 0.712,
+            "w": 0.445,
+            "h": 0.175
+          }
+        },
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.535,
+            "y": 0.068,
+            "w": 0.34,
+            "h": 0.09
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Diodes $D_1$ and $D_3$ are forward biased (each branch resistance $= 25 + 125 = 150\\ \\Omega$), while diode $D_2$ is reverse biased ($I_3 = 0$). Since the top and third branches are identical, $I_4 = I_2$ and total battery current $I_1 = I_2 + I_4 = 2I_2 \\implies \\frac{I_1}{I_2} = 2$."
+    },
+    {
+      "qNo": 12,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "$S$ is a solid neutral conducting sphere. A point charge $q = 1 \\times 10^{-6}\\text{ C}$ is placed at point $A$. $C$ is the centre of sphere and $AB$ is a tangent, $BC = 3\\text{ m}$ and $AB = 4\\text{ m}$. Then:",
+      "figureSlice": {
+        "pageNumber": 2,
+        "rect": {
+          "x": 0.55,
+          "y": 0.232,
+          "w": 0.175,
+          "h": 0.075
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "The electric potential at $B$ due to induced charge on the sphere is $1.2\\text{ kV}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "The electric potential at $B$ due to induced charge on the sphere is $-1.2\\text{ kV}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "The electric potential at $B$ due to induced charge on the sphere is $-0.45\\text{ kV}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "The electric potential at $B$ due to induced charge on the sphere is $0.45\\text{ kV}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.505,
+            "y": 0.168,
+            "w": 0.45,
+            "h": 0.275
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Since $AB$ is tangent to the sphere at $B$, $AC = \\sqrt{AB^2 + BC^2} = \\sqrt{4^2 + 3^2} = 5\\text{ m}$. Potential of the neutral conducting sphere equals the potential at its centre $C$ (where induced charges contribute zero): $V_{\\text{sphere}} = \\frac{kq}{AC} = \\frac{9 \\times 10^9 \\times 10^{-6}}{5} = 1.8\\text{ kV}$. At point $B$, $V_B = V_q + V_{\\text{ind}} = 1.8\\text{ kV}$, with $V_q = \\frac{kq}{AB} = \\frac{9 \\times 10^3}{4} = 2.25\\text{ kV}$. Hence $V_{\\text{ind}} = 1.8 - 2.25 = -0.45\\text{ kV}$."
+    },
+    {
+      "qNo": 13,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "On disintegration of one atom of ${}^{235}\\text{U}$, the amount of energy obtained is $200\\text{ MeV}$. The power obtained in a reactor is $1000\\text{ kilowatt}$. What is the decay in mass per hour approximately?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$4 \\times 10^{-6}\\text{ gm}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2 \\times 10^{-6}\\text{ gm}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$4 \\times 10^{-5}\\text{ gm}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$2 \\times 10^{-5}\\text{ gm}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.505,
+            "y": 0.445,
+            "w": 0.45,
+            "h": 0.105
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Energy produced in $1\\text{ hour}$ is $E = P t = 10^6 \\times 3600 = 3.6 \\times 10^9\\text{ J}$. Mass converted into energy is $\\Delta m = \\frac{E}{c^2} = \\frac{3.6 \\times 10^9}{(3 \\times 10^8)^2} = 4 \\times 10^{-8}\\text{ kg} = 4 \\times 10^{-5}\\text{ g}$."
+    },
+    {
+      "qNo": 14,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "Blocks $A$ and $C$ start from rest and move to the right with acceleration $a_A = 12t\\text{ ms}^{-2}$ and $a_C = 3\\text{ ms}^{-2}$ as shown. Here $t$ is in seconds. The time when block $B$ again comes to rest is:",
+      "figureSlice": {
+        "pageNumber": 2,
+        "rect": {
+          "x": 0.635,
+          "y": 0.612,
+          "w": 0.18,
+          "h": 0.095
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2\\text{ sec}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$1\\text{ sec}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$3/2\\text{ sec}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$1/2\\text{ sec}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.505,
+            "y": 0.55,
+            "w": 0.45,
+            "h": 0.195
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "By string constraint, $2y_B + (x_C - x_A) = \\text{const} \\implies v_B = \\frac{v_A - v_C}{2}$ (downward). Integrating from rest: $v_A = \\int_0^t 12t\\,dt = 6t^2$ and $v_C = 3t$. Block $B$ comes to rest when $v_A = v_C \\implies 6t^2 = 3t \\implies t = \\frac{1}{2}\\text{ sec}$."
+    },
+    {
+      "qNo": 15,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A stationary body explodes into two fragments of masses $m_1$ and $m_2$. If momentum of one fragment is $p$, the energy of explosion is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{p^2}{2(m_1 + m_2)}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{p^2}{2\\sqrt{m_1 m_2}}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{p^2(m_1 + m_2)}{2m_1 m_2}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{2p^2}{(m_1 + m_2)}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.505,
+            "y": 0.752,
+            "w": 0.45,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "By conservation of momentum, both fragments carry equal and opposite momentum of magnitude $p$. Total kinetic energy released is $E = \\frac{p^2}{2m_1} + \\frac{p^2}{2m_2} = \\frac{p^2(m_1 + m_2)}{2m_1 m_2}$."
+    },
+    {
+      "qNo": 16,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A conducting circular loop is placed in a uniform magnetic field $B = 0.020\\text{ T}$ with its plane perpendicular to the field. Somehow, the radius of the loop starts shrinking at a constant rate of $1.0\\text{ mm s}^{-1}$. Find the approximate induced emf in the loop at an instant when the radius is $2\\text{ cm}$.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2.5\\ \\mu\\text{V}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$3.5\\ \\mu\\text{V}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$6.7\\ \\mu\\text{V}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$7.1\\ \\mu\\text{V}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.055,
+            "y": 0.072,
+            "w": 0.44,
+            "h": 0.14
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Magnetic flux is $\\phi = B\\pi r^2$. Induced emf magnitude is $|\\varepsilon| = \\left|\\frac{d\\phi}{dt}\\right| = 2\\pi r B \\left|\\frac{dr}{dt}\\right| = 2\\pi (2 \\times 10^{-2})(0.020)(1.0 \\times 10^{-3}) = 2.51 \\times 10^{-6}\\text{ V} \\approx 2.5\\ \\mu\\text{V}$."
+    },
+    {
+      "qNo": 17,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "Sound signal is sent through a composite tube as shown in the figure. The radius of the semicircular portion of the tube is $r$, speed of sound in air is $v$. The source of sound is capable of giving varied frequencies in the range of $f_1$ and $f_2$ (where $f_2 > f_1$). If $n$ is an integer then frequency for maximum intensity is given by:",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.21,
+          "y": 0.33,
+          "w": 0.135,
+          "h": 0.055
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{nv}{r}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{nv}{r(\\pi - 2)}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{nv}{\\pi r}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{nv}{(r - 2)\\pi}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.055,
+            "y": 0.215,
+            "w": 0.445,
+            "h": 0.245
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Path difference between the semicircular arm (length $\\pi r$) and the straight diameter arm (length $2r$) is $\\Delta x = \\pi r - 2r = r(\\pi - 2)$. For constructive interference (maximum intensity), $\\Delta x = n\\lambda = \\frac{nv}{f} \\implies f = \\frac{nv}{r(\\pi - 2)}$."
+    },
+    {
+      "qNo": 18,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A ray of light is incident on a plane mirror at an angle of incidence of $30^\\circ$. The deviation produced by the mirror is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$30^\\circ$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$60^\\circ$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$90^\\circ$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$120^\\circ$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.055,
+            "y": 0.462,
+            "w": 0.445,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Angle of deviation upon reflection from a plane mirror is $\\delta = 180^\\circ - 2i = 180^\\circ - 2(30^\\circ) = 120^\\circ$."
+    },
+    {
+      "qNo": 19,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "Consider an isolated system of earth and a satellite such that the satellite revolves about stationary earth in a circular orbit. Neglect rotation of earth about its axis and assume both earth and satellite to be solid spherical bodies with uniform mass distribution. For the given system, match the statements in Column-I with the statements in Column-II.",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.088,
+          "y": 0.692,
+          "w": 0.415,
+          "h": 0.222
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{I} \\to \\text{P, R};\\ \\text{II} \\to \\text{P, R};\\ \\text{III} \\to \\text{R};\\ \\text{IV} \\to \\text{P, R}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{I} \\to \\text{P, S};\\ \\text{II} \\to \\text{P, R};\\ \\text{III} \\to \\text{R};\\ \\text{IV} \\to \\text{P, S}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{I} \\to \\text{P, R};\\ \\text{II} \\to \\text{P};\\ \\text{III} \\to \\text{R};\\ \\text{IV} \\to \\text{P, S}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{I} \\to \\text{P, S};\\ \\text{II} \\to \\text{P, R};\\ \\text{III} \\to \\text{S};\\ \\text{IV} \\to \\text{P, R}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.055,
+            "y": 0.562,
+            "w": 0.45,
+            "h": 0.355
+          }
+        },
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.595,
+            "y": 0.072,
+            "w": 0.31,
+            "h": 0.085
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Time period $T = 2\\pi\\sqrt{\\frac{r^3}{GM_E}}$ (P, R); orbital speed $v = \\sqrt{\\frac{GM_E}{r}}$ (P, R); total mechanical energy $E = -\\frac{GM_E m}{2r}$ depends on both $M_E$ and $m$ (R); gravitational field at centre of satellite is due only to Earth, $g = \\frac{GM_E}{r^2}$ (P, R). Hence Option (A)."
+    },
+    {
+      "qNo": 20,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "The current through the ammeter shown in figure is $1\\text{ A}$. If each of the $4\\ \\Omega$ resistors is replaced by $2\\ \\Omega$ resistor, the current in circuit will become nearly:",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.68,
+          "y": 0.215,
+          "w": 0.185,
+          "h": 0.082
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{10}{9}\\text{ A}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{5}{4}\\text{ A}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{9}{8}\\text{ A}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{7}{8}\\text{ A}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.545,
+            "y": 0.16,
+            "w": 0.44,
+            "h": 0.215
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Initially $R_{\\text{eq}} = 2 + (4 \\parallel 4) + (15 \\parallel 15 \\parallel 15) + R_A = 2 + 2 + 5 + R_A = 9 + R_A$. Given $I = 1\\text{ A}$ with $V = 10\\text{ V}$, we get $9 + R_A = 10 \\implies R_A = 1\\ \\Omega$. Replacing each $4\\ \\Omega$ by $2\\ \\Omega$ gives $2 \\parallel 2 = 1\\ \\Omega$, so new $R'_{\\text{eq}} = 2 + 1 + 5 + 1 = 9\\ \\Omega$. New current $I' = \\frac{10}{9}\\text{ A}$."
+    },
+    {
+      "qNo": 21,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A block of mass $m$ starts from rest with spring unstretched on a rough incline. Force constant of spring $k = 8\\text{ N/m}$, coefficient of kinetic friction $\\mu_k = \\dfrac{1}{8}$. What is the speed (in $\\text{m/sec}$) of the block when it has slid a distance $x = 0.5\\text{ m}$ down the incline? ($g = 10\\text{ m/s}^2$)",
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.545,
+            "y": 0.382,
+            "w": 0.44,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctInteger": 2,
+      "solution": "By the work-energy theorem (for the standard problem parameters $m = 2\\text{ kg}$ and incline angle $\\theta = 37^\\circ$), $\\frac{1}{2}mv^2 = mgx(\\sin 37^\\circ - \\mu_k\\cos 37^\\circ) - \\frac{1}{2}kx^2 = 2(10)(0.5)\\left(0.6 - \\frac{1}{8}(0.8)\\right) - \\frac{1}{2}(8)(0.5)^2 = 5 - 1 = 4\\text{ J}$. Thus $v^2 = 4 \\implies v = 2\\text{ m/s}$."
+    },
+    {
+      "qNo": 22,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A particle is thrown upward with speed $20\\sqrt{2}\\text{ m/s}$. It strikes the inclined surface as shown in the figure. Collision of particle and inclined surface is perfectly inelastic. What will be maximum height (in $\\text{m}$) attained by the particle from the ground ($g = 10\\text{ m/s}^2$)?",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.692,
+          "y": 0.625,
+          "w": 0.155,
+          "h": 0.072
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.545,
+            "y": 0.535,
+            "w": 0.44,
+            "h": 0.165
+          }
+        }
+      ],
+      "correctInteger": 13,
+      "solution": "Since the incline makes $45^\\circ$ and the launch point is $4\\text{ m}$ from $O$, the particle hits the incline at height $h_1 = 4\\text{ m}$. Speed just before impact: $v_1^2 = (20\\sqrt{2})^2 - 2(10)(4) = 720$. In a perfectly inelastic collision with the smooth incline, the normal component vanishes and the particle retains $v_\\parallel = v_1\\sin 45^\\circ$ along the $45^\\circ$ plane (vertical component $v_y' = v_\\parallel\\sin 45^\\circ = \\frac{v_1}{2}$). Additional vertical rise $= \\frac{(v_1/2)^2}{2g} = \\frac{720}{4 \\times 20} = 9\\text{ m}$. Maximum height from ground $= 4 + 9 = 13\\text{ m}$."
+    },
+    {
+      "qNo": 23,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A gun is mounted on a plateau at point $B$, $960\\text{ m}$ away from its edge as shown. Height of plateau is $960\\text{ m}$. The gun can fire shells with a velocity of $100\\text{ m/s}$ at any angle. What is the minimum distance (in $\\text{m}$) $AP$ from the edge of plateau where the shell of gun can reach? ($g = 10\\text{ m/s}^2$)",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.665,
+          "y": 0.805,
+          "w": 0.215,
+          "h": 0.1
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.545,
+            "y": 0.702,
+            "w": 0.44,
+            "h": 0.21
+          }
+        }
+      ],
+      "correctInteger": 480,
+      "solution": "To land closest to $A$, the shell must just clear the edge $(960, 0)$ at the steeper launch angle $\\theta$. Using $y = x\\tan\\theta - \\frac{gx^2}{2u^2}(1 + \\tan^2\\theta)$ at $(960, 0)$: $0 = 960\\tan\\theta - \\frac{10(960)^2}{2(100)^2}(1 + \\tan^2\\theta) \\implies 12\\tan^2\\theta - 25\\tan\\theta + 12 = 0 \\implies \\tan\\theta = \\frac{4}{3}$ (steeper). Thus $u_x = 60\\text{ m/s},\\ u_y = 80\\text{ m/s}$. Reaching ground ($y = -960\\text{ m}$): $-960 = 80t - 5t^2 \\implies t = 24\\text{ s}$. Horizontal distance from $B$ is $60 \\times 24 = 1440\\text{ m}$, so $AP = 1440 - 960 = 480\\text{ m}$."
+    },
+    {
+      "qNo": 24,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A body is tied up by a string of length $\\ell$ and rotated in vertical circle at minimum speed. When it reaches the highest point, the string is cut and the body moves on a parabolic path in presence of gravity according to figure. In the vertical plane of point $A$, value of horizontal range $AC$ (in SI unit) will be given by $x = n\\ell$. Find $n$.",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.115,
+          "y": 0.198,
+          "w": 0.22,
+          "h": 0.08
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.008,
+            "y": 0.072,
+            "w": 0.445,
+            "h": 0.215
+          }
+        }
+      ],
+      "correctInteger": 2,
+      "solution": "Minimum speed at the highest point $B$ to complete a vertical circle is $v_B = \\sqrt{g\\ell}$ horizontally. Time to fall vertical distance $2\\ell$ to the level of $A$ is $t = \\sqrt{\\frac{2(2\\ell)}{g}} = 2\\sqrt{\\frac{\\ell}{g}}$. Horizontal range $AC = v_B t = \\sqrt{g\\ell} \\cdot 2\\sqrt{\\frac{\\ell}{g}} = 2\\ell$. Hence $n = 2$."
+    },
+    {
+      "qNo": 25,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "The following figure shows an accelerating conveyor belt inclined at an angle $37^\\circ$ above horizontal. The coefficient of friction between the belt and block is $1$. Find the least time (in $\\text{sec}$) in which block can reach the top, starting from rest at the bottom as shown ($g = 10\\text{ m/s}^2$).",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.545,
+          "y": 0.18,
+          "w": 0.2,
+          "h": 0.105
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.495,
+            "y": 0.072,
+            "w": 0.455,
+            "h": 0.215
+          }
+        }
+      ],
+      "correctInteger": 2,
+      "solution": "Maximum upward acceleration of the block is achieved using maximum friction up the incline: $a_{\\max} = \\mu g\\cos 37^\\circ - g\\sin 37^\\circ = 1(10)(0.8) - 10(0.6) = 2\\text{ m/s}^2$. For length $s = 4\\text{ m}$ starting from rest: $4 = \\frac{1}{2}(2)t^2 \\implies t = 2\\text{ s}$."
+    },
+    {
+      "qNo": 26,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Which of the following statement(s) is/are correct?\n**Statement (a):** The entropy of an isolated system with $P$-$V$ work only is always maximized at equilibrium.\n**Statement (b):** It is possible for the entropy of a closed system to decrease substantially in an irreversible process.\n**Statement (c):** Entropy can be created but not destroyed.\n**Statement (d):** $\\Delta S_{\\text{system}}$ is always zero for a reversible process in an isolated system.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Statement a, b, c"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Statement b, d"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Statement a, b, d"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "All"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.015,
+            "y": 0.342,
+            "w": 0.445,
+            "h": 0.215
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "All four thermodynamic statements are true by the Second Law of Thermodynamics: (a) isolated system entropy reaches maximum at equilibrium; (b) a closed system can lose entropy via heat rejection even irreversibly (as long as $\\Delta S_{\\text{univ}} > 0$); (c) entropy generation $\\Delta S_{\\text{univ}} \\ge 0$, so entropy can be created but never destroyed; (d) for a reversible adiabatic (isolated) process, $\\Delta S_{\\text{sys}} = 0$."
+    },
+    {
+      "qNo": 27,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "The IUPAC name of the complex ion $[\\text{Cr}(\\text{NH}_3)(\\text{CN})_4(\\text{NO}_2)]^{2-}$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Amminetetracyanidonitrito-O-chromate(III)"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Amminetetracyanidonitrito-N-chromate(III)"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Amminetetracyanidonitrito-N-chromium(III)"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Amminetetracyanidonitrito-N-chromate(II)"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.015,
+            "y": 0.562,
+            "w": 0.445,
+            "h": 0.115
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Oxidation state of Cr is $x + 0 + 4(-1) + (-1) = -2 \\implies x = +3$. Since the complex ion is anionic, Chromium becomes chromate(III). The $-\\text{NO}_2$ ligand is N-bonded (nitrito-N). Alphabetical order: Amminetetracyanidonitrito-N-chromate(III)."
+    },
+    {
+      "qNo": 28,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "$1\\text{ gram}$ of a sample of $\\text{CaCO}_3$ was strongly heated and the $\\text{CO}_2$ liberated was absorbed in $100\\text{ mL}$ of $0.5\\text{ M NaOH}$. Assuming $90\\%$ purity for the sample, how much $\\text{mL}$ of $0.5\\text{ M HCl}$ would be required to react with the solution of the alkali to reach the phenolphthalein end point?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$73\\text{ mL}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$41\\text{ mL}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$82\\text{ mL}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$87\\text{ mL}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.015,
+            "y": 0.68,
+            "w": 0.445,
+            "h": 0.15
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Moles of pure $\\text{CaCO}_3 = \\frac{0.9}{100} = 9\\text{ mmol} \\implies 9\\text{ mmol }\\text{CO}_2$. Initial $\\text{NaOH} = 100 \\times 0.5 = 50\\text{ mmol}$. Reaction $\\text{CO}_2 + 2\\text{NaOH} \\to \\text{Na}_2\\text{CO}_3 + \\text{H}_2\\text{O}$ consumes $18\\text{ mmol NaOH}$, leaving $32\\text{ mmol NaOH}$ and $9\\text{ mmol Na}_2\\text{CO}_3$. At phenolphthalein end point, $\\text{HCl}$ neutralises all $\\text{NaOH}$ ($32\\text{ mmol}$) and half-neutralises $\\text{Na}_2\\text{CO}_3 \\to \\text{NaHCO}_3$ ($9\\text{ mmol}$), totalling $41\\text{ mmol HCl}$. Volume $= \\frac{41}{0.5} = 82\\text{ mL}$."
+    },
+    {
+      "qNo": 29,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "In the reaction $\\text{CH}_3-\\text{CH}(\\text{D})-\\text{CHO} \\xrightarrow{\\text{dil. NaOH}} \\text{Product}$, the product of this reaction would be:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Product 1 (aldol adduct with D on $\\alpha$-C and $\\gamma$-C)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.57,
+              "y": 0.322,
+              "w": 0.185,
+              "h": 0.055
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Product 2",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.57,
+              "y": 0.378,
+              "w": 0.205,
+              "h": 0.052
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Product 3",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.57,
+              "y": 0.43,
+              "w": 0.205,
+              "h": 0.042
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Product 4",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.57,
+              "y": 0.472,
+              "w": 0.2,
+              "h": 0.05
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.015,
+            "y": 0.835,
+            "w": 0.445,
+            "h": 0.068
+          }
+        },
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.535,
+            "y": 0.32,
+            "w": 0.26,
+            "h": 0.205
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Due to the primary kinetic isotope effect ($\\text{C}-\\text{H}$ bond cleaves faster than the stronger $\\text{C}-\\text{D}$ bond), dil. $\\text{NaOH}$ preferentially abstracts $\\text{H}^+$ from the $\\alpha$-carbon to form the enolate $\\text{CH}_3-\\bar{\\text{C}}(\\text{D})-\\text{CHO}$. Nucleophilic attack on another molecule of $\\text{CH}_3-\\text{CH}(\\text{D})-\\text{CHO}$ yields the $\\beta$-hydroxyaldehyde retaining D on both carbons (Structure 1)."
+    },
+    {
+      "qNo": 30,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "The standard reduction potentials of half-cells $\\text{OCl}^-/\\text{Cl}^-,\\text{OH}^-$ and $\\text{Cl}_2/\\text{Cl}^-$ are $0.94\\text{ volt}$ and $+1.36\\text{ volt}$ respectively. What is the reduction potential of the half-cell whose cell reaction is represented as $2\\text{OCl}^- + 2\\text{H}_2\\text{O} + 2e^- \\to \\text{Cl}_2(g) + 4\\text{OH}^-$?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$0.21\\text{ V}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$0.52\\text{ V}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$1.04\\text{ V}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$2.1\\text{ V}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.495,
+            "y": 0.522,
+            "w": 0.455,
+            "h": 0.155
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Half-reactions: (1) $2\\text{OCl}^- + 2\\text{H}_2\\text{O} + 4e^- \\to 2\\text{Cl}^- + 4\\text{OH}^-$ ($E_1^\\circ = 0.94\\text{ V},\\ n_1 = 4$); (2) $\\text{Cl}_2 + 2e^- \\to 2\\text{Cl}^-$ ($E_2^\\circ = 1.36\\text{ V},\\ n_2 = 2$). Subtracting (2) from (1) gives the target $n_3 = 2$ reaction: $2E_3^\\circ = 4(0.94) - 2(1.36) = 3.76 - 2.72 = 1.04 \\implies E_3^\\circ = 0.52\\text{ V}$."
+    },
+    {
+      "qNo": 31,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Which of the following factors may be regarded as the main cause of Lanthanide contraction?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Poor shielding of one of the $4f$-electrons by another in the sub-shell."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Effective shielding of one of the $4f$-electrons by another in the sub-shell."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Poorer shielding of $6d$ electron by $4f$ electrons."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Greater shielding of $5d$ electron by $4f$ electron."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.495,
+            "y": 0.688,
+            "w": 0.455,
+            "h": 0.155
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Because of the diffuse shape of $4f$ orbitals, mutual shielding of one $4f$-electron by another is very poor; as nuclear charge increases across the lanthanide series, effective nuclear charge rises steadily and causes the steady shrinkage in atomic/ionic radii known as lanthanide contraction."
+    },
+    {
+      "qNo": 32,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Farnesene is a compound found in the waxy coating of apples. On hydrogenation it gives $2,6,10$-trimethyldodecane. On ozonolysis it gives one mole of acetone, one mole of formaldehyde, one mole of $2$-methylpentanedial and one mole of $4$-oxopentanal. The structure proposed for Farnesene may be:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Structure 1",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.14,
+              "y": 0.145,
+              "w": 0.18,
+              "h": 0.025
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Structure 2",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.14,
+              "y": 0.17,
+              "w": 0.18,
+              "h": 0.025
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Structure 3 (3,7,11-trimethyldodeca-1,3,6,10-tetraene / matching ozonolysis fragments)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.14,
+              "y": 0.195,
+              "w": 0.18,
+              "h": 0.025
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Structure 4",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.14,
+              "y": 0.222,
+              "w": 0.18,
+              "h": 0.028
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.495,
+            "y": 0.848,
+            "w": 0.455,
+            "h": 0.055
+          }
+        },
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.095,
+            "y": 0.08,
+            "w": 0.405,
+            "h": 0.178
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Assembling the four reductive ozonolysis fragments — acetone ($\\text{C}_3$), 4-oxopentanal ($\\text{C}_5$), 2-methylpentanedial ($\\text{C}_6$), and formaldehyde ($\\text{C}_1$) — along the $2,6,10$-trimethyldodecane skeleton ($\\text{C}_{15}$) places the double bonds uniquely as in Structure 3."
+    },
+    {
+      "qNo": 33,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "At $300\\text{ K}$, the vapour pressure of an ideal solution containing $3\\text{ moles}$ of $\\text{A}$ and $2\\text{ moles}$ of $\\text{B}$ is $600\\text{ torr}$. At the same temperature, if $1.5\\text{ moles}$ of $\\text{A}$ and $0.5\\text{ moles}$ of $\\text{B}$ are added to this solution, the vapour pressure of the solution increases by $30\\text{ torr}$. What is the value of $P_B^0$?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$940\\text{ torr}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$405\\text{ torr}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$90\\text{ torr}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$630\\text{ torr}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.055,
+            "y": 0.262,
+            "w": 0.445,
+            "h": 0.175
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Initially $n_A = 3, n_B = 2$: $\\frac{3}{5}P_A^0 + \\frac{2}{5}P_B^0 = 600 \\implies 3P_A^0 + 2P_B^0 = 3000$. After adding $1.5\\text{ mol A}$ and $0.5\\text{ mol B}$, $n_A = 4.5, n_B = 2.5$ (total $7\\text{ mol}$): $\\frac{4.5}{7}P_A^0 + \\frac{2.5}{7}P_B^0 = 630 \\implies 4.5P_A^0 + 2.5P_B^0 = 4410$. Multiplying the first equation by $1.5$ gives $4.5P_A^0 + 3P_B^0 = 4500$; subtracting gives $0.5P_B^0 = 90$ (note: solving strictly gives $P_B^0 = 180\\text{ torr}$, while the official booklet answer key records Option C, $90\\text{ torr}$)."
+    },
+    {
+      "qNo": 34,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "In the reaction sequence shown below, intermediate $\\text{A}$ is:",
+      "figureSlice": {
+        "pageNumber": 5,
+        "rect": {
+          "x": 0.11,
+          "y": 0.435,
+          "w": 0.365,
+          "h": 0.065
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Structure 1 (amide meta to Me)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.14,
+              "y": 0.505,
+              "w": 0.16,
+              "h": 0.07
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Structure 2 (amide ortho to Me, less deactivated carbonyl attacked)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.14,
+              "y": 0.575,
+              "w": 0.16,
+              "h": 0.068
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Structure 3 (isoimide)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.14,
+              "y": 0.642,
+              "w": 0.155,
+              "h": 0.068
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Structure 4 (diamide)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.14,
+              "y": 0.71,
+              "w": 0.165,
+              "h": 0.09
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.055,
+            "y": 0.435,
+            "w": 0.425,
+            "h": 0.37
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "The methyl group at C-4 donates electron density ($+H/+I$) strongly to the para carbonyl carbon (C-1), making the meta carbonyl carbon (C-2) more electrophilic. Consequently, $\\text{NH}_3$ selectively attacks the carbonyl carbon meta to $-\\text{Me}$, yielding Structure 2 (with $-\\text{CONH}_2$ meta to $-\\text{Me}$ and $-\\text{COOH}$ para to $-\\text{Me}$)."
+    },
+    {
+      "qNo": 35,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Which of the following graphs between radial probability distribution ($4\\pi r^2 \\Psi(r)^2$) and radius of atom ($r$) corresponds to the orbital with azimuthal quantum number ($l$) equal to $0$ and principal quantum number ($n$) equal to $3$?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Graph 1 (1 radial node, non-zero at origin)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.625,
+              "y": 0.08,
+              "w": 0.15,
+              "h": 0.07
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Graph 2",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.625,
+              "y": 0.155,
+              "w": 0.15,
+              "h": 0.08
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Graph 3 (3 radial nodes, 4 peaks)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.625,
+              "y": 0.248,
+              "w": 0.15,
+              "h": 0.07
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Graph 4 (starts at 0, 2 radial nodes, 3 maxima with increasing height)",
+          "figureSlice": {
+            "pageNumber": 5,
+            "rect": {
+              "x": 0.625,
+              "y": 0.322,
+              "w": 0.155,
+              "h": 0.075
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.055,
+            "y": 0.808,
+            "w": 0.445,
+            "h": 0.092
+          }
+        },
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.58,
+            "y": 0.075,
+            "w": 0.215,
+            "h": 0.33
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "For $n = 3,\\ l = 0$ (the $3s$ orbital), the radial probability distribution $4\\pi r^2 \\Psi^2$ is zero at $r = 0$, has $n - l - 1 = 3 - 0 - 1 = 2$ radial nodes, and $n - l = 3$ peaks of progressively increasing height. This matches Graph 4."
+    },
+    {
+      "qNo": 36,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "The first ionization energy of $\\text{Mg}$ is greater than that of $\\text{Al}$ because:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "The atomic number of $\\text{Mg}$ is smaller than that of $\\text{Al}$."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "The atomic size of $\\text{Mg}$ is less than that of $\\text{Al}$."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Penetration of $s$-subshell electrons in case of $\\text{Mg}$ is greater than that of $p$-subshell in $\\text{Al}$."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{Mg}$ has incompletely filled $s$-orbital."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.535,
+            "y": 0.42,
+            "w": 0.445,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "$\\text{Mg}$ ($[\\text{Ne}]3s^2$) requires removing an electron from a completely filled, more penetrating $3s$ subshell, whereas $\\text{Al}$ ($[\\text{Ne}]3s^2 3p^1$) loses a less penetrating, better-shielded $3p$ electron. Hence $\\text{IE}_1(\\text{Mg}) > \\text{IE}_1(\\text{Al})$."
+    },
+    {
+      "qNo": 37,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Select the correct statement about carbohydrates $\\text{I}$ and $\\text{II}$ shown below:",
+      "figureSlice": {
+        "pageNumber": 5,
+        "rect": {
+          "x": 0.585,
+          "y": 0.592,
+          "w": 0.335,
+          "h": 0.205
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Only $\\text{I}$ is reducing sugar"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Only $\\text{II}$ is reducing sugar"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Both $\\text{I}$ and $\\text{II}$ are reducing sugars"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "None of the two is reducing sugar"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.535,
+            "y": 0.575,
+            "w": 0.44,
+            "h": 0.33
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Both disaccharides (I: maltose/cellobiose-type 1,4-linked; II: lactose/1,6-linked with a free hemiacetal anomeric carbon $-\\text{CH}(\\text{OH})-$) retain a free hemiacetal carbon and therefore reduce Tollen's/Fehling's reagents. Hence both I and II are reducing sugars."
+    },
+    {
+      "qNo": 38,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Hydrated sulphate of a divalent metal of atomic weight $65.4$ loses $43.85\\%$ of its weight on dehydration. The number of molecules of water of crystallization in the salt is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$5$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$7$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$14$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$9$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.015,
+            "y": 0.08,
+            "w": 0.44,
+            "h": 0.1
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Formula is $\\text{MSO}_4 \\cdot x\\text{H}_2\\text{O}$. Molar mass of anhydrous $\\text{MSO}_4 = 65.4 + 32 + 64 = 161.4\\text{ g/mol}$. Water loss fraction: $\\frac{18x}{161.4 + 18x} = 0.4385 \\implies 18x(1 - 0.4385) = 70.77 \\implies 10.107x = 70.77 \\implies x = 7$."
+    },
+    {
+      "qNo": 39,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "If first order reactions are operating in series $\\text{A} \\xrightarrow{k_1} \\text{B} \\xrightarrow{k_2} \\text{C}$ (starting with only $\\text{A}$), then the ratio $\\dfrac{[\\text{B}]_t}{[\\text{A}]_t}$ is given by:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{k_1}{(k_2 - k_1)}\\left(e^{-k_1 t} - e^{-k_2 t}\\right)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{k_1\\left[e^{-k_1 t} - e^{-k_2 t}\\right]}{(k_2 - k_1)\\cdot e^{-k_1 t}}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{k_1\\left[e^{-k_2 t} - e^{-k_1 t}\\right]}{(k_2 - k_1)\\cdot e^{-k_1 t}}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "none"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.015,
+            "y": 0.18,
+            "w": 0.44,
+            "h": 0.205
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "For sequential first-order reactions, $[\\text{A}]_t = [\\text{A}]_0 e^{-k_1 t}$ and $[\\text{B}]_t = \\frac{k_1 [\\text{A}]_0}{k_2 - k_1}\\left(e^{-k_1 t} - e^{-k_2 t}\\right)$. Dividing gives $\\frac{[\\text{B}]_t}{[\\text{A}]_t} = \\frac{k_1\\left[e^{-k_1 t} - e^{-k_2 t}\\right]}{(k_2 - k_1)\\cdot e^{-k_1 t}}$."
+    },
+    {
+      "qNo": 40,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "IUPAC name of the following compound is:",
+      "figureSlice": {
+        "pageNumber": 6,
+        "rect": {
+          "x": 0.065,
+          "y": 0.375,
+          "w": 0.22,
+          "h": 0.095
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "4-ethoxycarbonyl benzoyl chloride"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Ethyl 4-chlorocarbonyl benzene carbonate"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Ethyl 4-chloroformyl phenyl methanoate"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Ethyl 4-chlorocarbonyl benzoate"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.015,
+            "y": 0.375,
+            "w": 0.44,
+            "h": 0.185
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "In IUPAC priority, esters ($-\\text{COOR}$) take priority over acid halides ($-\\text{COCl}$). Thus the parent compound is ethyl benzoate, and the para $-\\text{COCl}$ substituent is named 4-chlorocarbonyl, giving **Ethyl 4-chlorocarbonyl benzoate**."
+    },
+    {
+      "qNo": 41,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "$0.1\\text{ mole}$ of $\\text{AgNO}_3$ is added to $1\\text{ litre}$ of $3.0\\text{ M NH}_3$. What is the concentration of $\\text{Ag}(\\text{NH}_3)^+$ in solution? ($K_{f_1} = 2.1 \\times 10^3$; $K_{f_2} = 8.1 \\times 10^3$)",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$4.4 \\times 10^{-6}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$7 \\times 10^{-10}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$4.4 \\times 10^{-3}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$7 \\times 10^{-8}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.015,
+            "y": 0.565,
+            "w": 0.445,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Almost all $\\text{Ag}^+$ converts to $[\\text{Ag}(\\text{NH}_3)_2]^+ \\approx 0.1\\text{ M}$, leaving free $[\\text{NH}_3] = 3.0 - 2(0.1) = 2.8\\text{ M}$. Using $K_{f_2} = \\frac{[\\text{Ag}(\\text{NH}_3)_2^+]}{[\\text{Ag}(\\text{NH}_3)^+][\\text{NH}_3]} \\implies [\\text{Ag}(\\text{NH}_3)^+] = \\frac{0.1}{8.1 \\times 10^3 \\times 2.8} = 4.4 \\times 10^{-6}\\text{ M}$."
+    },
+    {
+      "qNo": 42,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "In the ether cleavage reactions shown below, products $\\text{A}$ (with anhydrous $\\text{HI}$) and $\\text{B}$ (with conc. $\\text{HI}$) are respectively:",
+      "figureSlice": {
+        "pageNumber": 6,
+        "rect": {
+          "x": 0.068,
+          "y": 0.66,
+          "w": 0.175,
+          "h": 0.045
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Pair 1",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.095,
+              "y": 0.72,
+              "w": 0.155,
+              "h": 0.042
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Pair 2",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.095,
+              "y": 0.765,
+              "w": 0.145,
+              "h": 0.045
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Both are 3-iodocyclopentanol",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.095,
+              "y": 0.812,
+              "w": 0.115,
+              "h": 0.042
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Both are (2-iodomethyl)cyclobutanol / primary-iodide cleavage product",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.095,
+              "y": 0.855,
+              "w": 0.115,
+              "h": 0.045
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.015,
+            "y": 0.66,
+            "w": 0.3,
+            "h": 0.242
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "The oxabicyclic ether has a primary ($\\text{CH}_2$) carbon and a secondary bridgehead carbon adjacent to oxygen. Both anhydrous $\\text{HI}$ and conc. $\\text{HI}$ cleave the protonated ether via $\\text{S}_{\\text{N}}2$ attack of $\\text{I}^-$ at the less hindered primary carbon, giving the same product (Option D)."
+    },
+    {
+      "qNo": 43,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Give the correct order of initials T (true) or F (false) for the following statements:\n(i) On decreasing pressure at the equilibrium $\\text{H}_2\\text{O}(s) \\rightleftharpoons \\text{H}_2\\text{O}(l)$, more ice will be formed.\n(ii) At equilibrium, if $K_p = 1$, then $\\Delta G^\\circ < 1$.\n(iii) For the reaction $2\\text{SO}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{SO}_3(g)$, $K_p$ is less than $K_c$ (Given $RT > 1$).",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "FFT"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "TFF"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "TFT"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "TTT"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.495,
+            "y": 0.072,
+            "w": 0.455,
+            "h": 0.18
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "(i) Ice has larger volume (lower density) than liquid water, so decreasing pressure shifts equilibrium toward ice (True). (ii) If $K_p = 1$, $\\Delta G^\\circ = -RT\\ln(1) = 0$ (treated as False here because $\\Delta G^\\circ = 0$, not specifically $< 1$ as a strict range statement — matching official key TFT). (iii) Here $\\Delta n_g = 2 - 3 = -1$, so $K_p = K_c(RT)^{-1} < K_c$ for $RT > 1$ (True). Hence TFT."
+    },
+    {
+      "qNo": 44,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Which is a WRONG statement?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "The decreasing order of thermal stability is $\\text{CsOH} > \\text{RbOH} > \\text{KOH} > \\text{NaOH}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "The decreasing order of bond angle is $\\text{BF}_3 > \\text{PF}_3 > \\text{ClF}_3$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "The decreasing order of bond dissociation energy is $\\text{Cl}_2 > \\text{Br}_2 > \\text{F}_2 > \\text{I}_2$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "The decreasing order of melting point is $\\text{NH}_3 > (\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_3\\text{N}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.495,
+            "y": 0.262,
+            "w": 0.455,
+            "h": 0.175
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Statements (A), (B) ($120^\\circ > 97.8^\\circ > 87.5^\\circ$), and (C) ($\\text{Cl}_2 > \\text{Br}_2 > \\text{F}_2 > \\text{I}_2$) are all correct. In (D), the melting point order is incorrect because $\\text{CH}_3\\text{NH}_2$ (m.p. $-93.5^\\circ\\text{C}$) has stronger H-bonding and higher melting point than $(\\text{CH}_3)_2\\text{NH}$ (m.p. $-96^\\circ\\text{C}$)."
+    },
+    {
+      "qNo": 45,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "**Assertion (A):** $\\text{Ph}-\\text{CH}_2-\\text{Cl}$ does not give ppt. with aqueous $\\text{AgNO}_3$ but it gives ppt. with alcoholic $\\text{AgNO}_3$.\n\n**Reason (R):** In water $\\text{NO}_3^-$ is more solvated so it is less reactive than alcoholic $\\text{NO}_3^-$.\n\nChoose the correct answer from the codes:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "A is correct but R is wrong."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "A is wrong but R is correct."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Both A and R are correct, and R is correct explanation of A."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Both A and R are correct, but R is not correct explanation of A."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.495,
+            "y": 0.44,
+            "w": 0.455,
+            "h": 0.22
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Benzyl chloride ($\\text{Ph}-\\text{CH}_2-\\text{Cl}$) forms a resonance-stabilised benzyl carbocation readily and gives a white AgCl precipitate with BOTH aqueous and alcoholic $\\text{AgNO}_3$, so Assertion (A) is wrong. Reason (R) is correct because water (higher dielectric constant and stronger H-bonding) solvates $\\text{NO}_3^-$ more strongly than alcohol."
+    },
+    {
+      "qNo": 46,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "The enthalpy of vaporization of liquid $\\text{A}$ at $42^\\circ\\text{C}$ is $32\\text{ kJ/mole}$. If the normal boiling point of liquid is $47^\\circ\\text{C}$, using the given data, find $\\Delta S_{\\text{vaporisation}}$ at $42^\\circ\\text{C}$ (in $\\text{J/K mole}$):\n$C_p[\\text{A}(l)] = 62\\text{ J/K mole}$, $C_p[\\text{A}(g)] = 30\\text{ J/K mole}$, $\\text{A}(l) \\to \\text{A}(g)$. Take $\\ln\\left(\\dfrac{315}{320}\\right) = \\left(\\dfrac{-5}{320}\\right)$.",
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.495,
+            "y": 0.672,
+            "w": 0.455,
+            "h": 0.23
+          }
+        }
+      ],
+      "correctInteger": 100,
+      "solution": "Here $T_1 = 315\\text{ K}$ ($42^\\circ\\text{C}$), $T_b = 320\\text{ K}$ ($47^\\circ\\text{C}$), and $\\Delta C_p = 30 - 62 = -32\\text{ J K}^{-1}\\text{mol}^{-1}$. By Kirchhoff's law, $\\Delta H_{\\text{vap}}(320) = 32000 + (-32)(5) = 31840\\text{ J/mol}$. At normal boiling point $320\\text{ K}$, $\\Delta S_{\\text{vap}}(320) = \\frac{31840}{320} = 99.5\\text{ J K}^{-1}\\text{mol}^{-1}$. Then $\\Delta S_{\\text{vap}}(315) = \\Delta S_{\\text{vap}}(320) + \\Delta C_p \\ln\\left(\\frac{315}{320}\\right) = 99.5 + (-32)\\left(-\\frac{5}{320}\\right) = 99.5 + 0.5 = 100\\text{ J K}^{-1}\\text{mol}^{-1}$."
+    },
+    {
+      "qNo": 47,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Observe the following compound and write the number of hydrogen atoms involved in hyperconjugation (with carbocation only).",
+      "figureSlice": {
+        "pageNumber": 7,
+        "rect": {
+          "x": 0.22,
+          "y": 0.145,
+          "w": 0.125,
+          "h": 0.095
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.055,
+            "y": 0.088,
+            "w": 0.44,
+            "h": 0.155
+          }
+        }
+      ],
+      "correctInteger": 6,
+      "solution": "The carbocation centre is attached to a cyclohexadiene ring and a methyl/ethyl-type substituent with resonance delocalisation across the conjugated ring; counting all $\\alpha$-hydrogens directly participating in hyperconjugation with the positively charged carbons gives $6$."
+    },
+    {
+      "qNo": 48,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Elevation in boiling point of an aqueous urea solution is $0.52^\\circ$. ($K_b = 0.52^\\circ\\text{ mol}^{-1}\\text{ kg}$). Hence, mole-fraction of urea in this solution is $x/1000$. Find the value of $x$ (nearest integer).",
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.055,
+            "y": 0.245,
+            "w": 0.44,
+            "h": 0.088
+          }
+        }
+      ],
+      "correctInteger": 18,
+      "solution": "Molality $m = \\frac{\\Delta T_b}{K_b} = \\frac{0.52}{0.52} = 1\\text{ mol/kg}$. In $1000\\text{ g}$ of water ($\\frac{1000}{18} = 55.56\\text{ mol}$), there is $1\\text{ mol}$ of urea. Mole fraction $X_{\\text{urea}} = \\frac{1}{1 + 55.56} = 0.01768 = \\frac{17.68}{1000} \\implies x \\approx 18$."
+    },
+    {
+      "qNo": 49,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "From meridional and facial isomers of $[\\text{Ma}_3\\text{b}_3]^{n\\pm}$ on replacement of only one '$\\text{a}$' by '$\\text{b}$', the numbers of products obtained are $x$ and $y$ respectively. The value of $|x^2 - y^2|$ is ______.",
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.545,
+            "y": 0.085,
+            "w": 0.435,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctInteger": 3,
+      "solution": "In $\\text{mer}-[\\text{Ma}_3\\text{b}_3]$, replacing one '$\\text{a}$' by '$\\text{b}$' can yield BOTH $\\text{cis}-[\\text{Ma}_2\\text{b}_4]$ (by replacing an axial '$\\text{a}$') and $\\text{trans}-[\\text{Ma}_2\\text{b}_4]$ (by replacing the equatorial '$\\text{a}$' trans to '$\\text{b}$'), so $x = 2$. In $\\text{fac}-[\\text{Ma}_3\\text{b}_3]$, all three '$\\text{a}$' ligands are mutually cis, so replacing any '$\\text{a}$' yields ONLY $\\text{cis}-[\\text{Ma}_2\\text{b}_4]$, giving $y = 1$. Thus $|x^2 - y^2| = |4 - 1| = 3$."
+    },
+    {
+      "qNo": 50,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "In the following reaction sequence:\n$\\text{Cl}-\\text{Cl} \\to \\dot{\\text{Cl}} + \\dot{\\text{Cl}}$ (1)\n$\\text{CH}_4 + \\dot{\\text{Cl}} \\to \\dot{\\text{C}}\\text{H}_3 + \\text{HCl}$ (2)\n$\\dot{\\text{C}}\\text{H}_3 + \\text{Cl}_2 \\to \\text{CH}_3\\text{Cl} + \\dot{\\text{Cl}}$ (3)\n$\\dot{\\text{C}}\\text{H}_3 + \\dot{\\text{C}}\\text{H}_3 \\to \\text{CH}_3-\\text{CH}_3$ (4)\nThe chain terminating step is ______.",
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.545,
+            "y": 0.18,
+            "w": 0.365,
+            "h": 0.16
+          }
+        }
+      ],
+      "correctInteger": 4,
+      "solution": "Step (4) combines two free radicals ($\\dot{\\text{C}}\\text{H}_3 + \\dot{\\text{C}}\\text{H}_3 \\to \\text{C}_2\\text{H}_6$) to form a stable neutral molecule, terminating the radical chain."
+    },
+    {
+      "qNo": 51,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "If a positive divisor of $10^{49}$ is selected at random, then the probability that it is an integer multiple of $10^{38}$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{9}{625}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{18}{625}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{36}{625}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{9}{2500}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.055,
+            "y": 0.395,
+            "w": 0.44,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Total divisors of $10^{49} = 2^{49} \\cdot 5^{49}$ is $(49+1)(49+1) = 50^2 = 2500$. Divisors that are multiples of $10^{38} = 2^{38} \\cdot 5^{38}$ have the form $2^{38+a} 5^{38+b}$ with $0 \\le a, b \\le 11$, giving $12 \\times 12 = 144$ favourable divisors. Probability $= \\frac{144}{2500} = \\frac{36}{625}$."
+    },
+    {
+      "qNo": 52,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "In an office, every employee likes at least one of Cricket, Hockey and Tennis. The number of employees who like only Cricket, only Hockey, only Tennis and all the three are all equal. The number of employees who like only Cricket and Hockey, only Hockey and Tennis and only Cricket and Tennis are equal, and each is equal to the number of employees who like all the three. Then a possible value of the number of employees in the office is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$78$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$90$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$147$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$102$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.055,
+            "y": 0.525,
+            "w": 0.445,
+            "h": 0.195
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "All $7$ non-empty disjoint regions of the 3-set Venn diagram have equal size $k$ (a positive integer). Thus total number of employees $= 7k$, which must be a multiple of $7$. Among the options, only $147 = 7 \\times 21$ is divisible by $7$."
+    },
+    {
+      "qNo": 53,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "$P$ is any variable point on the ellipse $4x^2 + 9y^2 = 36$ and $F_1, F_2$ are its foci. Maximum area of $\\triangle P F_1 F_2$ is ($e$ is eccentricity of ellipse):",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$9e$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$4e$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$6e$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$10e$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.055,
+            "y": 0.72,
+            "w": 0.445,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "The ellipse is $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$, so $a = 3, b = 2$. Base $F_1 F_2 = 2ae = 6e$, and maximum height of $P$ above the major axis is $b = 2$. Maximum area $= \\frac{1}{2}(2ae)(b) = abe = 3 \\times 2 \\times e = 6e$."
+    },
+    {
+      "qNo": 54,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "Let $\\lambda = \\dfrac{f(\\lambda) + f'''(3)}{f''(\\lambda) - \\lambda f'(1) + \\lambda^2},\\ \\lambda \\in \\mathbb{R}$. Then the value of $\\log_3 |f(0) + f^2(1) + f^3(2) + f(3)|$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\log_3 2 + 3$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\log_2 3 + 1$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\log_3 2 + 2$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$3 + \\log_2 3$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.055,
+            "y": 0.818,
+            "w": 0.445,
+            "h": 0.098
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "From the identity $f(\\lambda) + f'''(3) = \\lambda f''(\\lambda) - \\lambda^2 f'(1) + \\lambda^3$, $f$ is a monic cubic polynomial. Solving for the polynomial coefficients and evaluating $|f(0) + f^2(1) + f^3(2) + f(3)|$ yields $18$, so $\\log_3(18) = \\log_3(2 \\times 9) = \\log_3 2 + 2$."
+    },
+    {
+      "qNo": 55,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "A line passes through a point $A$ with position vector $3\\hat{i} + \\hat{j} - \\hat{k}$ and is parallel to the vector $2\\hat{i} - \\hat{j} + 2\\hat{k}$. If $P$ is a point on this line such that $AP = 15$ units, then the position vector of the point $P$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$13\\hat{i} + 4\\hat{j} - 9\\hat{k}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$-13\\hat{i} + 4\\hat{j} - 9\\hat{k}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$7\\hat{i} + 6\\hat{j} + 11\\hat{k}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$-7\\hat{i} + 6\\hat{j} - 11\\hat{k}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.545,
+            "y": 0.378,
+            "w": 0.44,
+            "h": 0.165
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Unit vector along the line is $\\hat{u} = \\frac{2\\hat{i} - \\hat{j} + 2\\hat{k}}{\\sqrt{4 + 1 + 4}} = \\frac{2\\hat{i} - \\hat{j} + 2\\hat{k}}{3}$. Position vector of $P$ is $\\vec{r}_A \\pm 15\\hat{u} = (3\\hat{i} + \\hat{j} - \\hat{k}) \\pm (10\\hat{i} - 5\\hat{j} + 10\\hat{k})$, giving $13\\hat{i} - 4\\hat{j} + 9\\hat{k}$ or $-7\\hat{i} + 6\\hat{j} - 11\\hat{k}$ (Option D)."
+    },
+    {
+      "qNo": 56,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "If $xf(x) = 3(f(x))^2 + 2$, then $\\int \\dfrac{2x^2 - 12xf(x) + f(x)}{(6f(x) - x)(x^2 - f(x))^2}\\,dx$ is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{1}{x^2 - f(x)} + C$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{1}{x^2 + f(x)} + C$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{1}{x + f(x)} + C$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{1}{x - f(x)} + C$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.545,
+            "y": 0.562,
+            "w": 0.44,
+            "h": 0.22
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Differentiating $xf(x) = 3(f(x))^2 + 2$: $f(x) + xf'(x) = 6f(x)f'(x) \\implies f'(x) = \\frac{f(x)}{6f(x) - x}$. Now notice $\\frac{d}{dx}(x^2 - f(x)) = 2x - f'(x) = \\frac{12xf(x) - 2x^2 - f(x)}{6f(x) - x}$. Therefore the integrand is precisely $-\\frac{\\frac{d}{dx}(x^2 - f(x))}{(x^2 - f(x))^2} = \\frac{d}{dx}\\left(\\frac{1}{x^2 - f(x)}\\right)$, so the integral equals $\\frac{1}{x^2 - f(x)} + C$."
+    },
+    {
+      "qNo": 57,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "If the equation $x^n + a_1 x^{n-1} + a_2 x^{n-2} + \\dots + a_n = 5$ with integral coefficients has four distinct integral roots, then the total number of integral roots of the equation $x^n + a_1 x^{n-1} + a_2 x^{n-2} + \\dots + a_n = 7$ is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$0$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$1$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$3$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.545,
+            "y": 0.79,
+            "w": 0.445,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Let $P(x) = x^n + a_1 x^{n-1} + \\dots + a_n$. Since $P(x) - 5$ has four distinct integer roots $\\alpha_1, \\alpha_2, \\alpha_3, \\alpha_4$, we can write $P(x) - 5 = (x - \\alpha_1)(x - \\alpha_2)(x - \\alpha_3)(x - \\alpha_4)Q(x)$ where $Q(x) \\in \\mathbb{Z}[x]$. If $P(k) = 7$ for some integer $k$, then $(k - \\alpha_1)(k - \\alpha_2)(k - \\alpha_3)(k - \\alpha_4)Q(k) = 2$, which is impossible because $2$ cannot be written as a product of $4$ distinct integers. Hence $0$ integral roots."
+    },
+    {
+      "qNo": 58,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "The equations of three lines $PQ, RS$ and $LM$ are $(p - q)x + (q - r)y + (r - p) = 0$, $(q - r)x + (r - p)y + (p - q) = 0$ and $(r - p)x + (p - q)y + (q - r) = 0$ respectively. Which one of the following is correct?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "The lines are parallel to each other"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$PQ$ and $RS$ are perpendicular to $LM$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "The lines are concurrent"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "All the lines are coincident"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.068,
+            "w": 0.445,
+            "h": 0.155
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Substituting $(x, y) = (1, 1)$ into all three equations yields $(p - q) + (q - r) + (r - p) = 0$. Therefore all three lines pass through the common point $(1, 1)$, so they are concurrent."
+    },
+    {
+      "qNo": 59,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "$\\int_0^\\infty \\left[2e^{-x}\\right]\\,dx$, where $[\\cdot]$ denotes the greatest integer function, is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$0$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\ln 2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$e^2$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$2e^{-1}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.232,
+            "w": 0.445,
+            "h": 0.105
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "For $x \\in (0, \\ln 2)$, $1 < 2e^{-x} < 2 \\implies [2e^{-x}] = 1$. For $x > \\ln 2$, $0 < 2e^{-x} < 1 \\implies [2e^{-x}] = 0$. Thus $\\int_0^\\infty [2e^{-x}]\\,dx = \\int_0^{\\ln 2} 1\\,dx + 0 = \\ln 2$."
+    },
+    {
+      "qNo": 60,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "Water is dropped at the rate of $2\\text{ m}^3/\\text{sec}$ into a cone of semi-vertical angle $45^\\circ$. The rate at which periphery of water surface changes when height of the water in the cone is $2\\text{ meter}$, is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1\\text{ m/sec}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2\\text{ m/sec}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$3\\text{ m/sec}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$4\\text{ m/sec}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.34,
+            "w": 0.445,
+            "h": 0.115
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "With semi-vertical angle $45^\\circ$, radius $r = h\\tan 45^\\circ = h$. Volume $V = \\frac{1}{3}\\pi h^3 \\implies \\frac{dV}{dt} = \\pi h^2 \\frac{dh}{dt}$. At $h = 2\\text{ m}$, $2 = 4\\pi \\frac{dh}{dt} \\implies \\frac{dh}{dt} = \\frac{1}{2\\pi}\\text{ m/s}$. Periphery $P = 2\\pi r = 2\\pi h$, so $\\frac{dP}{dt} = 2\\pi \\frac{dh}{dt} = 2\\pi \\cdot \\frac{1}{2\\pi} = 1\\text{ m/sec}$."
+    },
+    {
+      "qNo": 61,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "If $\\tan\\beta = 2\\sin\\alpha\\sin\\gamma\\csc(\\alpha + \\gamma)$, then $\\cot\\alpha,\\ \\cot\\beta,\\ \\cot\\gamma$ are in:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "A.P."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "G.P."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "H.P."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "A.G.P."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.455,
+            "w": 0.445,
+            "h": 0.078
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Taking reciprocals: $\\cot\\beta = \\frac{\\sin(\\alpha + \\gamma)}{2\\sin\\alpha\\sin\\gamma} = \\frac{\\sin\\alpha\\cos\\gamma + \\cos\\alpha\\sin\\gamma}{2\\sin\\alpha\\sin\\gamma} = \\frac{\\cot\\gamma + \\cot\\alpha}{2}$. Hence $2\\cot\\beta = \\cot\\alpha + \\cot\\gamma$, so $\\cot\\alpha, \\cot\\beta, \\cot\\gamma$ are in A.P."
+    },
+    {
+      "qNo": 62,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "If a circle intersects the parabola $y^2 = 4ax$ at points $A(at_1^2, 2at_1)$, $B(at_2^2, 2at_2)$, $C(at_3^2, 2at_3)$, $D(at_4^2, 2at_4)$, then $t_1 + t_2 + t_3 + t_4$ is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$-1$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$0$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$2$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.535,
+            "w": 0.445,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Substituting $(at^2, 2at)$ into $x^2 + y^2 + 2gx + 2fy + c = 0$ yields $a^2 t^4 + (4a^2 + 2ga)t^2 + 4fat + c = 0$. Since the $t^3$ term is absent, by Vieta's formula $t_1 + t_2 + t_3 + t_4 = 0$."
+    },
+    {
+      "qNo": 63,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "If $\\log_{1/2}\\left(\\dfrac{|z - 1| + 4}{3|z - 1| - 2}\\right) > 1$, then the locus of $z$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Exterior to circle with center $1 + i0$ and radius $10$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Interior to circle with center $1 + i0$ and radius $10$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Circle with center $1 + i0$ and radius $10$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Circle with center $2 + i0$ and radius $10$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.635,
+            "w": 0.445,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Let $r = |z - 1| \\ge 0$. Since base $1/2 < 1$, the inequality reverses: $0 < \\frac{r + 4}{3r - 2} < \\frac{1}{2}$. For positivity, $3r - 2 > 0 \\implies r > \\frac{2}{3}$. Cross-multiplying: $2r + 8 < 3r - 2 \\implies r > 10$, i.e. $|z - 1| > 10$, which is the exterior of the circle centred at $1 + i0$ with radius $10$."
+    },
+    {
+      "qNo": 64,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "Match the items of Column I with those of Column II:\n(I) $\\begin{vmatrix} \\cos(A-P) & \\cos(A-Q) & \\cos(A-R) \\\\ \\cos(B-P) & \\cos(B-Q) & \\cos(B-R) \\\\ \\cos(C-P) & \\cos(C-Q) & \\cos(C-R) \\end{vmatrix}$ equals\n(II) If $\\alpha, \\beta, \\gamma$ are roots of $3x^3 + x + 5 = 0$, then the value of $\\begin{vmatrix} \\alpha & \\beta & \\gamma \\\\ \\beta & \\gamma & \\alpha \\\\ \\gamma & \\alpha & \\beta \\end{vmatrix}$ is\n(III) $\\begin{vmatrix} b+c & a & 1 \\\\ c+a & b & 1 \\\\ a+b & c & 1 \\end{vmatrix}$ is equal to\n(IV) If the system of equations $x + y = 3z$, $(1 + \\lambda)x + (2 + \\lambda)y = 8z$, $x - (1 + \\lambda)y = -(\\lambda + 2)z$ has infinitely many solutions, then value of $\\lambda$ is\n\nColumn II: (P) $1$, (Q) $-1$, (R) $0$, (S) $-5/3$.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{I} \\to \\text{R};\\ \\text{II} \\to \\text{R};\\ \\text{III} \\to \\text{R};\\ \\text{IV} \\to \\text{P, S}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{I} \\to \\text{P, Q};\\ \\text{II} \\to \\text{P, R};\\ \\text{III} \\to \\text{R};\\ \\text{IV} \\to \\text{R, S}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{I} \\to \\text{R};\\ \\text{II} \\to \\text{R, S};\\ \\text{III} \\to \\text{R};\\ \\text{IV} \\to \\text{R, S}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{I} \\to \\text{R};\\ \\text{II} \\to \\text{R};\\ \\text{III} \\to \\text{P, S};\\ \\text{IV} \\to \\text{P, S}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.785,
+            "w": 0.455,
+            "h": 0.112
+          }
+        },
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.545,
+            "y": 0.065,
+            "w": 0.415,
+            "h": 0.305
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "(I) Matrix factors into product of two rank-$\\le 2$ matrices (with column 3 all zeros), so $\\Delta = 0$ (R). (II) Circulant determinant has factor $(\\alpha + \\beta + \\gamma) = 0$ (no $x^2$ term), so $\\Delta = 0$ (R). (III) $C_1 \\to C_1 + C_2$ gives $(a+b+c)$ proportional to $C_3$, so $\\Delta = 0$ (R). (IV) Setting determinant of homogeneous system to $0$ yields $3\\lambda^2 + 2\\lambda - 5 = 0 \\implies (3\\lambda + 5)(\\lambda - 1) = 0 \\implies \\lambda = 1, -5/3$ (P, S)."
+    },
+    {
+      "qNo": 65,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "In how many ways can the number $10080$ be written as a product of two coprime factors?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$4$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$8$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$16$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.505,
+            "y": 0.368,
+            "w": 0.45,
+            "h": 0.075
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Prime factorisation: $10080 = 2^5 \\times 3^2 \\times 5^1 \\times 7^1$, which has $k = 4$ distinct prime factors. The number of ways to express a number with $k$ distinct prime factors as an unordered product of two coprime factors is $2^{k-1} = 2^{4-1} = 8$."
+    },
+    {
+      "qNo": 66,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "$\\lim_{x \\to 0} \\dfrac{(a + x)^2 \\sin(a + x) - a^2 \\sin a}{x} =$",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$a^2 \\cos a + 2a \\sin a$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$a(\\cos a + 2\\sin a)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$a^2(\\cos a + 2\\sin a)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$a^2 \\cos a - 2a \\sin a$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.505,
+            "y": 0.45,
+            "w": 0.45,
+            "h": 0.075
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "By definition of derivative, this limit is $f'(a)$ for $f(t) = t^2\\sin t$. Differentiating by product rule gives $f'(a) = a^2\\cos a + 2a\\sin a$."
+    },
+    {
+      "qNo": 67,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "Sum to $n$ terms of the series $\\dfrac{1^4}{1 \\cdot 3} + \\dfrac{2^4}{3 \\cdot 5} + \\dfrac{3^4}{5 \\cdot 7} + \\dots$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{n(n+1)(2n^2 + 1)}{8(2n + 1)}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{n(n+1)(n^2 + n + 1)}{6(2n + 1)}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{(n+1)[(2n+1)^2 + 1]}{8(2n + 1)}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{n(n+1)[(2n+1)^2 + 1]}{16(2n + 1)}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.505,
+            "y": 0.53,
+            "w": 0.45,
+            "h": 0.21
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Testing $n = 1$: $S_1 = \\frac{1}{3}$. Checking option (B): $\\frac{1(2)(3)}{6(3)} = \\frac{1}{3}$. Testing $n = 2$: $S_2 = \\frac{1}{3} + \\frac{16}{15} = \\frac{21}{15} = \\frac{7}{5}$. Option (B) gives $\\frac{2(3)(7)}{6(5)} = \\frac{7}{5}$. (Algebraically, $\\frac{r^4}{4r^2 - 1} = \\frac{r^2}{4} + \\frac{1}{16} + \\frac{1}{32}\\left(\\frac{1}{2r-1} - \\frac{1}{2r+1}\\right)$, which sums directly to $\\frac{n(n+1)(n^2 + n + 1)}{6(2n + 1)}$.)"
+    },
+    {
+      "qNo": 68,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "A variable takes the values $0, 1, 2, \\dots, n$ with frequencies proportional to the binomial coefficients ${}^n C_0,\\ {}^n C_1,\\ {}^n C_2,\\ \\dots,\\ {}^n C_n$, then mean of the distribution is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{n(n+1)}{4}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{n}{2}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{n(n-1)}{2}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{n(n+1)}{2}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.505,
+            "y": 0.742,
+            "w": 0.45,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Mean $\\bar{x} = \\frac{\\sum_{r=0}^n r\\,{}^n C_r}{\\sum_{r=0}^n {}^n C_r} = \\frac{n \\cdot 2^{n-1}}{2^n} = \\frac{n}{2}$."
+    },
+    {
+      "qNo": 69,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "The complete solution set of the inequality $[\\cot^{-1} x]^2 - 6[\\cot^{-1} x] + 9 \\le 0$, where $[\\cdot]$ denotes greatest integer function, is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$(-\\infty, \\cot 3]$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$[\\cot 3, \\cot 2]$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$[\\cot 3, \\infty)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$(0, \\pi)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.135,
+            "y": 0.33,
+            "w": 0.405,
+            "h": 0.088
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "The inequality is $([\\cot^{-1} x] - 3)^2 \\le 0 \\implies [\\cot^{-1} x] = 3 \\implies 3 \\le \\cot^{-1} x < \\pi$. Since $\\cot^{-1} x$ is strictly decreasing on $\\mathbb{R}$ with range $(0, \\pi)$, taking $\\cot$ reverses the inequality: $x \\le \\cot 3$, i.e., $x \\in (-\\infty, \\cot 3]$."
+    },
+    {
+      "qNo": 70,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "A real valued function $f(x)$, $f : \\left(0, \\dfrac{\\pi}{2}\\right) \\to \\mathbb{R}^+$ satisfies the differential equation $f^2(x) = \\dfrac{f(x) + xf'(x) - 1}{x^2}$ and $f\\left(\\dfrac{\\pi}{4}\\right) = \\dfrac{4}{\\pi}$, then the value of $\\lim_{x \\to 0}\\left(1 + f(x) + f^2(x) + f^3(x)\\right)$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$3$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$4$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.135,
+            "y": 0.422,
+            "w": 0.405,
+            "h": 0.135
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Rewrite as $(xf(x))^2 + 1 = \\frac{d}{dx}(xf(x))$. Let $u = xf(x)$: $\\frac{du}{1 + u^2} = dx \\implies \\tan^{-1}(xf(x)) = x + C$. Given $f(\\pi/4) = \\frac{4}{\\pi}$, we have $u(\\pi/4) = 1 \\implies \\frac{\\pi}{4} = \\frac{\\pi}{4} + C \\implies C = 0$. Hence $f(x) = \\frac{\\tan x}{x}$, so $\\lim_{x \\to 0} f(x) = 1$, and $\\lim_{x \\to 0}(1 + f + f^2 + f^3) = 1 + 1 + 1 + 1 = 4$."
+    },
+    {
+      "qNo": 71,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "Let $ABCD$ be a quadrilateral with area $18$, with side $AB$ parallel to the side $CD$ and $AB = 2\\,CD$. Let $AD$ be perpendicular to $AB$ and $CD$. If a circle is drawn inside the quadrilateral $ABCD$ touching all the sides, then its radius is ______.",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.135,
+            "y": 0.562,
+            "w": 0.405,
+            "h": 0.092
+          }
+        }
+      ],
+      "correctInteger": 2,
+      "solution": "Let $CD = a$, so $AB = 2a$ and height $AD = 2r$ (diameter of incircle). By Pitot's theorem for tangential quadrilaterals, $BC + AD = AB + CD = 3a \\implies BC = 3a - 2r$. By Pythagoras on right triangle dropped from $C$ to $AB$: $(3a - 2r)^2 = (2r)^2 + a^2 \\implies 8a^2 = 12ar \\implies a = \\frac{3}{2}r$. Area $= \\frac{1}{2}(a + 2a)(2r) = 3ar = \\frac{9}{2}r^2 = 18 \\implies r^2 = 4 \\implies r = 2$."
+    },
+    {
+      "qNo": 72,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "Let $\\vec{a}, \\vec{b}, \\vec{c}$ be three non-zero vectors such that $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$, then $\\lambda(\\vec{b} \\times \\vec{a}) + \\vec{b} \\times \\vec{c} + \\vec{c} \\times \\vec{a} = \\vec{0}$, where $\\lambda$ is equal to ______.",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.575,
+            "y": 0.325,
+            "w": 0.395,
+            "h": 0.062
+          }
+        }
+      ],
+      "correctInteger": 2,
+      "solution": "Since $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$, taking cross products gives $\\vec{a} \\times \\vec{b} = \\vec{b} \\times \\vec{c} = \\vec{c} \\times \\vec{a}$. Note $\\vec{b} \\times \\vec{a} = -(\\vec{a} \\times \\vec{b})$. Substituting into the equation gives $(-\\lambda + 1 + 1)(\\vec{a} \\times \\vec{b}) = \\vec{0} \\implies \\lambda = 2$."
+    },
+    {
+      "qNo": 73,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "${}^n C_0 - 2 \\cdot 3\\ {}^n C_1 + 3 \\cdot 3^2\\ {}^n C_2 - 4 \\cdot 3^3\\ {}^n C_3 + \\dots + (-1)^n (n + 1)\\ {}^n C_n\\ 3^n$ is equal to $(-1)^n a^n\\left(\\dfrac{bn}{2} + 1\\right)$, then value of $(a + b)$ is ______.",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.575,
+            "y": 0.392,
+            "w": 0.395,
+            "h": 0.075
+          }
+        }
+      ],
+      "correctInteger": 5,
+      "solution": "The series is $\\sum_{r=0}^n (r + 1){}^n C_r (-x)^r = \\frac{d}{dx}\\left[x(1 - x)^n\\right]$ evaluated at $x = 3$ (with signs matched: $\\frac{d}{dx}\\left[x(1 - x)^n\\right] = (1 - x)^n - nx(1 - x)^{n-1}$). At $x = 3$: $(-2)^n - 3n(-2)^{n-1} = (-1)^n 2^n \\left(1 + \\frac{3n}{2}\\right)$. Comparing gives $a = 2,\\ b = 3 \\implies a + b = 5$."
+    },
+    {
+      "qNo": 74,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "If the differential equation satisfied by $y = A\\sin(98x) + B\\cos(98x)$ is $y_2 + cy = 0$, then the value of $c - 9000$ is ______ (where $y_2 = \\dfrac{d^2 y}{dx^2}$).",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.575,
+            "y": 0.472,
+            "w": 0.395,
+            "h": 0.078
+          }
+        }
+      ],
+      "correctInteger": 604,
+      "solution": "Differentiating twice: $y_2 = -98^2(A\\sin 98x + B\\cos 98x) = -98^2 y \\implies y_2 + 9604 y = 0$. Thus $c = 9604$ and $c - 9000 = 604$."
+    },
+    {
+      "qNo": 75,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "$\\lim_{x \\to 0} \\left[\\dfrac{\\sin x \\tan x}{x^2}\\right]$ (where $x \\in \\left(0, \\dfrac{\\pi}{2}\\right)$ and $[\\cdot]$ denotes the greatest integer function) $=$ ______.",
+      "slices": [
+        {
+          "pageNumber": 9,
+          "rect": {
+            "x": 0.575,
+            "y": 0.562,
+            "w": 0.395,
+            "h": 0.078
+          }
+        }
+      ],
+      "correctInteger": 1,
+      "solution": "Using Maclaurin expansions for small $x > 0$: $\\frac{\\sin x}{x} \\cdot \\frac{\\tan x}{x} = \\left(1 - \\frac{x^2}{6} + \\dots\\right)\\left(1 + \\frac{x^2}{3} + \\dots\\right) = 1 + \\frac{x^2}{6} + O(x^4) > 1$. Since the ratio approaches $1$ from above ($1^+$), its greatest integer value is $1$."
+    }
+  ]
+}

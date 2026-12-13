@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b5bf2"/>
+      <stop offset="100%" stop-color="#2740c7"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="92" y1="340" x2="416" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <!-- Golden diagonal orbital ring (back half) -->
+  <path d="M126 322C94 282 142 214 234 176C326 138 408 156 410 202" stroke="url(#orbit)" stroke-width="20" stroke-linecap="round" opacity="0.9"/>
+  <!-- Bold White J letterform -->
+  <path d="M294 128V298C294 344 260 378 214 378C178 378 150 356 142 326" stroke="#ffffff" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Golden orbital ring (front swoosh crossing J) -->
+  <path d="M410 202C412 248 352 314 260 348C194 372 138 354 126 322" stroke="url(#orbit)" stroke-width="20" stroke-linecap="round"/>
+  <!-- Tiny 27 badge on top-left of J -->
+  <rect x="164" y="138" width="76" height="44" rx="14" fill="#1e3a8a" stroke="#fbbf24" stroke-width="6"/>
+  <text x="202" y="169" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="800">27</text>
+</svg>

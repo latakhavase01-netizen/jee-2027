@@ -1,0 +1,3055 @@
+{
+  "id": "jee_rankers_2026_p3",
+  "testCode": "JRTS-003",
+  "paperNumber": 3,
+  "name": "JEE Rankers Test Series 3 – Paper 03",
+  "shortName": "Paper 03",
+  "badge": "Part Syllabus Test",
+  "isFullSyllabus": false,
+  "hasVerifiedChapters": true,
+  "seriesLabel": "JEE Rankers Test Series 2026",
+  "pdfUrl": "/assets/aistudio/1000033702_d92b76a9.pdf",
+  "totalPages": 9,
+  "answerKeyPage": 9,
+  "totalQuestions": 75,
+  "durationMin": 180,
+  "maxMarks": 300,
+  "markingScheme": {
+    "correct": 4,
+    "incorrect": -1,
+    "unattempted": 0
+  },
+  "syllabus": {
+    "Physics": [
+      "Electric Charges and Fields",
+      "Electrostatic Potential and Capacitance",
+      "Current Electricity",
+      "Moving Charges and Magnetism",
+      "Magnetism and Matter",
+      "Electromagnetic Induction",
+      "Alternating Current",
+      "Electromagnetic Waves"
+    ],
+    "Chemistry": [
+      "Solutions",
+      "Electrochemistry",
+      "Chemical Kinetics",
+      "General",
+      "p Block Elements",
+      "d & f Block Elements",
+      "Qualitative analysis",
+      "Co-ordination Compounds"
+    ],
+    "Mathematics": [
+      "Relations and Functions",
+      "Inverse Trigonometric Functions",
+      "Matrices",
+      "Determinants",
+      "Limit",
+      "Continuity and Differentiability",
+      "Application of Derivatives"
+    ]
+  },
+  "questions": [
+    {
+      "qNo": 1,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Electromagnetic Induction",
+      "questionText": "A bar magnet is released from rest coaxially along the axis of a very long, vertical copper tube. After some time the magnet",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "will stop in the tube"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "will move with almost constant speed"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "will move with an acceleration $g$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "will oscillate"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.015,
+            "y": 0.475,
+            "w": 0.45,
+            "h": 0.12
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "As the bar magnet falls through the conducting copper tube, the changing magnetic flux induces eddy currents in the tube walls. By Lenz's law, these eddy currents exert an upward retarding force proportional to the magnet's speed ($F_{\\text{eddy}} \\propto v$). When this upward magnetic drag equals the downward weight $mg$, net acceleration becomes zero and the magnet falls with an almost constant terminal speed."
+    },
+    {
+      "qNo": 2,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Alternating Current",
+      "questionText": "In $L$-$C$-$R$ series AC circuit,",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "If $R$ is increased, then current will decrease"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "If $L$ is increased, then current will decrease"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "If $C$ is increased, then current will increase"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "If $C$ is increased, then current will decrease"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.015,
+            "y": 0.6,
+            "w": 0.45,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "In a series $L$-$C$-$R$ circuit, impedance is $Z = \\sqrt{R^2 + (X_L - X_C)^2}$ and rms current is $I = \\frac{V}{Z}$. Increasing $R$ always increases $Z$ and hence always decreases $I$, regardless of whether $X_L > X_C$ or $X_L < X_C$. Changing $L$ or $C$ may increase or decrease $|X_L - X_C|$ depending on the initial relation between $X_L$ and $X_C$."
+    },
+    {
+      "qNo": 3,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Moving Charges and Magnetism",
+      "questionText": "A particle of specific charge $\\frac{q}{m} = \\pi\\text{ C kg}^{-1}$ is projected from the origin toward positive $x$-axis with a velocity of $10\\text{ ms}^{-1}$ in a uniform magnetic field $\\vec{B} = -2\\hat{k}\\text{ T}$. Velocity $\\vec{v}$ of particle after time $t = 1/12\\text{ s}$ will be (in $\\text{ms}^{-1}$)",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$5(\\hat{i} + \\sqrt{3}\\hat{j})$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$5[\\sqrt{3}\\hat{i} + \\hat{j}]$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$5[\\sqrt{3}\\hat{i} - \\hat{j}]$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$5[\\hat{i} + \\hat{j}]$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.015,
+            "y": 0.7,
+            "w": 0.45,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Angular speed of circular motion is $\\omega = \\frac{qB}{m} = \\pi \\times 2 = 2\\pi\\text{ rad/s}$. In time $t = \\frac{1}{12}\\text{ s}$, the velocity vector rotates by $\\theta = \\omega t = \\frac{2\\pi}{12} = \\frac{\\pi}{6} = 30^\\circ$. At $t=0$, $\\vec{F} = q(\\vec{v} \\times \\vec{B}) = q(10\\hat{i} \\times (-2\\hat{k})) = 20q\\hat{j}$, so it deflects toward $+y$. Thus $\\vec{v} = 10(\\cos 30^\\circ\\hat{i} + \\sin 30^\\circ\\hat{j}) = 5(\\sqrt{3}\\hat{i} + \\hat{j})\\text{ m/s}$."
+    },
+    {
+      "qNo": 4,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Electric Charges and Fields",
+      "questionText": "Two charges $+1\\ \\mu\\text{C}$ and $+5\\ \\mu\\text{C}$ are placed $4\\text{ cm}$ apart, the ratio of the force exerted by both charges on each other will be:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1 : 1$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$1 : 5$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$5 : 1$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$25 : 1$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.015,
+            "y": 0.848,
+            "w": 0.45,
+            "h": 0.092
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "By Coulomb's law and Newton's third law, the electrostatic forces between two point charges are equal in magnitude ($F_{12} = F_{21} = \\frac{kq_1 q_2}{r^2}$) and opposite in direction. Hence the ratio is $1 : 1$."
+    },
+    {
+      "qNo": 5,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Electric Charges and Fields",
+      "questionText": "Two equal and like charges when placed $5\\text{ cm}$ apart experience a repulsive force of $0.144\\text{ newton}$. The magnitude of the charge in microcoulomb will be:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$0.2$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$20$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$12$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.502,
+            "y": 0.458,
+            "w": 0.46,
+            "h": 0.092
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Using Coulomb's law, $F = \\frac{kq^2}{r^2} \\implies q^2 = \\frac{F r^2}{k} = \\frac{0.144 \\times (0.05)^2}{9 \\times 10^9} = \\frac{0.144 \\times 25 \\times 10^{-4}}{9 \\times 10^9} = 4 \\times 10^{-14}\\text{ C}^2$. Therefore, $q = 2 \\times 10^{-7}\\text{ C} = 0.2\\ \\mu\\text{C}$."
+    },
+    {
+      "qNo": 6,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Alternating Current",
+      "questionText": "An AC voltage source $V = V_0 \\sin 100t$ is applied to a circuit. The phase difference between the current and voltage is found to be $\\pi/4$ as shown in the figure. If the circuit consists of possibly $R$-$C$ or $R$-$L$ in series, find the relationship between the two elements.",
+      "figureSlice": {
+        "pageNumber": 1,
+        "rect": {
+          "x": 0.648,
+          "y": 0.606,
+          "w": 0.155,
+          "h": 0.062
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$R = 100\\ \\Omega,\\ C = 1\\ \\mu\\text{F}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$R = 1\\text{ k}\\Omega,\\ C = 10\\ \\mu\\text{F}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$R = 10\\text{ k}\\Omega,\\ L = 1\\text{ H}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$R = 1\\text{ k}\\Omega,\\ L = 10\\text{ H}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.502,
+            "y": 0.552,
+            "w": 0.46,
+            "h": 0.19
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "From the graph, voltage $V$ leads current $I$ by phase angle $\\phi = \\frac{\\pi}{4}$, so the circuit is inductive ($R$-$L$ series) with $\\tan\\phi = \\frac{\\omega L}{R} = 1$. Given $\\omega = 100\\text{ rad/s}$, we need $R = 100L$. Checking option (D): $R = 1\\text{ k}\\Omega = 1000\\ \\Omega$ and $L = 10\\text{ H}$ gives $\\omega L = 100 \\times 10 = 1000\\ \\Omega = R$."
+    },
+    {
+      "qNo": 7,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Electromagnetic Induction",
+      "questionText": "Figure shows a square loop of side $0.5\\text{ m}$ and resistance $10\\ \\Omega$. The magnetic field has a magnitude $B = 1.0\\text{ T}$. The work done in pulling the loop out of the field slowly and uniformly in $2.0\\text{ s}$ is",
+      "figureSlice": {
+        "pageNumber": 1,
+        "rect": {
+          "x": 0.66,
+          "y": 0.808,
+          "w": 0.13,
+          "h": 0.088
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$3.125 \\times 10^{-3}\\text{ J}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$6.25 \\times 10^{-4}\\text{ J}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$1.25 \\times 10^{-2}\\text{ J}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$5.0 \\times 10^{-4}\\text{ J}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.502,
+            "y": 0.742,
+            "w": 0.46,
+            "h": 0.195
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Constant speed of pulling the loop out is $v = \\frac{l}{t} = \\frac{0.5}{2.0} = 0.25\\text{ m/s}$. Induced emf is $\\varepsilon = Blv = 1.0 \\times 0.5 \\times 0.25 = 0.125\\text{ V}$. Work done equals Joule heat dissipated: $W = \\frac{\\varepsilon^2}{R}t = \\frac{(0.125)^2}{10} \\times 2.0 = 3.125 \\times 10^{-3}\\text{ J}$."
+    },
+    {
+      "qNo": 8,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Electric Charges and Fields",
+      "questionText": "Two metal pieces having a potential difference of $800\\text{ V}$ are $0.02\\text{ m}$ apart horizontally. A particle of mass $1.96 \\times 10^{-15}\\text{ kg}$ is suspended in equilibrium between the plates. If $e$ is the elementary charge, then charge on the particle is",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$e$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$3e$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$6e$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$8e$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.035,
+            "y": 0.075,
+            "w": 0.455,
+            "h": 0.12
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Electric field between plates is $E = \\frac{V}{d} = \\frac{800}{0.02} = 4 \\times 10^4\\text{ V/m}$. For equilibrium, $qE = mg \\implies q = \\frac{mg}{E} = \\frac{1.96 \\times 10^{-15} \\times 9.8}{4 \\times 10^4} = 4.802 \\times 10^{-19}\\text{ C}$. Dividing by $e = 1.6 \\times 10^{-19}\\text{ C}$ gives $q = 3e$."
+    },
+    {
+      "qNo": 9,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Alternating Current",
+      "questionText": "Read the Assertion and Reason carefully to mark the correct option out of the options given below.\n\n**Assertion:** At some given instant $I_1$ and $I_2$ both are $2\\text{ A}$ each. Then $I$ at this instant should be zero.\n\n**Reason:** There is a phase difference of $\\pi$ between $I_1$ and $I_2$ functions.",
+      "figureSlice": {
+        "pageNumber": 2,
+        "rect": {
+          "x": 0.182,
+          "y": 0.232,
+          "w": 0.165,
+          "h": 0.082
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Both Assertion and Reason are correct and Reason is the correct explanation of Assertion."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Both Assertion and Reason are correct, but Reason is not the correct explanation of Assertion."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Assertion is correct but Reason is incorrect."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Assertion is incorrect but Reason is correct."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.035,
+            "y": 0.198,
+            "w": 0.455,
+            "h": 0.27
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "In a parallel $L$-$C$ branch connected across an AC voltage source $V$, the inductor current $I_1$ lags $V$ by $\\pi/2$ while the capacitor current $I_2$ leads $V$ by $\\pi/2$, so $I_1$ and $I_2$ have a phase difference of $\\pi$. Hence their instantaneous directions are opposite, and when their magnitudes are equal ($2\\text{ A}$ each), the resultant main current is $I = |I_1 - I_2| = 0$."
+    },
+    {
+      "qNo": 10,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Alternating Current",
+      "questionText": "Four circuit components are shown in Column I. Each component is connected across an AC source of angular frequency $\\omega = 200\\text{ rad s}^{-1}$. Match the components in Column I with the corresponding properties in Column II.",
+      "figureSlice": {
+        "pageNumber": 2,
+        "rect": {
+          "x": 0.095,
+          "y": 0.602,
+          "w": 0.402,
+          "h": 0.235
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{I} \\to \\text{Q, S};\\ \\text{II} \\to \\text{P, S};\\ \\text{III} \\to \\text{P, R};\\ \\text{IV} \\to \\text{Q, R}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{I} \\to \\text{Q, S};\\ \\text{II} \\to \\text{P, R};\\ \\text{III} \\to \\text{P, S};\\ \\text{IV} \\to \\text{Q, R}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{I} \\to \\text{P, Q};\\ \\text{II} \\to \\text{P, S};\\ \\text{III} \\to \\text{Q, R};\\ \\text{IV} \\to \\text{P, S}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{I} \\to \\text{P, S};\\ \\text{II} \\to \\text{Q, S};\\ \\text{III} \\to \\text{P, R};\\ \\text{IV} \\to \\text{Q, S}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.035,
+            "y": 0.468,
+            "w": 0.462,
+            "h": 0.448
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Computing impedance $Z$ and phase at $\\omega = 200\\text{ rad/s}$ for each branch in Column I gives the exact matching $\\text{I} \\to \\text{Q, S}$, $\\text{II} \\to \\text{P, R}$, $\\text{III} \\to \\text{P, S}$, and $\\text{IV} \\to \\text{Q, R}$, corresponding to Option (B)."
+    },
+    {
+      "qNo": 11,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Electric Charges and Fields",
+      "questionText": "Coulomb's law for the force between electric charges most closely resembles with:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Law of conservation of energy"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Newton's law of gravitation"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Newton's 2nd law of motion"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "The law of conservation of charge"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.525,
+            "y": 0.072,
+            "w": 0.45,
+            "h": 0.108
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Both Coulomb's law ($F = k\\frac{q_1 q_2}{r^2}$) and Newton's law of universal gravitation ($F = G\\frac{m_1 m_2}{r^2}$) are inverse-square central force laws acting along the line joining the two point bodies."
+    },
+    {
+      "qNo": 12,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Current Electricity",
+      "questionText": "Two non-ideal batteries are connected in parallel. Consider the following statements:\n(I) The equivalent emf is smaller than either of the two emfs.\n(II) The equivalent internal resistance is smaller than either of the two internal resistances.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Both (I) and (II) are correct"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "(I) is correct but (II) is wrong"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "(II) is correct but (I) is wrong"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Each of (I) and (II) is wrong"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.525,
+            "y": 0.192,
+            "w": 0.455,
+            "h": 0.18
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "For two cells connected in parallel, $E_{\\text{eq}} = \\frac{E_1 r_2 + E_2 r_1}{r_1 + r_2}$ (which lies between $E_1$ and $E_2$ when polarities match, so I is wrong) and $r_{\\text{eq}} = \\frac{r_1 r_2}{r_1 + r_2}$, which is strictly smaller than both $r_1$ and $r_2$ (so II is correct)."
+    },
+    {
+      "qNo": 13,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Electromagnetic Waves",
+      "questionText": "Consider the following two statements regarding a linearly polarised, plane electromagnetic wave:\n(A) The electric field and the magnetic field have equal average values.\n(B) The electric energy and the magnetic energy have equal average values.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Both A and B are true"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "A is false but B is true"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "B is false but A is true"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Both A and B are false"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.525,
+            "y": 0.38,
+            "w": 0.455,
+            "h": 0.175
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "For a sinusoidal plane electromagnetic wave, the average values of both $\\vec{E}$ and $\\vec{B}$ over a complete cycle are zero, so they are equal (A is true). Furthermore, the average electric energy density $\\langle u_E \\rangle = \\frac{1}{4}\\varepsilon_0 E_0^2$ equals the average magnetic energy density $\\langle u_B \\rangle = \\frac{B_0^2}{4\\mu_0}$ (B is true)."
+    },
+    {
+      "qNo": 14,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Electromagnetic Induction",
+      "questionText": "Two coils have self-inductance $L_1 = 8\\text{ mH}$ and $L_2 = 2\\text{ mH}$. The current in the two coils is increased at the same constant rate. At a certain instant of time, the power given to the two coils is the same. At that time the current, the induced voltage and the energy stored in the first coil are $i_1, V_1$ and $W_1$ respectively. Corresponding values for the second coil at the same instant are $i_2, V_2$ and $W_2$ respectively. Then which of the following is **incorrect**?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\frac{i_1}{i_2} = \\frac{1}{4}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\frac{i_1}{i_2} = 4$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\frac{W_2}{W_1} = 4$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\frac{V_2}{V_1} = \\frac{1}{4}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.525,
+            "y": 0.568,
+            "w": 0.46,
+            "h": 0.34
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Since $V = L\\frac{di}{dt}$ and $\\frac{di}{dt}$ is the same, $\\frac{V_2}{V_1} = \\frac{L_2}{L_1} = \\frac{2}{8} = \\frac{1}{4}$. Because power $P = Vi$ is equal for both, $\\frac{i_1}{i_2} = \\frac{V_2}{V_1} = \\frac{1}{4}$. Energy stored ratio is $\\frac{W_2}{W_1} = \\frac{\\frac{1}{2}L_2 i_2^2}{\\frac{1}{2}L_1 i_1^2} = \\frac{1}{4} \\times 16 = 4$. Thus $\\frac{i_1}{i_2} = 4$ is incorrect."
+    },
+    {
+      "qNo": 15,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Current Electricity",
+      "questionText": "Two wires of same length and same material have radii $r$ and $2r$. The ratio of their specific resistance is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1 : 2$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$1 : 1$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$1 : 4$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$4 : 1$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.015,
+            "y": 0.078,
+            "w": 0.455,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Specific resistance (resistivity $\\rho$) is an intrinsic property of the material and temperature; it is independent of the length or radius of the wire. Since both wires are of the same material, the ratio is $1 : 1$."
+    },
+    {
+      "qNo": 16,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Moving Charges and Magnetism",
+      "questionText": "A circular coil of mass $m$ is kept above the ground ($x$-$z$ plane) carrying a current $i$ as shown in the figure. In which direction should a uniform magnetic field $\\vec{B}$ be applied such that the magnetic force balances the weight of the coil?",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.072,
+          "y": 0.262,
+          "w": 0.115,
+          "h": 0.088
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Positive $x$-direction"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Negative $x$-direction"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Positive $z$-direction"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "None of these"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.015,
+            "y": 0.175,
+            "w": 0.455,
+            "h": 0.25
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "The net magnetic force on any closed current-carrying loop placed in a uniform magnetic field is identically zero: $\\vec{F} = i\\left(\\oint d\\vec{l}\\right) \\times \\vec{B} = \\vec{0}$. Therefore, no uniform magnetic field can balance the weight of the coil."
+    },
+    {
+      "qNo": 17,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Electrostatic Potential and Capacitance",
+      "questionText": "The figure shows a grid (each square of side $1\\text{ m} \\times 1\\text{ m}$) in a region of uniform electric field. The electric potentials at points $O, A, B, C, D, E, F, G, H$ are $0, -1, -2, 1, 2, 0, -1, 1, 0\\text{ V}$ respectively. The electric field intensity is:",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.152,
+          "y": 0.515,
+          "w": 0.16,
+          "h": 0.098
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$(\\hat{i} + \\hat{j})\\text{ V/m}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$(\\hat{i} - \\hat{j})\\text{ V/m}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$(-\\hat{i} + \\hat{j})\\text{ V/m}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$(-\\hat{i} - \\hat{j})\\text{ V/m}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.015,
+            "y": 0.432,
+            "w": 0.455,
+            "h": 0.228
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "For a uniform electric field, $E_x = -\\frac{\\Delta V}{\\Delta x} = -\\frac{V_A - V_O}{1} = -\\frac{-1 - 0}{1} = +1\\text{ V/m}$ and $E_y = -\\frac{\\Delta V}{\\Delta y} = -\\frac{V_C - V_O}{1} = -\\frac{1 - 0}{1} = -1\\text{ V/m}$. Hence $\\vec{E} = (\\hat{i} - \\hat{j})\\text{ V/m}$."
+    },
+    {
+      "qNo": 18,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Current Electricity",
+      "questionText": "Find the effective resistance between $X$ and $Y$ in the given circuit.",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.145,
+          "y": 0.688,
+          "w": 0.18,
+          "h": 0.088
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2R/3$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$R/3$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2R$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$3R$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.015,
+            "y": 0.665,
+            "w": 0.455,
+            "h": 0.155
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "By mirror symmetry between $X$ and $Y$, the central junction nodes are at the same potential, dividing the network into three identical parallel paths between $X$ and $Y$, each of resistance $R + R = 2R$. Thus $R_{XY} = \\frac{2R}{3}$."
+    },
+    {
+      "qNo": 19,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Electrostatic Potential and Capacitance",
+      "questionText": "Two spheres $A$ and $B$ of radius $17\\text{ cm}$ each are given charges of $1\\text{ C}$ and $2\\text{ C}$ respectively and separated by a distance of $80\\text{ cm}$. The electric field is approximately zero at some distance from $A$. What is the electric potential at this point (approximately)?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$6.56 \\times 10^{10}\\text{ V}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$8.12 \\times 10^{7}\\text{ V}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2.03 \\times 10^{9}\\text{ V}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$1.2 \\times 10^{11}\\text{ V}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.015,
+            "y": 0.822,
+            "w": 0.455,
+            "h": 0.098
+          }
+        },
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.545,
+            "y": 0.075,
+            "w": 0.42,
+            "h": 0.075
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Treating the spheres approximately as point charges at their centres separated by $d = 0.80\\text{ m}$, the null point distance $x$ from $A$ satisfies $\\frac{1}{x^2} = \\frac{2}{(0.80 - x)^2} \\implies x = \\frac{0.80}{1 + \\sqrt{2}} \\approx 0.3314\\text{ m}$ and $d - x \\approx 0.4686\\text{ m}$. The electric potential is $V = k\\left(\\frac{1}{0.3314} + \\frac{2}{0.4686}\\right) = 9 \\times 10^9(3.018 + 4.268) \\approx 6.56 \\times 10^{10}\\text{ V}$."
+    },
+    {
+      "qNo": 20,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Moving Charges and Magnetism",
+      "questionText": "Uniform magnetic and electric fields of magnitudes $1\\text{ T}$ and $1\\text{ Vm}^{-1}$ respectively exist along the positive $y$-axis. A particle of mass $1\\text{ kg}$ and charge $1\\text{ C}$ is projected with a velocity of $1\\text{ ms}^{-1}$ along the $x$-axis from the origin at $t = 0$. The coordinates of the particle at $t = \\pi\\text{ s}$ are:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$(0, 1, 2)\\text{ m}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$(0, -2, -2)\\text{ m}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$(2, 1/2, 2)\\text{ m}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$(0, \\pi^2/2, 2)\\text{ m}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.502,
+            "y": 0.155,
+            "w": 0.46,
+            "h": 0.142
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Along the $y$-axis, acceleration is $a_y = \\frac{qE}{m} = 1\\text{ m/s}^2$, so at $t = \\pi\\text{ s}$, $y = \\frac{1}{2}a_y t^2 = \\frac{\\pi^2}{2}\\text{ m}$. In the $x$-$z$ plane, the magnetic force $\\vec{F}_B = q(\\vec{v} \\times \\vec{B})$ starts along $+z$ ($\\hat{i} \\times \\hat{j} = \\hat{k}$) and causes circular motion with $\\omega = \\frac{qB}{m} = 1\\text{ rad/s}$ and radius $R = \\frac{mv}{qB} = 1\\text{ m}$. After $t = \\pi\\text{ s}$ (half a revolution), $x = 0$ and $z = 2R = 2\\text{ m}$. Thus coordinates are $(0, \\pi^2/2, 2)\\text{ m}$."
+    },
+    {
+      "qNo": 21,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Current Electricity",
+      "questionText": "A wire of resistance $12\\ \\Omega$ is bent in the form of a circle. Find the effective resistance (in ohms) between two points on any diameter of the circle.",
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.502,
+            "y": 0.312,
+            "w": 0.46,
+            "h": 0.06
+          }
+        }
+      ],
+      "correctInteger": 3,
+      "solution": "The two points on a diameter divide the $12\\ \\Omega$ wire into two equal semicircular halves of resistance $6\\ \\Omega$ each connected in parallel. Hence $R_{\\text{eq}} = \\frac{6 \\times 6}{6 + 6} = 3\\ \\Omega$."
+    },
+    {
+      "qNo": 22,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Electromagnetic Induction",
+      "questionText": "A coil of resistance $8\\ \\Omega$ is placed in a magnetic field such that the magnetic flux linked with it varies with time $t$ as $\\phi = \\frac{2}{3}(9 - t^2)$ (in SI units). Find the total heat produced (in $\\text{J}$) in the coil till the flux becomes zero.",
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.502,
+            "y": 0.375,
+            "w": 0.46,
+            "h": 0.105
+          }
+        }
+      ],
+      "correctInteger": 2,
+      "solution": "The flux $\\phi = \\frac{2}{3}(9 - t^2)$ becomes zero at $t = 3\\text{ s}$. Induced emf is $\\varepsilon = -\\frac{d\\phi}{dt} = \\frac{4}{3}t$. Total heat produced is $H = \\int_0^3 \\frac{\\varepsilon^2}{R}\\,dt = \\int_0^3 \\frac{16t^2/9}{8}\\,dt = \\frac{2}{9}\\left[\\frac{t^3}{3}\\right]_0^3 = \\frac{2}{9} \\times 9 = 2\\text{ J}$."
+    },
+    {
+      "qNo": 23,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Electrostatic Potential and Capacitance",
+      "questionText": "Two conducting thin concentric shells of radii $r$ and $3r$ are shown in figure. The outer shell carries a charge $q$ and the inner shell is neutral. The magnitude of charge that flows from the inner shell to the earth after the key $K$ is closed is $(1/n)\\text{th}$ of the charge on the outer shell. What is the value of $n$?",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.635,
+          "y": 0.588,
+          "w": 0.185,
+          "h": 0.108
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.502,
+            "y": 0.485,
+            "w": 0.46,
+            "h": 0.212
+          }
+        }
+      ],
+      "correctInteger": 3,
+      "solution": "After closing key $K$, the inner shell is earthed so its potential becomes zero. Let its final charge be $q'$. Then $V_{\\text{inner}} = \\frac{kq'}{r} + \\frac{kq}{3r} = 0 \\implies q' = -\\frac{q}{3}$. Thus charge of magnitude $\\frac{q}{3}$ flows from the inner shell to earth, giving $n = 3$."
+    },
+    {
+      "qNo": 24,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Alternating Current",
+      "questionText": "An AC ammeter reads $3\\text{ A}$ for DC and $4\\text{ A}$ for AC. What will be its reading (in $\\text{A}$) when both DC and AC flow simultaneously through it?",
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.502,
+            "y": 0.702,
+            "w": 0.46,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctInteger": 5,
+      "solution": "An AC (hot-wire) ammeter measures the root-mean-square current. When DC ($I_{\\text{dc}} = 3\\text{ A}$) and sinusoidal AC ($I_{\\text{ac,rms}} = 4\\text{ A}$) flow simultaneously, $I_{\\text{rms}} = \\sqrt{I_{\\text{dc}}^2 + I_{\\text{ac,rms}}^2} = \\sqrt{3^2 + 4^2} = 5\\text{ A}$."
+    },
+    {
+      "qNo": 25,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Electric Charges and Fields",
+      "questionText": "Two spherical shells of radii $2\\text{ cm}$ and $4\\text{ cm}$ are charged equally. If the ratio of their surface charge densities is $x : 1$, find the value of $x$.",
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.502,
+            "y": 0.83,
+            "w": 0.46,
+            "h": 0.08
+          }
+        }
+      ],
+      "correctInteger": 4,
+      "solution": "Surface charge density is $\\sigma = \\frac{Q}{4\\pi R^2}$. For equal charges $Q$, $\\frac{\\sigma_1}{\\sigma_2} = \\left(\\frac{R_2}{R_1}\\right)^2 = \\left(\\frac{4}{2}\\right)^2 = 4$, so $x = 4$."
+    },
+    {
+      "qNo": 26,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Solutions",
+      "questionText": "Which of the following solutions will have maximum osmotic pressure at temperature $T$?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$100\\text{ mL}$ of $1\\text{ M}$ urea solution"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$300\\text{ mL}$ of $1\\text{ M}$ glucose solution"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Mixture of $100\\text{ mL}$ of $1\\text{ M}$ urea solution and $300\\text{ mL}$ of $1\\text{ M}$ glucose solution"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "All are isotonic"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.05,
+            "y": 0.132,
+            "w": 0.445,
+            "h": 0.13
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Both urea and glucose are non-electrolytes ($i = 1$). Every listed solution has total solute molarity $C = 1\\text{ M}$ (including the mixture: $\\frac{0.1 + 0.3}{0.4} = 1\\text{ M}$). Since $\\pi = iCRT$ is identical for all three, all are isotonic."
+    },
+    {
+      "qNo": 27,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Electrochemistry",
+      "questionText": "Given:\n$\\text{MnO}_4^- + 8\\text{H}^+ + 5e^- \\to \\text{Mn}^{2+} + 4\\text{H}_2\\text{O},\\ E^\\circ = 1.51\\text{ V}$\n$\\text{MnO}_2 + 4\\text{H}^+ + 2e^- \\to \\text{Mn}^{2+} + 2\\text{H}_2\\text{O},\\ E^\\circ = 1.23\\text{ V}$\nThe value of $E^\\circ_{\\text{MnO}_4^-/\\text{MnO}_2}$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1.70\\text{ V}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$0.91\\text{ V}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$1.37\\text{ V}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$0.548\\text{ V}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.05,
+            "y": 0.268,
+            "w": 0.445,
+            "h": 0.118
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Subtracting the second half-reaction from the first gives $\\text{MnO}_4^- + 4\\text{H}^+ + 3e^- \\to \\text{MnO}_2 + 2\\text{H}_2\\text{O}$. Using $\\Delta G^\\circ_3 = \\Delta G^\\circ_1 - \\Delta G^\\circ_2$: $3E^\\circ = 5(1.51) - 2(1.23) = 7.55 - 2.46 = 5.09\\text{ V} \\implies E^\\circ = \\frac{5.09}{3} \\approx 1.70\\text{ V}$."
+    },
+    {
+      "qNo": 28,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Chemical Kinetics",
+      "questionText": "Match the order of reaction in Column I with the corresponding kinetic property in Column II.",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.1,
+          "y": 0.44,
+          "w": 0.402,
+          "h": 0.19
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{I} \\to \\text{S};\\ \\text{II} \\to \\text{R};\\ \\text{III} \\to \\text{Q};\\ \\text{IV} \\to \\text{P}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{I} \\to \\text{R};\\ \\text{II} \\to \\text{S};\\ \\text{III} \\to \\text{Q};\\ \\text{IV} \\to \\text{P}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{I} \\to \\text{Q};\\ \\text{II} \\to \\text{S};\\ \\text{III} \\to \\text{P};\\ \\text{IV} \\to \\text{R}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{I} \\to \\text{R};\\ \\text{II} \\to \\text{Q};\\ \\text{III} \\to \\text{S};\\ \\text{IV} \\to \\text{P}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.05,
+            "y": 0.39,
+            "w": 0.455,
+            "h": 0.312
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "For an $n$-th order reaction, $t_{1/2} \\propto a^{1-n}$ and units of $k$ are $(\\text{mol L}^{-1})^{1-n}\\text{s}^{-1}$. Matching each order in Column I with its half-life dependence and rate constant relation in Column II gives $\\text{I} \\to \\text{R},\\ \\text{II} \\to \\text{S},\\ \\text{III} \\to \\text{Q},\\ \\text{IV} \\to \\text{P}$."
+    },
+    {
+      "qNo": 29,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "d & f Block Elements",
+      "questionText": "The basic character of the transition metal monoxides follows the order (Atomic numbers: $\\text{Ti} = 22,\\ \\text{V} = 23,\\ \\text{Cr} = 24,\\ \\text{Fe} = 26$):",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{VO} > \\text{CrO} > \\text{TiO} > \\text{FeO}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{CrO} > \\text{VO} > \\text{FeO} > \\text{TiO}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{TiO} > \\text{FeO} > \\text{VO} > \\text{CrO}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{TiO} > \\text{VO} > \\text{CrO} > \\text{FeO}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.05,
+            "y": 0.705,
+            "w": 0.445,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Across the $3d$ series from left to right, effective nuclear charge and electronegativity increase while metallic character decreases. Consequently, the basic character of the $+2$ oxides decreases in the order $\\text{TiO} > \\text{VO} > \\text{CrO} > \\text{FeO}$."
+    },
+    {
+      "qNo": 30,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Co-ordination Compounds",
+      "questionText": "The IUPAC name of the complex $[\\text{Co}(\\text{NH}_3)_3\\text{BrCl}(\\text{NO}_2)]$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Triamminebromidochloridonitrito-N-cobaltate(III)"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Triamminebromidochloridonitrito-N-cobalt(III)"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Triamminebromidochloridonitrito-O-cobaltate(III)"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Triamminenitrito-O-bromidochloridocobaltate(III)"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.05,
+            "y": 0.832,
+            "w": 0.445,
+            "h": 0.085
+          }
+        },
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.585,
+            "y": 0.115,
+            "w": 0.34,
+            "h": 0.085
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "The coordination sphere $[\\text{Co}(\\text{NH}_3)_3\\text{BrCl}(\\text{NO}_2)]$ is neutral, so the metal retains its element name cobalt (not cobaltate). Oxidation state of Co is $+3$. Listing ligands alphabetically (ammine, bromido, chlorido, nitrito-N) gives Triamminebromidochloridonitrito-N-cobalt(III)."
+    },
+    {
+      "qNo": 31,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Co-ordination Compounds",
+      "questionText": "In which of the following pairs of complexes do the central metal atoms/ions NOT have the same effective atomic number (EAN)?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$[\\text{Cr}(\\text{CO})_6]$ and $[\\text{Fe}(\\text{CO})_5]$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$[\\text{Cu}(\\text{CN})_4]^{3-}$ and $[\\text{Ni}(\\text{CO})_4]$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$[\\text{Co}(\\text{NH}_3)_6]^{2+}$ and $[\\text{Ni}(\\text{NH}_3)_6]^{2+}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$[\\text{V}(\\text{CO})_6]^-$ and $[\\text{Co}(\\text{H}_2\\text{O})_6]^{3+}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.54,
+            "y": 0.205,
+            "w": 0.45,
+            "h": 0.16
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Using $\\text{EAN} = Z - \\text{O.S.} + 2(\\text{CN})$: (A) $24+12=36$ and $26+10=36$; (B) $29-1+8=36$ and $28+8=36$; (C) $[\\text{Co}(\\text{NH}_3)_6]^{2+}$ has $27-2+12 = 37$ while $[\\text{Ni}(\\text{NH}_3)_6]^{2+}$ has $28-2+12 = 38$ (different!); (D) $23+1+12=36$ and $27-3+12=36$."
+    },
+    {
+      "qNo": 32,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Solutions",
+      "questionText": "Pure water freezes at $273\\text{ K}$ and $1\\text{ bar}$. The addition of $34.5\\text{ g}$ of ethanol to $500\\text{ g}$ of water changes the freezing point of the solution. Use the freezing point depression constant of water as $2\\text{ K kg mol}^{-1}$. The figures shown below represent plots of vapour pressure (V.P.) versus temperature ($T$). [Molecular weight of ethanol is $46\\text{ g mol}^{-1}$]. Among the following, the option representing change in the freezing point is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Plot A ($T_f = 270\\text{ K}$, vapour pressure increases with $T$)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.625,
+              "y": 0.548,
+              "w": 0.2,
+              "h": 0.095
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Plot B ($T_f = 271\\text{ K}$, vapour pressure increases with $T$)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.625,
+              "y": 0.646,
+              "w": 0.2,
+              "h": 0.088
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Plot C ($T_f = 270\\text{ K}$, vapour pressure decreases with $T$)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.625,
+              "y": 0.735,
+              "w": 0.2,
+              "h": 0.095
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Plot D ($T_f = 271\\text{ K}$, vapour pressure decreases with $T$)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.625,
+              "y": 0.83,
+              "w": 0.2,
+              "h": 0.085
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.54,
+            "y": 0.375,
+            "w": 0.455,
+            "h": 0.54
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Molality $m = \\frac{34.5 / 46}{0.5} = \\frac{0.75}{0.5} = 1.5\\text{ mol kg}^{-1}$. Freezing point depression $\\Delta T_f = K_f m = 2 \\times 1.5 = 3\\text{ K}$, so $T_f = 273 - 3 = 270\\text{ K}$. Vapour pressure of both liquid water and solution increases with temperature, with the solution curve below pure water, meeting the ice curve at $270\\text{ K}$ (Plot A)."
+    },
+    {
+      "qNo": 33,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Electrochemistry",
+      "questionText": "The conductometric titration curve shown below corresponds to the titration of:",
+      "figureSlice": {
+        "pageNumber": 5,
+        "rect": {
+          "x": 0.052,
+          "y": 0.115,
+          "w": 0.34,
+          "h": 0.105
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{NaOH}$ into $\\text{HCl}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{NaOH}$ into $\\text{CH}_3\\text{COOH}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{NH}_4\\text{OH}$ into $\\text{HCl}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{NH}_4\\text{OH}$ into $\\text{CH}_3\\text{COOH}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.008,
+            "y": 0.08,
+            "w": 0.455,
+            "h": 0.238
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "When weak base $\\text{NH}_4\\text{OH}$ is added to strong acid $\\text{HCl}$, highly mobile $\\text{H}^+$ ions are replaced by less mobile $\\text{NH}_4^+$ ions, causing a steep decrease in conductance up to the equivalence point $x$. Beyond $x$, excess $\\text{NH}_4\\text{OH}$ is weakly ionised (further suppressed by common ion $\\text{NH}_4^+$), so conductance remains almost constant."
+    },
+    {
+      "qNo": 34,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Chemical Kinetics",
+      "questionText": "The reaction $\\text{H}_2(g) + 2\\text{ICl}(g) \\to 2\\text{HCl}(g) + \\text{I}_2(g)$ is experimentally found to be first-order in $\\text{H}_2$ and first-order in $\\text{ICl}$. Which of the following proposed mechanisms is consistent with the rate law?\n\n**Mechanism I:** $\\text{H}_2(g) + 2\\text{ICl}(g) \\to 2\\text{HCl}(g) + \\text{I}_2(g)$ (single step)\n\n**Mechanism II:**\nStep 1: $\\text{H}_2(g) + \\text{ICl}(g) \\xrightarrow{\\text{slow}} \\text{HCl}(g) + \\text{HI}(g)$\nStep 2: $\\text{HI}(g) + \\text{ICl}(g) \\xrightarrow{\\text{fast}} \\text{HCl}(g) + \\text{I}_2(g)$",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "I only"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "II only"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Both I and II"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Neither I nor II"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.008,
+            "y": 0.322,
+            "w": 0.455,
+            "h": 0.26
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Mechanism I is a single elementary step that would give $\\text{Rate} = k[\\text{H}_2][\\text{ICl}]^2$, contradicting the observed rate law. In Mechanism II, the slow (rate-determining) step gives $\\text{Rate} = k[\\text{H}_2][\\text{ICl}]$, which matches the experimental rate law and sums to the overall equation."
+    },
+    {
+      "qNo": 35,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "d & f Block Elements",
+      "questionText": "Match the compounds given in Column I with their properties/uses given in Column II.",
+      "figureSlice": {
+        "pageNumber": 5,
+        "rect": {
+          "x": 0.05,
+          "y": 0.62,
+          "w": 0.39,
+          "h": 0.135
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{I} \\to \\text{Q};\\ \\text{II} \\to \\text{P};\\ \\text{III} \\to \\text{S};\\ \\text{IV} \\to \\text{R}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{I} \\to \\text{S};\\ \\text{II} \\to \\text{Q};\\ \\text{III} \\to \\text{R};\\ \\text{IV} \\to \\text{P}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{I} \\to \\text{S};\\ \\text{II} \\to \\text{Q};\\ \\text{III} \\to \\text{R};\\ \\text{IV} \\to \\text{P}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{I} \\to \\text{P};\\ \\text{II} \\to \\text{Q};\\ \\text{III} \\to \\text{R};\\ \\text{IV} \\to \\text{S}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.008,
+            "y": 0.585,
+            "w": 0.455,
+            "h": 0.248
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "$\\text{CuCl}_2\\cdot 2\\text{H}_2\\text{O}$ contains $\\text{Cu}^{2+}$ ($d^9$) and is green & paramagnetic (Q); $\\text{Cu}_2\\text{Cl}_2$ contains $\\text{Cu}^+$ ($d^{10}$) and is colourless & diamagnetic (P); $\\text{CuO}$ is black & basic (S); $\\text{AgBr}$ is photosensitive and used in photography (R)."
+    },
+    {
+      "qNo": 36,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Co-ordination Compounds",
+      "questionText": "Which of the following complex ions does NOT show optical activity?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$[\\text{Pt}(\\text{Br})(\\text{Cl})(\\text{I})(\\text{NO}_2)(\\text{H}_2\\text{O})(\\text{NH}_3)]$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{cis}-[\\text{Co}(\\text{en})_2\\text{Cl}_2]^+$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{cis}-[\\text{Co}(\\text{en})(\\text{NH}_3)_2\\text{Cl}_2]^+$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$[\\text{Co}(\\text{NH}_3)_4\\text{Cl}_2]^+$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.008,
+            "y": 0.838,
+            "w": 0.455,
+            "h": 0.082
+          }
+        },
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.535,
+            "y": 0.085,
+            "w": 0.26,
+            "h": 0.045
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Both cis and trans isomers of $[\\text{Co}(\\text{NH}_3)_4\\text{Cl}_2]^+$ ($\\text{MA}_4\\text{B}_2$ type) possess planes of symmetry, making them superimposable on their mirror images and hence optically inactive."
+    },
+    {
+      "qNo": 37,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "d & f Block Elements",
+      "questionText": "Which of the following statements is FALSE?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "In the $3d$ series, there is a regular increase in the first ionisation enthalpy from left to right."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "The negative value of $E^\\circ(\\text{M}^{2+}/\\text{M})$ decreases in the order $\\text{Ti} > \\text{Mn} > \\text{Cr} > \\text{Fe}$."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Decrease in metallic radius coupled with increase in atomic mass results in a general increase in density from $\\text{Ti}$ to $\\text{Cu}$."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Higher oxidation states are favoured by heavier elements in groups of the $d$-block."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.495,
+            "y": 0.135,
+            "w": 0.47,
+            "h": 0.228
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "In the $3d$ transition series, the first ionisation enthalpy does NOT increase regularly from left to right; there are notable irregularities due to exchange energy and $3d$/$4s$ orbital energies (e.g., $\\text{Cr} < \\text{V}$ and $\\text{Cu} < \\text{Ni}$). Hence statement (A) is false."
+    },
+    {
+      "qNo": 38,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Solutions",
+      "questionText": "Select the incorrect choice among the following:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\Delta S_{\\text{mix}}$ is generally positive."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\Delta G_{\\text{mix}}$ of ideal solutions is always negative."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Solutions with $\\Delta H_{\\text{mix}} = (+)$ show positive deviation from Raoult's law."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "An azeotrope contains only one component formed as a definite union of two liquids and its composition does not change with pressure."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.495,
+            "y": 0.365,
+            "w": 0.47,
+            "h": 0.172
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "An azeotrope is a constant-boiling mixture (not a chemical compound) of two or more liquids, and its composition DOES change when the external pressure is changed. Hence (D) is incorrect."
+    },
+    {
+      "qNo": 39,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Electrochemistry",
+      "questionText": "How much will the reduction potential of a hydrogen electrode change when its solution initially at $\\text{pH} = 0$ is neutralised to $\\text{pH} = 7$?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Increase by $0.059\\text{ V}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Decrease by $0.059\\text{ V}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Increase by $0.41\\text{ V}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Decrease by $0.41\\text{ V}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.495,
+            "y": 0.54,
+            "w": 0.47,
+            "h": 0.115
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "For the hydrogen electrode at $298\\text{ K}$ and $P_{\\text{H}_2} = 1\\text{ bar}$, $E_{\\text{H}^+/\\text{H}_2} = -0.059\\,\\text{pH}$. At $\\text{pH} = 0$, $E = 0\\text{ V}$; at $\\text{pH} = 7$, $E = -0.059 \\times 7 = -0.413\\text{ V}$. Thus the reduction potential decreases by $0.41\\text{ V}$."
+    },
+    {
+      "qNo": 40,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Chemical Kinetics",
+      "questionText": "For the reversible reaction $2\\text{A}(g) + \\text{B}(g) \\rightleftharpoons 3\\text{C}(g) + \\text{D}(g)$ with $\\Delta H^\\circ_{\\text{reaction}} = +\\text{ve}$, consider the following statements:\n(I) $r_f = k_f[\\text{A}]^2[\\text{B}]$ and $r_b = k_b[\\text{C}]^3[\\text{D}]$\n(II) Increasing temperature shifts the equilibrium in the forward direction.\n(III) $K_{\\text{eq}(P)} = \\frac{(n_C)^3(n_D)}{(n_A)^2(n_B)} \\times \\left(\\frac{P_T}{n_T}\\right)^{\\Delta n}$, where $\\Delta n = 1$.\n(IV) Adding an inert gas at constant pressure shifts the reaction forward and changes the equilibrium constant.\nWhich of the above statements are correct?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Only I and II are correct"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "All are correct"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Only II and III are correct"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "II, III and IV are correct"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.495,
+            "y": 0.66,
+            "w": 0.47,
+            "h": 0.258
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "(I) is not necessarily true unless the reaction is elementary. (II) is true because the reaction is endothermic ($\\Delta H^\\circ > 0$). (III) is true since $\\Delta n_g = (3+1) - (2+1) = 1$. (IV) is false because adding inert gas does not change $K_{\\text{eq}}$ (which depends only on temperature). Hence only II and III are correct."
+    },
+    {
+      "qNo": 41,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Co-ordination Compounds",
+      "questionText": "**Statement I:** In the complex $[\\text{Co}(\\text{NH}_3)_5(\\text{CO}_3)]\\text{Cl}$, the oxidation state of cobalt is $+3$.\n\n**Statement II:** Carbonate ligand is a monodentate bivalent anion in this complex.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Both Statement I and Statement II are correct."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Statement I is correct, but Statement II is incorrect."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Statement I is incorrect, but Statement II is correct."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Both Statement I and Statement II are incorrect."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.05,
+            "y": 0.1,
+            "w": 0.44,
+            "h": 0.195
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Let oxidation state of Co be $x$: $x + 5(0) + (-2) + (-1) = 0 \\implies x = +3$ (Statement I is correct). Since cobalt has coordination number 6 and five sites are occupied by $\\text{NH}_3$, the $\\text{CO}_3^{2-}$ ligand binds through one oxygen atom as a monodentate bivalent anion (Statement II is correct)."
+    },
+    {
+      "qNo": 42,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Electrochemistry",
+      "questionText": "Which is/are correct among the following?\nGiven the half-cell emfs: $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = 0.337\\text{ V}$, $E^\\circ_{\\text{Cu}^{+}/\\text{Cu}} = 0.521\\text{ V}$.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{Cu}^{+1}$ disproportionates"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{Cu}$ and $\\text{Cu}^{2+}$ comproportionate"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$E^\\circ_{\\text{Cu}/\\text{Cu}^{2+}} + E^\\circ_{\\text{Cu}^{+1}/\\text{Cu}}$ is positive"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "(1) and (3) both"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.05,
+            "y": 0.3,
+            "w": 0.44,
+            "h": 0.155
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "From $\\Delta G^\\circ$ additivity, $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}^+} = 2(0.337) - 0.521 = 0.153\\text{ V}$. For disproportionation $2\\text{Cu}^+ \\to \\text{Cu} + \\text{Cu}^{2+}$, $E^\\circ_{\\text{cell}} = 0.521 - 0.153 = +0.368\\text{ V} > 0$, so $\\text{Cu}^+$ disproportionates (1 is correct). Also $E^\\circ_{\\text{Cu}/\\text{Cu}^{2+}} + E^\\circ_{\\text{Cu}^+/\\text{Cu}} = -0.337 + 0.521 = +0.184\\text{ V} > 0$ (3 is correct). Thus both (1) and (3)."
+    },
+    {
+      "qNo": 43,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Chemical Kinetics",
+      "questionText": "The rate constant $K_1$ of a reaction is found to be double that of rate constant $K_2$ of another reaction. The relationship between corresponding activation energies of the two reactions at the same temperature ($E_1$ and $E_2$) can be represented as:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$E_1 > E_2$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$E_1 < E_2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$E_1 = E_2$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Cannot be determined"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.05,
+            "y": 0.46,
+            "w": 0.445,
+            "h": 0.165
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "By the Arrhenius equation, $K = A e^{-E_a/RT}$. Since the pre-exponential (frequency) factors $A_1$ and $A_2$ of the two different reactions are unknown, knowing $K_1 = 2K_2$ alone is insufficient to compare $E_1$ and $E_2$."
+    },
+    {
+      "qNo": 44,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "d & f Block Elements",
+      "questionText": "**Assertion:** The colour of the solutions of $\\text{V}^{2+}$ ions and $\\text{Cr}^{3+}$ ions in water is similar.\n\n**Reason:** $\\text{V}^{2+}$ and $\\text{Cr}^{3+}$ each has three unpaired electrons and both have $d^3$ configuration.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Both assertion and reason are correct, and reason is the correct explanation for the assertion."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Both assertion and reason are correct, but reason is not the correct explanation for the assertion."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "The assertion is incorrect, but reason is correct."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Both assertion and reason are incorrect."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.05,
+            "y": 0.635,
+            "w": 0.45,
+            "h": 0.215
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Both $\\text{V}^{2+}$ ($[\\text{Ar}]3d^3$) and $\\text{Cr}^{3+}$ ($[\\text{Ar}]3d^3$) are isoelectronic $d^3$ ions with three unpaired electrons, producing similar violet-coloured hydrated complexes $[\\text{M}(\\text{H}_2\\text{O})_6]^{n+}$ via analogous $d$-$d$ transitions."
+    },
+    {
+      "qNo": 45,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Solutions",
+      "questionText": "Two liquids $\\text{A}$ and $\\text{B}$ are mixed at temperature $T$ in a certain ratio to form an ideal solution. It is found that the partial pressure of $\\text{A}$, i.e., $P_A$ is equal to $P_B$. What is the total pressure of the liquid mixture in terms of $P_A^0$ and $P_B^0$? ($P_A^0$ and $P_B^0$ are vapour pressures of liquids $\\text{A}$ and $\\text{B}$ in their pure state)",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{P_A^0 P_B^0}{P_A^0 + P_B^0}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{2P_A^0 P_B^0}{P_A^0 + P_B^0}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{2P_A^0}{P_A^0 + P_B^0}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{2P_B^0}{P_A^0 + P_B^0}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.53,
+            "y": 0.1,
+            "w": 0.44,
+            "h": 0.205
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Let total pressure be $P_T = P_A + P_B$. Since $P_A = P_B$, we have $P_A = P_B = \\frac{P_T}{2}$. By Raoult's law, $x_A = \\frac{P_A}{P_A^0} = \\frac{P_T}{2P_A^0}$ and $x_B = \\frac{P_B}{P_B^0} = \\frac{P_T}{2P_B^0}$. Using $x_A + x_B = 1$: $\\frac{P_T}{2}\\left(\\frac{1}{P_A^0} + \\frac{1}{P_B^0}\\right) = 1 \\implies P_T = \\frac{2P_A^0 P_B^0}{P_A^0 + P_B^0}$."
+    },
+    {
+      "qNo": 46,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Electrochemistry",
+      "questionText": "The conductivity of $0.1\\text{ N NaOH}$ solution is $0.022\\text{ S cm}^{-1}$. When an equal volume of $0.1\\text{ N HCl}$ solution is added, the conductivity of the resultant solution is decreased to $0.005\\text{ S cm}^{-1}$. The equivalent conductivity (in $\\text{S cm}^2\\text{ equivalent}^{-1}$) of $\\text{NaCl}$ solution is $x \\times 10^2$. The value of $x$ is ______.",
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.53,
+            "y": 0.312,
+            "w": 0.445,
+            "h": 0.13
+          }
+        }
+      ],
+      "correctInteger": 1,
+      "solution": "Mixing equal volumes of $0.1\\text{ N NaOH}$ and $0.1\\text{ N HCl}$ completely neutralises both to form $\\text{NaCl}$ solution of normality $N = \\frac{0.1}{2} = 0.05\\text{ N}$. Equivalent conductivity is $\\Lambda_{\\text{eq}} = \\frac{1000\\kappa}{N} = \\frac{1000 \\times 0.005}{0.05} = 100 = 1 \\times 10^2\\text{ S cm}^2\\text{ eq}^{-1}$, so $x = 1$."
+    },
+    {
+      "qNo": 47,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Chemical Kinetics",
+      "questionText": "In a gaseous phase reaction $\\text{A}_{2(g)} \\to \\text{B}_{(g)} + \\frac{1}{2}\\text{C}_{(g)}$, the increase in pressure from $100\\text{ mm}$ to $120\\text{ mm}$ is noticed in $5\\text{ minutes}$. The average rate of disappearance of $\\text{A}_2$ in $\\text{mm min}^{-1}$ is ______.",
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.53,
+            "y": 0.448,
+            "w": 0.445,
+            "h": 0.098
+          }
+        }
+      ],
+      "correctInteger": 8,
+      "solution": "Let the drop in partial pressure of $\\text{A}_2$ in $5\\text{ min}$ be $p$. Then $P_{\\text{A}_2} = 100 - p$, $P_B = p$, $P_C = \\frac{p}{2}$. Total pressure $P_T = (100 - p) + p + \\frac{p}{2} = 100 + \\frac{p}{2} = 120 \\implies p = 40\\text{ mm}$. Average rate of disappearance of $\\text{A}_2 = \\frac{40}{5} = 8\\text{ mm min}^{-1}$."
+    },
+    {
+      "qNo": 48,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "d & f Block Elements",
+      "questionText": "How many of the following arrangements represent the correct order of the property stated against it?\n(i) $\\text{V}^{2+} < \\text{Cr}^{2+} < \\text{Mn}^{2+} < \\text{Fe}^{2+}$ : paramagnetic behaviour\n(ii) $\\text{Ni}^{2+} < \\text{Co}^{2+} < \\text{Fe}^{2+} < \\text{Mn}^{2+}$ : ionic size\n(iii) $\\text{Co}^{3+} < \\text{Fe}^{3+} < \\text{Cr}^{3+} < \\text{Sc}^{3+}$ : stability in aqueous solution\n(iv) $\\text{Sc} < \\text{Ti} < \\text{Cr} < \\text{Mn}$ : number of oxidation states",
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.53,
+            "y": 0.55,
+            "w": 0.455,
+            "h": 0.148
+          }
+        }
+      ],
+      "correctInteger": 3,
+      "solution": "(i) Unpaired electrons are $\\text{V}^{2+}(3), \\text{Cr}^{2+}(4), \\text{Mn}^{2+}(5), \\text{Fe}^{2+}(4)$ — incorrect because $\\text{Mn}^{2+} > \\text{Fe}^{2+}$. (ii) Ionic radius decreases across the series $\\text{Mn}^{2+} > \\text{Fe}^{2+} > \\text{Co}^{2+} > \\text{Ni}^{2+}$ — correct. (iii) Stability of $+3$ state in water increases as $E^\\circ_{M^{3+}/M^{2+}}$ becomes less positive: $\\text{Co}^{3+} < \\text{Fe}^{3+} < \\text{Cr}^{3+} < \\text{Sc}^{3+}$ — correct. (iv) Number of oxidation states increases from $\\text{Sc}$ to $\\text{Mn}$ — correct. Total = $3$."
+    },
+    {
+      "qNo": 49,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Co-ordination Compounds",
+      "questionText": "The number of geometrical isomers for $[\\text{PdCl}_3\\text{Br}(\\text{SCN})(\\text{NO}_2)]^{2-}$ is ______.",
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.53,
+            "y": 0.7,
+            "w": 0.45,
+            "h": 0.052
+          }
+        }
+      ],
+      "correctInteger": 4,
+      "solution": "The complex is of the octahedral type $[\\text{Ma}_3\\text{bcd}]$. It has $1$ facial (fac) geometrical isomer (all three $\\text{Cl}$ mutually cis) and $3$ meridional (mer) geometrical isomers (two $\\text{Cl}$ trans, while the third $\\text{Cl}$ is trans to either $\\text{Br}$, $\\text{SCN}$, or $\\text{NO}_2$). Total geometrical isomers $= 1 + 3 = 4$."
+    },
+    {
+      "qNo": 50,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Solutions",
+      "questionText": "After addition of $\\text{Hg}_2(\\text{NO}_3)_2$ to water, the freezing point of the aqueous solution is decreased to $-5.58^\\circ\\text{C}$. Then the molality of the resultant solution is ______ (assuming that $\\text{Hg}_2(\\text{NO}_3)_2$ is completely ionised, $K_f$ of water $= 1.86\\text{ K kg mol}^{-1}$).",
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.53,
+            "y": 0.755,
+            "w": 0.455,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctInteger": 1,
+      "solution": "Mercurous nitrate dissociates as $\\text{Hg}_2(\\text{NO}_3)_2 \\to \\text{Hg}_2^{2+} + 2\\text{NO}_3^-$, giving van't Hoff factor $i = 3$. Using $\\Delta T_f = i K_f m$: $5.58 = 3 \\times 1.86 \\times m \\implies m = \\frac{5.58}{5.58} = 1\\text{ mol kg}^{-1}$."
+    },
+    {
+      "qNo": 51,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Matrices",
+      "questionText": "Let $A = \\begin{bmatrix} 1 & 1 \\\\ 0 & 1 \\end{bmatrix}$ and $B = \\begin{bmatrix} b_1 & b_2 \\\\ b_3 & b_4 \\end{bmatrix}$. If $10A^{10} + \\text{adj}(A^{10}) = B$, then $b_1 + b_2 + b_3 + b_4$ is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$91$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$92$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$111$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$112$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.008,
+            "y": 0.13,
+            "w": 0.455,
+            "h": 0.092
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "By induction, $A^n = \\begin{bmatrix} 1 & n \\\\ 0 & 1 \\end{bmatrix}$, so $A^{10} = \\begin{bmatrix} 1 & 10 \\\\ 0 & 1 \\end{bmatrix}$ and $\\text{adj}(A^{10}) = \\begin{bmatrix} 1 & -10 \\\\ 0 & 1 \\end{bmatrix}$. Thus $B = 10\\begin{bmatrix} 1 & 10 \\\\ 0 & 1 \\end{bmatrix} + \\begin{bmatrix} 1 & -10 \\\\ 0 & 1 \\end{bmatrix} = \\begin{bmatrix} 11 & 90 \\\\ 0 & 11 \\end{bmatrix}$. Sum of elements $= 11 + 90 + 0 + 11 = 112$."
+    },
+    {
+      "qNo": 52,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Matrices",
+      "questionText": "Let $S$ be the set of all real matrices $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ such that $a + d = 2$ and $A^T = A^2 - 2A$. Then $S$",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "has exactly two elements."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "has exactly four elements."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "is an empty set."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "has exactly one element."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.008,
+            "y": 0.22,
+            "w": 0.455,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "By the Cayley-Hamilton theorem for a $2 \\times 2$ matrix, $A^2 - (a+d)A + |A|I = 0$. Since $a + d = 2$, $A^2 - 2A = -|A|I$. Thus $A^T = -|A|I$, which forces $b = c = 0$ and $a = d = -|A| = -ad = -a^2$. From $a + d = 2$ we get $a = 1$, which contradicts $a = -a^2$. Hence $S = \\emptyset$."
+    },
+    {
+      "qNo": 53,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Relations and Functions",
+      "questionText": "If $f(x)$ is a function defined on the set of non-negative integers and having co-domain also as the set of non-negative integers, given that:\n(i) $x - f(x) = 20\\left[\\dfrac{x}{20}\\right] - 80\\left[\\dfrac{f(x)}{80}\\right]$\n(ii) $1990 < f(2020) < 2050$.\nThen a possible value of $f(2020)$ is (where $[\\cdot]$ denotes the greatest integer function):",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2000$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2020$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2040$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$2050$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.008,
+            "y": 0.348,
+            "w": 0.455,
+            "h": 0.195
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Rearranging (i) gives $x - 20\\left[\\frac{x}{20}\\right] = f(x) - 80\\left[\\frac{f(x)}{80}\\right]$. Substituting $x = 2020$: LHS $= 2020 - 20(101) = 0$. Thus $f(2020) = 80\\left[\\frac{f(2020)}{80}\\right]$, meaning $f(2020)$ must be divisible by $80$. The only multiple of $80$ in $(1990, 2050)$ is $25 \\times 80 = 2000$."
+    },
+    {
+      "qNo": 54,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Inverse Trigonometric Functions",
+      "questionText": "The solution set of the inequality $\\tan^{-1}x + \\sin^{-1}x \\ge \\dfrac{\\pi}{2}$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$[-1, 1]$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\left[\\sqrt{\\dfrac{\\sqrt{5}-1}{4}},\\ 1\\right]$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\left[\\sqrt{\\dfrac{\\sqrt{5}-1}{2}},\\ 1\\right]$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\left[\\dfrac{\\sqrt{5}-1}{2},\\ 1\\right]$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.008,
+            "y": 0.548,
+            "w": 0.455,
+            "h": 0.148
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Domain is $x \\in [-1, 1]$. Rewriting: $\\tan^{-1}x \\ge \\frac{\\pi}{2} - \\sin^{-1}x = \\cos^{-1}x$. Clearly $x > 0$, so both sides lie in $[0, \\pi/2)$. Taking $\\tan$ on both sides: $x \\ge \\frac{\\sqrt{1-x^2}}{x} \\implies x^2 \\ge \\sqrt{1-x^2} \\implies x^4 + x^2 - 1 \\ge 0 \\implies x^2 \\ge \\frac{\\sqrt{5}-1}{2}$. Hence $x \\in \\left[\\sqrt{\\frac{\\sqrt{5}-1}{2}},\\ 1\\right]$."
+    },
+    {
+      "qNo": 55,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Inverse Trigonometric Functions",
+      "questionText": "If $x_1$ and $x_2$ are the roots of the equation $\\log_{\\pi}\\left((\\sin^{-1}x)(\\cos^{-1}x)\\right) = \\log_{\\sqrt{\\pi}}\\left(\\dfrac{\\pi}{\\sqrt{18}}\\right)$ for $x \\in (0, 1)$, then the value of $\\tan^{-1}(x_1^2 + x_2^2)$ is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\dfrac{\\pi}{3}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{\\pi}{4}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{\\pi}{6}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{\\pi}{8}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.008,
+            "y": 0.698,
+            "w": 0.455,
+            "h": 0.155
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Since $\\log_{\\sqrt{\\pi}}\\left(\\frac{\\pi}{\\sqrt{18}}\\right) = \\log_{\\pi}\\left(\\frac{\\pi^2}{18}\\right)$, we have $(\\sin^{-1}x)(\\cos^{-1}x) = \\frac{\\pi^2}{18}$. With $\\sin^{-1}x + \\cos^{-1}x = \\frac{\\pi}{2}$, the values of $\\sin^{-1}x$ are $\\frac{\\pi}{6}$ and $\\frac{\\pi}{3}$, giving $x_1 = \\frac{1}{2}$ and $x_2 = \\frac{\\sqrt{3}}{2}$. Thus $x_1^2 + x_2^2 = \\frac{1}{4} + \\frac{3}{4} = 1$, and $\\tan^{-1}(1) = \\frac{\\pi}{4}$."
+    },
+    {
+      "qNo": 56,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Limit",
+      "questionText": "Let $f(x)$ and $g(x)$ be differentiable functions on $(-\\infty, \\infty)$ and let $f'(x)$ and $g'(x)$ denote derivatives of $f(x)$ and $g(x)$ respectively. If $f(0) = \\frac{1}{2}$, $g(0) = \\frac{1}{3}$, $f'(0) = 1$ and $g'(0) = 2$, then the value of $\\lim_{x \\to 0} \\dfrac{2f(2x^2 + 3x) - 1}{3g(x) - 1}$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\dfrac{1}{3}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{1}{4}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.008,
+            "y": 0.855,
+            "w": 0.455,
+            "h": 0.062
+          }
+        },
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.545,
+            "y": 0.105,
+            "w": 0.42,
+            "h": 0.155
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "At $x = 0$, the limit has the $\\frac{0}{0}$ indeterminate form since $2f(0) - 1 = 0$ and $3g(0) - 1 = 0$. Applying L'Hôpital's rule: $\\lim_{x \\to 0} \\frac{2f'(2x^2+3x)(4x+3)}{3g'(x)} = \\frac{2 f'(0) \\cdot 3}{3 g'(0)} = \\frac{2(1)(3)}{3(2)} = 1$."
+    },
+    {
+      "qNo": 57,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Determinants",
+      "questionText": "If $n \\ge 3$ is even and $\\Delta_r = \\begin{vmatrix} {}^{n-2}C_{r-2} & {}^{n-2}C_{r-1} & {}^{n-2}C_r \\\\ -3 & 1 & 1 \\\\ 2 & -1 & 0 \\end{vmatrix}$, then $\\sum_{r=2}^{n} (-2)^r \\Delta_r$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2n - 1$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2n + 1$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2n$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$3^n$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.502,
+            "y": 0.262,
+            "w": 0.455,
+            "h": 0.112
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "By linearity of determinants in the first row, $\\sum_{r=2}^{n} (-2)^r \\Delta_r$ has first-row entries: $a_{11} = \\sum_{k=0}^{n-2} (-2)^{k+2}\\binom{n-2}{k} = 4(1-2)^{n-2} = 4$ (as $n$ is even); $a_{12} = \\sum_{r=2}^{n-1} (-2)^r\\binom{n-2}{r-1} = -2\\left[(1-2)^{n-2} - 1\\right] = 0$; $a_{13} = \\sum_{r=2}^{n-2} (-2)^r\\binom{n-2}{r} = (1-2)^{n-2} - 1 + 2(n-2) = 2n - 4$. Expanding along row 1 gives $4(0 + 1) - 0 + (2n - 4)(3 - 2) = 4 + 2n - 4 = 2n$."
+    },
+    {
+      "qNo": 58,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Relations and Functions",
+      "questionText": "If the fractional parts of $\\dfrac{1}{x}$ and $x^2$ are equal for some $x \\in (\\sqrt{2}, \\sqrt{3})$, then the value of $x^4 - \\dfrac{3}{x}$ is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$0$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$1$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$5$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$10$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.502,
+            "y": 0.378,
+            "w": 0.455,
+            "h": 0.102
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "For $x \\in (\\sqrt{2}, \\sqrt{3})$, $x^2 \\in (2, 3) \\implies \\{x^2\\} = x^2 - 2$, and $\\frac{1}{x} \\in (0, 1) \\implies \\{\\frac{1}{x}\\} = \\frac{1}{x}$. Equating gives $x^2 - 2 = \\frac{1}{x} \\implies x^3 - 2x - 1 = 0 \\implies (x+1)(x^2 - x - 1) = 0$. Since $x > 0$, $x^2 = x + 1$ and $\\frac{1}{x} = x - 1$. Therefore, $x^4 - \\frac{3}{x} = (x+1)^2 - 3(x-1) = x^2 - x + 4 = 1 + 4 = 5$."
+    },
+    {
+      "qNo": 59,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Application of Derivatives",
+      "questionText": "If $f'(x^2 - 4x + 3) > 0$ for all $x \\in (2, 3)$, then $f(\\sin x)$ is increasing in:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$x \\in \\mathbb{R}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$x \\in \\bigcup_{n \\in I} \\left(2n\\pi,\\ (4n+1)\\dfrac{\\pi}{2}\\right)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$x \\in \\bigcup_{n \\in I} \\left((4n-1)\\dfrac{\\pi}{2},\\ 2n\\pi\\right)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$x \\in \\phi$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.502,
+            "y": 0.488,
+            "w": 0.455,
+            "h": 0.155
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "For $x \\in (2, 3)$, $t = x^2 - 4x + 3 = (x-2)^2 - 1$ takes all values in $(-1, 0)$, so $f'(t) > 0$ for $t \\in (-1, 0)$. Now $\\frac{d}{dx}f(\\sin x) = f'(\\sin x)\\cos x > 0$ requires $\\sin x \\in (-1, 0)$ and $\\cos x > 0$, which is the fourth quadrant: $x \\in \\bigcup_{n \\in I}\\left((4n-1)\\frac{\\pi}{2},\\ 2n\\pi\\right)$."
+    },
+    {
+      "qNo": 60,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Application of Derivatives",
+      "questionText": "A point on the hypotenuse of a right angled triangle is at distances $a$ and $b$ from the sides of the triangle. If the minimum length of the hypotenuse is $(a^{k/3} + b^{k/3})^{3/2}$, then $k =$",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$4$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$5$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.502,
+            "y": 0.648,
+            "w": 0.455,
+            "h": 0.112
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Let the hypotenuse make angle $\\theta$ with the base. Its length is $L(\\theta) = a\\sec\\theta + b\\csc\\theta$. Setting $L'(\\theta) = a\\sec\\theta\\tan\\theta - b\\csc\\theta\\cot\\theta = 0$ gives $\\tan^3\\theta = \\frac{b}{a} \\implies \\tan\\theta = (b/a)^{1/3}$. Substituting back yields $L_{\\min} = (a^{2/3} + b^{2/3})^{3/2}$, so $k = 2$."
+    },
+    {
+      "qNo": 61,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Continuity and Differentiability",
+      "questionText": "Consider the following statements and state them as true/false:\n$S_1 : \\dfrac{d^2x}{dy^2} = \\left(-\\dfrac{d^2y}{dx^2}\\right)\\left(\\dfrac{dy}{dx}\\right)^{-3}$\n$S_2 : \\dfrac{d^2y}{dx^2} = \\left(-\\dfrac{d^2x}{dy^2}\\right)\\left(\\dfrac{dy}{dx}\\right)^{-3}$\n$S_3 :$ If $f(x)g(x)$ is discontinuous at $x = a$, then $f(x)$ and $g(x)$ are discontinuous at $x = a$.\n$S_4 :$ If $f(x)$ is continuous in $[a, b]$ and differentiable in $(a, b)$ such that $f'(c) \\ne 0$ for any $c \\in (a, b)$, then $f(a) \\ne f(b)$.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "TTFF"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "FTFT"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "TFFT"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "TFFF"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.502,
+            "y": 0.762,
+            "w": 0.455,
+            "h": 0.16
+          }
+        },
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.088,
+            "y": 0.082,
+            "w": 0.415,
+            "h": 0.102
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "$S_1$ is True: $\\frac{d^2x}{dy^2} = \\frac{d}{dx}\\left(\\frac{1}{dy/dx}\\right)\\frac{dx}{dy} = -\\frac{d^2y/dx^2}{(dy/dx)^3}$. $S_2$ is False because $\\frac{d^2y}{dx^2} = -\\frac{d^2x}{dy^2}\\left(\\frac{dy}{dx}\\right)^{+3}$ (not $-3$). $S_3$ is False since only one of $f, g$ need be discontinuous. $S_4$ is True by the contrapositive of Rolle's theorem. Thus TFFT."
+    },
+    {
+      "qNo": 62,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Determinants",
+      "questionText": "If $\\Delta = \\begin{vmatrix} abc & b^2c & c^2b \\\\ abc & c^2a & ca^2 \\\\ abc & a^2b & b^2a \\end{vmatrix} = 0$ ($a, b, c \\in \\mathbb{R}$ and $a \\ne b \\ne c \\ne 0$), then the value of $3(a + b + c)$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$3$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$0$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$1$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.045,
+            "y": 0.18,
+            "w": 0.455,
+            "h": 0.115
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Factor $abc$ from column 1, multiply rows 1, 2, 3 by $a, b, c$ respectively (dividing outside by $abc$), then factor $abc$ from columns 2 and 3: $\\Delta = (abc)^2 \\begin{vmatrix} a & b & c \\\\ b & c & a \\\\ c & a & b \\end{vmatrix} = -(abc)^2(a+b+c)(a^2+b^2+c^2-ab-bc-ca) = 0$. Since $a, b, c$ are distinct and non-zero, $a + b + c = 0$, so $3(a + b + c) = 0$."
+    },
+    {
+      "qNo": 63,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Relations and Functions",
+      "questionText": "Let $P$ be the relation on the domain from the set of all real numbers such that $P = \\{(a, b) : \\sec^2 a - \\tan^2 b = 1\\}$. Then $P$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Reflexive and symmetric but not transitive"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Reflexive and transitive but not symmetric"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Symmetric and transitive but not reflexive"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "An equivalence relation"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.05,
+            "y": 0.298,
+            "w": 0.455,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Using $\\sec^2 a = 1 + \\tan^2 a$, the condition $\\sec^2 a - \\tan^2 b = 1$ simplifies to $\\tan^2 a = \\tan^2 b$. Equality of a function value ($g(a) = g(b)$) is always reflexive, symmetric, and transitive, hence an equivalence relation."
+    },
+    {
+      "qNo": 64,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Application of Derivatives",
+      "questionText": "Let $k$ and $K$ be the minimum and the maximum values of the function $f(x) = \\dfrac{(1+x)^{0.6}}{1 + x^{0.6}}$ in $[0, 1]$ respectively, then the ordered pair $(k, K)$ is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$(2^{-0.4},\\ 1)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$(2^{-0.4},\\ 2^{0.6})$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$(2^{-0.6},\\ 1)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$(1,\\ 2^{0.6})$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.05,
+            "y": 0.425,
+            "w": 0.455,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Differentiating $\\ln f(x)$: $\\frac{f'(x)}{f(x)} = \\frac{0.6}{1+x} - \\frac{0.6 x^{-0.4}}{1+x^{0.6}} = \\frac{0.6(1 - x^{-0.4})}{(1+x)(1+x^{0.6})} < 0$ for all $x \\in (0, 1)$. Thus $f(x)$ is strictly decreasing on $[0, 1]$: maximum $K = f(0) = 1$, minimum $k = f(1) = \\frac{2^{0.6}}{2} = 2^{-0.4}$."
+    },
+    {
+      "qNo": 65,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Limit",
+      "questionText": "Let $f : \\mathbb{R}^+ \\to \\mathbb{R}^+$ be a function satisfying the relation $f(x \\cdot f(y)) = f(xy) + x$ for all $x, y \\in \\mathbb{R}^+$. If $\\lim_{x \\to 0} \\left(\\dfrac{(f(x))^{1/3} - 1}{(f(x))^{1/2} - 1}\\right) = \\lambda$, then $\\lambda f\\left(\\dfrac{1}{2}\\right) =$",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\dfrac{3}{2}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.05,
+            "y": 0.572,
+            "w": 0.455,
+            "h": 0.155
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Setting $x = 1$ gives $f(f(y)) = f(y) + 1$, which is satisfied by $f(t) = t + 1$ (verifying: $f(x(y+1)) = xy + x + 1 = f(xy) + x$). As $x \\to 0$, $f(x) = x + 1 \\to 1$, so $\\lambda = \\lim_{x \\to 0} \\frac{(1+x)^{1/3}-1}{(1+x)^{1/2}-1} = \\frac{1/3}{1/2} = \\frac{2}{3}$. Since $f(1/2) = \\frac{3}{2}$, we get $\\lambda f(1/2) = \\frac{2}{3} \\times \\frac{3}{2} = 1$."
+    },
+    {
+      "qNo": 66,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Inverse Trigonometric Functions",
+      "questionText": "**Statement-1:** $\\sin^{-1}\\left(\\dfrac{1}{\\sqrt{e}}\\right) > \\tan^{-1}\\left(\\dfrac{1}{\\sqrt{\\pi}}\\right)$\n\n**Statement-2:** $\\sin^{-1}x > \\tan^{-1}y$ for $x > y$, $\\forall\\ x, y \\in (0, 1)$.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Statement-1 is True, Statement-2 is True; Statement-2 is a correct explanation for Statement-1."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Statement-1 is True, Statement-2 is True; Statement-2 is not a correct explanation for Statement-1."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Statement-1 is True, Statement-2 is False."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Statement-1 is False, Statement-2 is True."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.05,
+            "y": 0.728,
+            "w": 0.455,
+            "h": 0.195
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "For all $u \\in (0, 1)$, $\\sin^{-1}u > u > \\tan^{-1}u$. Therefore, if $1 > x > y > 0$, then $\\sin^{-1}x > \\sin^{-1}y > \\tan^{-1}y$ (Statement-2 is true). Since $e < \\pi$, we have $1 > \\frac{1}{\\sqrt{e}} > \\frac{1}{\\sqrt{\\pi}} > 0$, so Statement-1 follows directly from Statement-2."
+    },
+    {
+      "qNo": 67,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Application of Derivatives",
+      "questionText": "The set of all values of the real parameter '$a$' for which the inequality $x^6 - 6x^5 + 12x^4 + ax^3 + 12x^2 - 6x + 1 \\ge 0$ is satisfied for all real $x$, is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$[-12, 37]$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$[-12, 38]$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$[-17, 14]$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$[-17, 35]$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.075,
+            "w": 0.455,
+            "h": 0.1
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "At $x = 0$, $1 \\ge 0$ holds. Let $t = x + \\frac{1}{x}$ and $g(t) = t^3 - 6t^2 + 9t + 12$. Dividing by $x^3$: for $x > 0$ ($t \\ge 2$), $g(t) + a \\ge 0 \\implies a \\ge -\\min_{t \\ge 2} g(t) = -g(3) = -12$. For $x < 0$ ($t \\le -2$), dividing by $x^3 < 0$ gives $g(t) + a \\le 0 \\implies a \\le -\\max_{t \\le -2} g(t) = -g(-2) = -(-38) = 38$. Hence $a \\in [-12, 38]$."
+    },
+    {
+      "qNo": 68,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Matrices",
+      "questionText": "Let $A$ and $B$ be two $n \\times n$ matrices such that $A + B = AB$, then:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$AB = I_n$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$A = I_n$ or $B = I_n$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$AB = BA$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$A = B$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.178,
+            "w": 0.455,
+            "h": 0.088
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "From $A + B = AB$, we write $AB - A - B + I_n = I_n \\implies (A - I_n)(B - I_n) = I_n$. Thus $(A - I_n)$ and $(B - I_n)$ are inverses of each other and therefore commute: $(B - I_n)(A - I_n) = I_n \\implies BA - B - A + I_n = I_n \\implies BA = A + B = AB$."
+    },
+    {
+      "qNo": 69,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Relations and Functions",
+      "questionText": "If $f(x) = 1 + |x - 1|$, $-1 \\le x \\le 3$ and $g(x) = 2 - |x + 1|$, $-2 \\le x \\le 2$, then choose the appropriate option.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$f \\circ g(x) = x - 1$ for $x \\in (0, 1)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$f \\circ f(x) = x$ for $x \\in (-1, 1)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$g \\circ g(x) = x$ for $x \\in (-1, 2)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "All of these"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.27,
+            "w": 0.455,
+            "h": 0.17
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "For $x \\in (-1, 2)$, $x + 1 > 0$ so $g(x) = 2 - (x + 1) = 1 - x \\in (-1, 2)$. Since $g(x) + 1 = 2 - x > 0$, we obtain $g(g(x)) = 2 - (g(x) + 1) = 2 - (2 - x) = x$. Meanwhile for $x \\in (-1, 1)$, $f(x) = 2 - x \\in (1, 3)$, so $f(f(x)) = 1 + |(2-x)-1| = 2 - x \\ne x$."
+    },
+    {
+      "qNo": 70,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Continuity and Differentiability",
+      "questionText": "Let $f$ be a polynomial function such that $f(3x) = f'(x)f''(x)$ for all $x \\in \\mathbb{R}$. Then:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$f(2) - f'(2) + f''(2) = 10$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$f''(2) - f(2) = 4$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$f''(2) - f'(2) = 0$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$f(2) + f'(2) = 28$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.44,
+            "w": 0.455,
+            "h": 0.13
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Comparing degrees: $n = (n-1) + (n-2) \\implies n = 3$. Let $f(x) = ax^3 + bx^2 + cx + d$. Equating coefficients of $x^3$: $27a = (3a)(6a) = 18a^2 \\implies a = \\frac{3}{2}$. Matching lower powers gives $b = c = d = 0$, so $f(x) = \\frac{3}{2}x^3$, $f'(x) = \\frac{9}{2}x^2$, $f''(x) = 9x$. At $x = 2$: $f'(2) = 18$ and $f''(2) = 18$, so $f''(2) - f'(2) = 0$."
+    },
+    {
+      "qNo": 71,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Limit",
+      "questionText": "If $f(x) = \\begin{vmatrix} \\sin x & \\cos x & \\tan x \\\\ x^3 & x^2 & x \\\\ 2x & 1 & 1 \\end{vmatrix}$, then $\\lim_{x \\to 0} \\dfrac{f(x)}{x^2}$ is ______.",
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.575,
+            "w": 0.455,
+            "h": 0.085
+          }
+        }
+      ],
+      "correctInteger": 1,
+      "solution": "Expanding along the first row: $f(x) = \\sin x(x^2 - x) - \\cos x(x^3 - 2x^2) + \\tan x(x^3 - 2x^3)$. Dividing by $x^2$ and taking $x \\to 0$: $\\lim_{x \\to 0}\\left[\\frac{\\sin x}{x}(x - 1) - \\cos x(x - 2) - x\\tan x\\right] = 1(-1) - 1(-2) - 0 = 1$."
+    },
+    {
+      "qNo": 72,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Relations and Functions",
+      "questionText": "If $f : [1, 10] \\to [1, 10]$ is a non-decreasing function and $g : [1, 10] \\to [1, 10]$ is a non-increasing function, and $h(x) = f \\circ g(x)$ with $h(1) = 1$, then $h(7) =$ ______.",
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.662,
+            "w": 0.455,
+            "h": 0.068
+          }
+        }
+      ],
+      "correctInteger": 1,
+      "solution": "Since $g$ is non-increasing and $f$ is non-decreasing, $h(x) = f(g(x))$ is non-increasing on $[1, 10]$. Thus $h(7) \\le h(1) = 1$. Since the co-domain of $f$ is $[1, 10]$, we also have $h(7) \\ge 1$. Therefore, $h(7) = 1$."
+    },
+    {
+      "qNo": 73,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Inverse Trigonometric Functions",
+      "questionText": "If $\\tan\\left(\\sum_{r=1}^{n} \\tan^{-1}\\left(\\dfrac{2r - 1}{(r^2 + r + 1)(r^2 - r + 1) - 2r^3}\\right)\\right) = 961$, then the value of $n$ is equal to ($n \\in \\mathbb{N}$) ______.",
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.732,
+            "w": 0.455,
+            "h": 0.072
+          }
+        }
+      ],
+      "correctInteger": 31,
+      "solution": "Simplifying the denominator: $(r^4 + r^2 + 1) - 2r^3 = 1 + (r^2 - r)^2 = 1 + r^2(r - 1)^2$. Since $2r - 1 = r^2 - (r - 1)^2$, each term telescopes to $\\tan^{-1}(r^2) - \\tan^{-1}((r - 1)^2)$. Summing from $r = 1$ to $n$ gives $\\tan^{-1}(n^2) - \\tan^{-1}(0) = \\tan^{-1}(n^2)$. Thus $\\tan(\\tan^{-1}(n^2)) = n^2 = 961 \\implies n = 31$."
+    },
+    {
+      "qNo": 74,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Continuity and Differentiability",
+      "questionText": "Let $f$ be a polynomial function such that $f(3x) = f'(x) \\cdot f''(x)$ for all $x \\in \\mathbb{R}$. Then $f''(2)$ equals ______.",
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.805,
+            "w": 0.455,
+            "h": 0.058
+          }
+        }
+      ],
+      "correctInteger": 18,
+      "solution": "As shown in Q70, the non-trivial polynomial satisfying $f(3x) = f'(x)f''(x)$ is $f(x) = \\frac{3}{2}x^3$. Hence $f''(x) = 9x$, and $f''(2) = 18$."
+    },
+    {
+      "qNo": 75,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Continuity and Differentiability",
+      "questionText": "If the function $f(x) = 4x^5 + 3x^3 + 2x^2 + e^{x/7}$ and $g(x) = f^{-1}(x)$, then the value of $g'(1)$ is ______.",
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.53,
+            "y": 0.865,
+            "w": 0.455,
+            "h": 0.05
+          }
+        }
+      ],
+      "correctInteger": 7,
+      "solution": "Note that $f(0) = e^0 = 1$, so $g(1) = f^{-1}(1) = 0$. Differentiating $f$: $f'(x) = 20x^4 + 9x^2 + 4x + \\frac{1}{7}e^{x/7} \\implies f'(0) = \\frac{1}{7}$. By the inverse function derivative rule, $g'(1) = \\frac{1}{f'(g(1))} = \\frac{1}{f'(0)} = 7$."
+    }
+  ]
+}
