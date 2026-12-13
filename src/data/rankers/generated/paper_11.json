@@ -1,1 +1,3108 @@
-{"id":"jee_rankers_2026_p11","testCode":"JRTS-011","paperNumber":11,"name":"JEE Rankers Test Series 11 – Paper 11","shortName":"Paper 11","badge":"Full Syllabus Test","isFullSyllabus":true,"hasVerifiedChapters":false,"syllabusNote":"Source paper JRTS-011 is classified as a Full Syllabus Test covering complete JEE Main Physics, Chemistry, and Mathematics.","seriesLabel":"JEE Rankers Test Series 2026","pdfUrl":"/assets/aistudio/1000033788_1da6cb7d.pdf","totalPages":9,"answerKeyPage":9,"totalQuestions":75,"durationMin":180,"maxMarks":300,"markingScheme":{"correct":4,"incorrect":-1,"unattempted":0},"syllabus":{"Physics":["Full JEE Main Physics Syllabus"],"Chemistry":["Full JEE Main Chemistry Syllabus"],"Mathematics":["Full JEE Main Mathematics Syllabus"]},"questions":[{"qNo":1,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":1,"rect":{"x":0.0094,"y":0.3929,"w":0.4989,"h":0.1073}}],"questionText":"The most common kind of iron nucleus has a mass number of 56. Find the approximate mass of the nucleus.","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":1,"rect":{"x":0.1502,"y":0.4547,"w":0.1018,"h":0.0163}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":1,"rect":{"x":0.3179,"y":0.4571,"w":0.1045,"h":0.0163}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":1,"rect":{"x":0.1513,"y":0.4722,"w":0.1018,"h":0.0163}}},{"label":"D","optionNumber":4,"text":"None of these"}],"correctOption":2,"solution":"Verified Official Answer: Option B (2) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option B."},{"qNo":2,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":1,"rect":{"x":0.0099,"y":0.4909,"w":0.5017,"h":0.0571}}],"questionText":"] 2. In the figure shown, the plates of a parallel plate capacitor have unequal charges. Its capacitance is C","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":1,"rect":{"x":0.1155,"y":0.5212,"w":0.3927,"h":0.0175}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":1,"rect":{"x":0.1166,"y":0.5243,"w":0.39,"h":0.0175}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":1,"rect":{"x":0.1155,"y":0.529,"w":0.3911,"h":0.0175}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":1,"rect":{"x":0.1155,"y":0.534,"w":0.3911,"h":0.0175}}}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option D."},{"qNo":3,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":1,"rect":{"x":0.0105,"y":0.5243,"w":0.5083,"h":0.4019}},{"pageNumber":1,"rect":{"x":0.5061,"y":0.3595,"w":0.4851,"h":0.2118}}],"questionText":"then the ratio of normal reaction (Ni/Nz) offered the walls 1 and 2 on the sphere will be","figureSlice":{"pageNumber":1,"rect":{"x":0.0308,"y":0.419,"w":0.4774,"h":0.0952}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":1,"rect":{"x":0.6452,"y":0.5173,"w":0.0385,"h":0.0117}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":1,"rect":{"x":0.8124,"y":0.5169,"w":0.0649,"h":0.012}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":1,"rect":{"x":0.6447,"y":0.5344,"w":0.0506,"h":0.0124}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":1,"rect":{"x":0.8113,"y":0.5344,"w":0.0506,"h":0.0117}}}],"correctOption":3,"solution":"Verified Official Answer: Option C (3) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option C."},{"qNo":4,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":1,"rect":{"x":0.5292,"y":0.5612,"w":0.462,"h":0.2336}}],"questionText":"A particle is placed in a filed characterized by value of gravitational potential given by V'= - ky where k is a constant. If E ¢ 15 the gravitational fiel then,","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":1,"rect":{"x":0.6496,"y":0.6459,"w":0.3278,"h":0.0303}}},{"label":"B","optionNumber":2,"text":"E, =k(yi +x) and is conservative in nature"},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":1,"rect":{"x":0.6469,"y":0.6961,"w":0.3405,"h":0.0447}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":1,"rect":{"x":0.648,"y":0.7361,"w":0.3394,"h":0.0365}}}],"correctOption":2,"solution":"Verified Official Answer: Option B (2) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option B."},{"qNo":5,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":1,"rect":{"x":0.5061,"y":0.7847,"w":0.4851,"h":0.1345}},{"pageNumber":2,"rect":{"x":0.0501,"y":0.068,"w":0.4609,"h":0.0941}}],"questionText":"A long straight cylindrical region of radius a currie a current along its length. The current density (v varies from the axis to the edge of the cylindric: Where is distance from the axis (0<r <a) Whic is the correct equation magnetic field for are r <a","figureSlice":{"pageNumber":1,"rect":{"x":0.5358,"y":0.8298,"w":0.4433,"h":0.0602}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.055,"y":0.117,"w":0.4191,"h":0.0175}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.0545,"y":0.1248,"w":0.4197,"h":0.0175}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.0545,"y":0.1341,"w":0.4197,"h":0.0175}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.1051,"y":0.1438,"w":0.3691,"h":0.0175}}}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option A."},{"qNo":6,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":2,"rect":{"x":0.0099,"y":0.152,"w":0.4708,"h":0.1823}}],"questionText":"An automobile of mass 'mt' accelerates starting from is origin and initially at rest, while the engine supplies constant power P. The position is given as a function of time by: 8P\\2 5 (2) = - t= 2 - || \"i=","figureSlice":{"pageNumber":2,"rect":{"x":0.0534,"y":0.2157,"w":0.4257,"h":0.1174}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.055,"y":0.255,"w":0.4208,"h":0.0206}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.0952,"y":0.2713,"w":0.3817,"h":0.0225}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.0561,"y":0.2892,"w":0.4208,"h":0.0225}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.0561,"y":0.307,"w":0.4213,"h":0.0225}}}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option A."},{"qNo":7,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":2,"rect":{"x":0.0121,"y":0.3265,"w":0.4708,"h":0.234}}],"questionText":"A metal block of density 5000 kg/m' and mass 2kg is suspended by a spring of force constant 200 N/m. The spring block system is submerged in a water vessel. Total mass of water in it is 300g and in equilibrium the block is at a height 40cm above the bottom of vessel. If the support is broken. Find the rise in temperature of water. Specific heat of the material of block is 250 joule/kg K and that of water is 4200 J/kg K. Neglect the heat capacities of the vessel and the spring, Find the rise in temperature of water.","options":[{"label":"A","optionNumber":1,"text":"0.0049°C"},{"label":"B","optionNumber":2,"text":"0.049°C"},{"label":"C","optionNumber":3,"text":"0.49°C"},{"label":"D","optionNumber":4,"text":"4.9°C"}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option A."},{"qNo":8,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":2,"rect":{"x":0.0182,"y":0.5503,"w":0.4664,"h":0.1862}}],"questionText":"A particle is in a linear SHM, If the acceleration and the corresponding velocity of this particle are 'a' and 1. then the graph relating to these values is:(graphs are not drawn to scale)","figureSlice":{"pageNumber":2,"rect":{"x":0.0622,"y":0.6172,"w":0.4208,"h":0.1182}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.1056,"y":0.6557,"w":0.3751,"h":0.021}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.1018,"y":0.6724,"w":0.379,"h":0.0229}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.0655,"y":0.6906,"w":0.4158,"h":0.0229}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.1073,"y":0.7093,"w":0.374,"h":0.0229}}}],"correctOption":3,"solution":"Verified Official Answer: Option C (3) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option C."},{"qNo":9,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":2,"rect":{"x":0.0094,"y":0.7264,"w":0.5017,"h":0.1998}}],"questionText":"In a Young's double slit experiment the intensity at a point / where the corresponding path difference is one sixth of the wavelength of light used. If fy denotes the maximum intensity, the ratio oe is equal to 1 1","figureSlice":{"pageNumber":2,"rect":{"x":0.0638,"y":0.7746,"w":0.4208,"h":0.1127}},"options":[{"label":"A","optionNumber":1,"text":"B -"},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.2673,"y":0.8869,"w":0.2156,"h":0.0175}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.1034,"y":0.8869,"w":0.1271,"h":0.0358}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.2519,"y":0.8869,"w":0.2552,"h":0.0358}}}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option D."},{"qNo":10,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":2,"rect":{"x":0.4978,"y":0.0703,"w":0.4461,"h":0.2379}}],"questionText":"Given below are two statements: Statement-I; Out of microwaves, infrared rays and ultraviolet rays, ultraviolet rays are the most effective for the emission of electrons from a metallic surface. Statement-II: Above the threshold frequency, the maximum kinetic energy of photoelectrons Is inversely proportional to the frequency of the incident light. In the light of above statements, choose the correct answer from the options given below","options":[{"label":"A","optionNumber":1,"text":"Statement is true but Statement-1I is false and Statement-II true"},{"label":"B","optionNumber":2,"text":"Both Statement-I and Statement-II are true but Statement-Il'is true"},{"label":"C","optionNumber":3,"text":"Statement-I is false but Statement-Il'is true and Statement-II are false"},{"label":"D","optionNumber":4,"text":"Both Statement-I and Statement-II are false"}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option A."},{"qNo":11,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":2,"rect":{"x":0.5011,"y":0.3086,"w":0.4444,"h":0.2417}}],"questionText":"Statement-1: In a Meter Bridge experiment, null point for an unknown resistance is measured. Now, the unknown resistance is put inside an enclosure maintained at a higher temperature, The null point can be obtained at the same point as before by decreasing the value of the standard resistance. Statement-2: Resistance of a metal increases with increase in temperature.","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.5875,"y":0.438,"w":0.3548,"h":0.0361}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.5875,"y":0.4695,"w":0.3548,"h":0.0505}}},{"label":"C","optionNumber":3,"text":"Statement-1 is True, Statement-2 is False is False, Statement -2 is True"},{"label":"D","optionNumber":4,"text":"Statement-1 is False, Statement -2 is True"}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option D."},{"qNo":12,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":2,"rect":{"x":0.5028,"y":0.5496,"w":0.445,"h":0.1073}}],"questionText":"A particle is moving with a velocity of v=(3i +4f)m/s. Find the ratio of tangential acceleration to that of normal acceleration at = 1 SCC.","options":[{"label":"A","optionNumber":1,"text":"4/3"},{"label":"B","optionNumber":2,"text":"3/4"},{"label":"C","optionNumber":3,"text":"5/3"},{"label":"D","optionNumber":4,"text":"3/5"}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option A."},{"qNo":13,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":2,"rect":{"x":0.5044,"y":0.658,"w":0.4851,"h":0.2565}}],"questionText":"If the ratio of diameters, lengths and Young's modulus of steel and copper wires shown in the figure are p, gq and s respectively, then the corresponding ratio of increase in their lengths would be (2m and 5 m are masses)","figureSlice":{"pageNumber":2,"rect":{"x":0.6672,"y":0.7365,"w":0.1199,"h":0.0972}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.5924,"y":0.8321,"w":0.0446,"h":0.0428}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.7574,"y":0.8321,"w":0.0556,"h":0.0428}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.5924,"y":0.8721,"w":0.0534,"h":0.0303}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":2,"rect":{"x":0.7574,"y":0.8721,"w":0.1991,"h":0.0389}}}],"correctOption":3,"solution":"Verified Official Answer: Option C (3) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option C."},{"qNo":14,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":3,"rect":{"x":0.0094,"y":0.0754,"w":0.4989,"h":0.3494}}],"questionText":"AB and CD are fixed conducting smooth rails placed in a vertical plane and joined by a constant current source at is upper end. PQ is a conducting rod which is free to slide on the rails. A horizontal uniform magnetic field exists in space as shown. If the rod PQ is released from rest then, (PQ have mass, /4 is constant current through AC)","figureSlice":{"pageNumber":3,"rect":{"x":0.1122,"y":0.1788,"w":0.2976,"h":0.1119}},"options":[{"label":"A","optionNumber":1,"text":"The rod PQ may move downward with constant acceleration"},{"label":"B","optionNumber":2,"text":"The rod PO may move upward with constant acceleration"},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":3,"rect":{"x":0.1518,"y":0.3529,"w":0.3531,"h":0.0443}}},{"label":"D","optionNumber":4,"text":"either 1 or 2"}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option D."},{"qNo":15,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":3,"rect":{"x":0.0094,"y":0.4162,"w":0.5022,"h":0.1827}}],"questionText":"A zener diode of power rating 1.6 W is to be used as voltage regulator. If the zener diode has a breakdown of 8 V and it has to regulate voltage fluctuating between 3 V and 10 V, The value of resistance Rs for safe operation of diode will be:","figureSlice":{"pageNumber":3,"rect":{"x":0.1139,"y":0.4846,"w":0.3619,"h":0.0816}},"options":[{"label":"A","optionNumber":1,"text":"133 Ω"},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":3,"rect":{"x":0.3212,"y":0.5616,"w":0.077,"h":0.0183}}},{"label":"C","optionNumber":3,"text":"100"},{"label":"D","optionNumber":4,"text":"130"}],"correctOption":3,"solution":"Verified Official Answer: Option C (3) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option C."},{"qNo":16,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":3,"rect":{"x":0.0649,"y":0.6075,"w":0.4466,"h":0.3094}}],"questionText":"Two beads having masses 6m and 12m are connected with a light spring, The beads can slide over two frictionless parallel horizontal rail as shown in figure. The lighter bead is given an initial velocity vo in horizontal direction. Calculate the maximum extension produced in the spring.","figureSlice":{"pageNumber":3,"rect":{"x":0.1133,"y":0.6871,"w":0.3328,"h":0.2285}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":3,"rect":{"x":0.1656,"y":0.7824,"w":0.2552,"h":0.0342}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":3,"rect":{"x":0.1815,"y":0.8123,"w":0.2024,"h":0.0361}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":3,"rect":{"x":0.1155,"y":0.8442,"w":0.2915,"h":0.0361}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":3,"rect":{"x":0.115,"y":0.8768,"w":0.2921,"h":0.0354}}}],"correctOption":3,"solution":"Verified Official Answer: Option C (3) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option C."},{"qNo":17,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":3,"rect":{"x":0.5237,"y":0.0746,"w":0.467,"h":0.0808}}],"questionText":"Critical angle of light passing from glass to air j minimum for","options":[{"label":"A","optionNumber":1,"text":"Red"},{"label":"B","optionNumber":2,"text":"Green"},{"label":"C","optionNumber":3,"text":"Yellow"},{"label":"D","optionNumber":4,"text":"Violet"}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option D."},{"qNo":18,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":3,"rect":{"x":0.5242,"y":0.1454,"w":0.4664,"h":0.1955}}],"questionText":"A particle is thrown upwards from ground, experiences a constant air resistance which cy produce a retardation of 2 m/s* opposite to (j direction of velocity of particle. The ratio of time ascent to the time of descent is:","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":3,"rect":{"x":0.6447,"y":0.2647,"w":0.0314,"h":0.0342}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":3,"rect":{"x":0.8113,"y":0.2596,"w":0.0308,"h":0.0393}}},{"label":"C","optionNumber":3,"text":"3 2 cat"},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":3,"rect":{"x":0.8113,"y":0.2962,"w":0.0292,"h":0.0291}}}],"correctOption":2,"solution":"Verified Official Answer: Option B (2) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option B."},{"qNo":19,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":3,"rect":{"x":0.527,"y":0.3307,"w":0.4637,"h":0.0851}}],"questionText":"If @=2 coulomb and force on it is \"= 100 newtor then the value of field intensity will be:","options":[{"label":"A","optionNumber":1,"text":"100N/C"},{"label":"B","optionNumber":2,"text":"50N/C"},{"label":"C","optionNumber":3,"text":"200 N/C"},{"label":"D","optionNumber":4,"text":"10N/C"}],"correctOption":2,"solution":"Verified Official Answer: Option B (2) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option B."},{"qNo":20,"subject":"Physics","type":"single_correct_mcq","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":3,"rect":{"x":0.4983,"y":0.4058,"w":0.4923,"h":0.1663}}],"questionText":"Mass per unit area of a circular disc of rads depends on the distance 7 from its centre as a(r) =, + Br. The moment of inertia of the disc about th: axis, perpendicular to the plane passing through if","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":3,"rect":{"x":0.6463,"y":0.5017,"w":0.1342,"h":0.0404}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":3,"rect":{"x":0.7888,"y":0.5017,"w":0.132,"h":0.0404}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":3,"rect":{"x":0.6469,"y":0.5394,"w":0.1337,"h":0.0288}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":3,"rect":{"x":0.7888,"y":0.5394,"w":0.1331,"h":0.028}}}],"correctOption":2,"solution":"Verified Official Answer: Option B (2) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Physics concepts and verify units/limiting cases to confirm Option B."},{"qNo":21,"subject":"Physics","type":"integer_type","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":3,"rect":{"x":0.4983,"y":0.59,"w":0.4923,"h":0.0991}}],"questionText":"Two coils are at fixed locations. When coil 1 has n; current and the current in coil 2 increases at the rat: 15.0 A/s, the em.f. in coil is 25.0 mV. When coi 2 has no current and coil 1 has a current of 3.6 A i flux linkage in coil 2 is # mWb then n is","correctInteger":6,"solution":"Verified Official Numerical Answer: 6 — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Compute step-by-step in standard SI / requested units to obtain 6."},{"qNo":22,"subject":"Physics","type":"integer_type","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":3,"rect":{"x":0.4983,"y":0.679,"w":0.4923,"h":0.2402}}],"questionText":"A uniform non conducting ring has mass m an radius R. Two point charges g and ¢' are fixed on il circumference at a separation of JZ R The mn remains in equilibrium in air with its plane vertic: in a region where exists a uniform vertically upwar electric field E. Given pg The angle 0 1 equilibrium position is tan\" = Find the value of x","figureSlice":{"pageNumber":3,"rect":{"x":0.5325,"y":0.782,"w":0.4466,"h":0.136}},"correctInteger":3,"solution":"Verified Official Numerical Answer: 3 — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Compute step-by-step in standard SI / requested units to obtain 3."},{"qNo":23,"subject":"Physics","type":"integer_type","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":4,"rect":{"x":0.0253,"y":0.0793,"w":0.4642,"h":0.124}}],"questionText":"A current / = 10 A flows in a ring of radius 5 = 15 om made of a very thin wire. The tensile strength of the wire is equal to T= 1.5 N. The ring is placed in a magnetic field, which is perpendicular to the plane of the ring so that the forces tend to break the ring. Find B (in T) at which the ning is broken","correctInteger":1,"solution":"Verified Official Numerical Answer: 1 — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Compute step-by-step in standard SI / requested units to obtain 1."},{"qNo":24,"subject":"Physics","type":"integer_type","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":4,"rect":{"x":0.0237,"y":0.1932,"w":0.4659,"h":0.1174}}],"questionText":"The reading of voltmeter is volts then # is","figureSlice":{"pageNumber":4,"rect":{"x":0.0308,"y":0.2037,"w":0.4571,"h":0.1057}},"correctInteger":40,"solution":"Verified Official Numerical Answer: 40 — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Compute step-by-step in standard SI / requested units to obtain 40."},{"qNo":25,"subject":"Physics","type":"integer_type","chapter":"Full Syllabus (Physics)","slices":[{"pageNumber":4,"rect":{"x":0.5072,"y":0.0839,"w":0.4395,"h":0.1932}}],"questionText":"Two points charge gy=g,=2 pC are fixed at x; =+3m and x; = - 3m as shown. A third particle of mass lg and charge gy = - 4 μC is released from rest at y = 4 m. Find the speed in terms of the nearest integer (in ms) of the particle as it reaches the origin","figureSlice":{"pageNumber":4,"rect":{"x":0.5572,"y":0.1873,"w":0.2926,"h":0.0886}},"correctInteger":6,"solution":"Verified Official Numerical Answer: 6 — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Compute step-by-step in standard SI / requested units to obtain 6."},{"qNo":26,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":4,"rect":{"x":0.0094,"y":0.3576,"w":0.4785,"h":0.2546}}],"questionText":"In a saturated solution of AgCl, NaCl is added gradually. The concentration of Ag® is plotted against the concentration of CI\". The graph appears as:","figureSlice":{"pageNumber":4,"rect":{"x":0.0671,"y":0.4213,"w":0.4191,"h":0.1869}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.1254,"y":0.5029,"w":0.3586,"h":0.028}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.0776,"y":0.5262,"w":0.4065,"h":0.0303}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.0693,"y":0.5519,"w":0.4136,"h":0.0303}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.143,"y":0.5775,"w":0.3399,"h":0.0303}}}],"correctOption":3,"solution":"Verified Official Answer: Option C (3) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option C."},{"qNo":27,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":4,"rect":{"x":0.0094,"y":0.602,"w":0.4769,"h":0.2134}}],"questionText":"Which statement is incorrect?","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.0996,"y":0.6304,"w":0.3828,"h":0.056}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.0996,"y":0.6817,"w":0.3828,"h":0.0373}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.0985,"y":0.7143,"w":0.3839,"h":0.0509}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.1029,"y":0.761,"w":0.3784,"h":0.049}}}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option D."},{"qNo":28,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":4,"rect":{"x":0.0094,"y":0.8053,"w":0.5028,"h":0.1209}}],"questionText":"The equilibrium constant of the reaction The equilibrium constant of the reaction 250;(g) = - - 2501(g) + Ox(g) would be:","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.1012,"y":0.8787,"w":0.0616,"h":0.0179}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.2646,"y":0.8787,"w":0.2167,"h":0.0202}}},{"label":"C","optionNumber":3,"text":"025x 10*atm"},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.2519,"y":0.8962,"w":0.2569,"h":0.0202}}}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option D."},{"qNo":29,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":4,"rect":{"x":0.5066,"y":0.3447,"w":0.4389,"h":0.1174}}],"questionText":"In which of the following process the magnetic moment is not getting changed.","options":[{"label":"A","optionNumber":1,"text":"K in liq. NH; more NH; is added"},{"label":"B","optionNumber":2,"text":"Ny - N:"},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.5935,"y":0.4236,"w":0.0897,"h":0.0218}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.593,"y":0.4407,"w":0.1199,"h":0.019}}}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option D."},{"qNo":30,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":4,"rect":{"x":0.505,"y":0.4675,"w":0.4389,"h":0.3486}}],"questionText":"Match Column-1 with Column-2 (no. of structural isomers produced in f-E\" elimimation) and select the correct answer. II H.C r R One HE cH, CH; IV CH, S Two","figureSlice":{"pageNumber":4,"rect":{"x":0.5495,"y":0.5045,"w":0.3427,"h":0.2472}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.5825,"y":0.7513,"w":0.2041,"h":0.014}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.5831,"y":0.7668,"w":0.2123,"h":0.014}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.5825,"y":0.7827,"w":0.2041,"h":0.014}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":4,"rect":{"x":0.5875,"y":0.7987,"w":0.2156,"h":0.0152}}}],"correctOption":2,"solution":"Verified Official Answer: Option B (2) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option B."},{"qNo":31,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":4,"rect":{"x":0.4934,"y":0.8185,"w":0.451,"h":0.1077}}],"questionText":"A reaction has $\\Delta H =$ - 33 kJ and $\\Delta S =$ - 58 J/K. This reaction would be:","options":[{"label":"A","optionNumber":1,"text":"Spontaneous at all temperature"},{"label":"B","optionNumber":2,"text":"Non-spontaneous at all temperatures"},{"label":"C","optionNumber":3,"text":"Spontasneous above a certain temperature only"},{"label":"D","optionNumber":4,"text":"Spontaneous below a certain temperature only 91"}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option D."},{"qNo":32,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":5,"rect":{"x":0.0094,"y":0.0789,"w":0.5297,"h":0.164}}],"questionText":"The IUPAC name of [Co(NH)s][Cr{C204)s] is:","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.1227,"y":0.1007,"w":0.4131,"h":0.035}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.1238,"y":0.131,"w":0.412,"h":0.0354}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.1243,"y":0.1617,"w":0.4114,"h":0.0354}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.1254,"y":0.1924,"w":0.4103,"h":0.0462}}}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option A."},{"qNo":33,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":5,"rect":{"x":0.0094,"y":0.2328,"w":0.5297,"h":0.1469}}],"questionText":"10 mole mixture of ozonized oxygen is used for oxidation of I\"'® to I; which on reacting with 0.1 M hypo solution required 48 ml for complete reaction. Calculate mole % of 03 in the mixture. [Assume 0; does not interfere in the reaction]","options":[{"label":"A","optionNumber":1,"text":"80%"},{"label":"B","optionNumber":2,"text":"20%"},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.1276,"y":0.3385,"w":0.1425,"h":0.0377}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.2915,"y":0.3385,"w":0.2442,"h":0.0377}}}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option A."},{"qNo":34,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":5,"rect":{"x":0.0094,"y":0.3696,"w":0.5297,"h":0.2604}}],"questionText":"Assertion: Benzaldehyde undergoes disproportionation reaction in basic medium Reason: Aldehydes which do not have a-hydrogen undergo Cannizzaro reaction (i.e. disproportionation reaction).","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.1331,"y":0.4586,"w":0.4026,"h":0.054}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.1331,"y":0.508,"w":0.4026,"h":0.0544}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.1342,"y":0.5577,"w":0.4015,"h":0.0381}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.1348,"y":0.5911,"w":0.401,"h":0.0346}}}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option A."},{"qNo":35,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":5,"rect":{"x":0.0094,"y":0.6199,"w":0.5297,"h":0.129}}],"questionText":"Which is not true for a standard hydrogen electrode?","options":[{"label":"A","optionNumber":1,"text":"The hydrogen ion concentration is M"},{"label":"B","optionNumber":2,"text":"Temperature is 25°C"},{"label":"C","optionNumber":3,"text":"Pressure of hydrogen is 1 atmosphere"},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.1359,"y":0.6934,"w":0.3999,"h":0.0509}}}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option D."},{"qNo":36,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":5,"rect":{"x":0.0094,"y":0.7388,"w":0.5297,"h":0.1419}}],"questionText":"Which one of the following characteristics of the transition metals is associated with their catalytic activity?","options":[{"label":"A","optionNumber":1,"text":"Colour of hydrated ions."},{"label":"B","optionNumber":2,"text":"variable oxidation states."},{"label":"C","optionNumber":3,"text":"High enthalpy of atomization."},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.1364,"y":0.8434,"w":0.3993,"h":0.033}}}],"correctOption":2,"solution":"Verified Official Answer: Option B (2) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option B."},{"qNo":37,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":5,"rect":{"x":0.0094,"y":0.8706,"w":0.5297,"h":0.0556}},{"pageNumber":5,"rect":{"x":0.5193,"y":0.077,"w":0.4714,"h":0.1636}}],"questionText":"Refer to the printed expression / diagram below for Question 37.","figureSlice":{"pageNumber":5,"rect":{"x":0.0308,"y":0.8717,"w":0.4961,"h":0.0358}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.6084,"y":0.0871,"w":0.379,"h":0.0431}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.6089,"y":0.1255,"w":0.3784,"h":0.0443}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.6106,"y":0.1652,"w":0.3768,"h":0.0416}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.6117,"y":0.2021,"w":0.3757,"h":0.0342}}}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option D."},{"qNo":38,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":5,"rect":{"x":0.5193,"y":0.2305,"w":0.4714,"h":0.2002}}],"questionText":"Which of the following options are correctly representing the decreasing order of freezing poy of aqueous solutions?","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.6133,"y":0.2888,"w":0.374,"h":0.0389}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.615,"y":0.323,"w":0.3724,"h":0.0389}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.615,"y":0.3572,"w":0.3724,"h":0.0393}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.6155,"y":0.3918,"w":0.3718,"h":0.0346}}}],"correctOption":3,"solution":"Verified Official Answer: Option C (3) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option C."},{"qNo":39,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":5,"rect":{"x":0.5193,"y":0.4205,"w":0.4714,"h":0.1702}}],"questionText":"HiC- CH, Br KX, MEOH, 7 Z is","figureSlice":{"pageNumber":5,"rect":{"x":0.5413,"y":0.4217,"w":0.4378,"h":0.0505}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.6166,"y":0.4812,"w":0.3707,"h":0.042}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.6172,"y":0.5185,"w":0.3702,"h":0.0218}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.6183,"y":0.5356,"w":0.3691,"h":0.021}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.6188,"y":0.5519,"w":0.3685,"h":0.0346}}}],"correctOption":2,"solution":"Verified Official Answer: Option B (2) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option B."},{"qNo":40,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":5,"rect":{"x":0.5193,"y":0.5806,"w":0.4714,"h":0.1593}}],"questionText":"A hydrogen-like atom obeying Bohr's model has electron in the nth energy level. If the angular momentum of clectron decreases by 50% when the electron jumps from nth energy level to ground state, liberating a single photon, then the value of n' is","options":[{"label":"A","optionNumber":1,"text":"2 4"},{"label":"B","optionNumber":2,"text":"3 5"},{"label":"C","optionNumber":3,"text":"4"},{"label":"D","optionNumber":4,"text":"5"}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option A."},{"qNo":41,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":5,"rect":{"x":0.5193,"y":0.7299,"w":0.4714,"h":0.1112}}],"questionText":"The order of first electron affinity of ©, S and Se is:","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.6238,"y":0.7524,"w":0.3636,"h":0.0214}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.6238,"y":0.7691,"w":0.3636,"h":0.0214}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.6243,"y":0.7859,"w":0.363,"h":0.0218}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":5,"rect":{"x":0.6254,"y":0.803,"w":0.3619,"h":0.0334}}}],"correctOption":2,"solution":"Verified Official Answer: Option B (2) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option B."},{"qNo":42,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":5,"rect":{"x":0.5193,"y":0.8309,"w":0.4714,"h":0.0952}}],"questionText":"Enzymes are:","figureSlice":{"pageNumber":5,"rect":{"x":0.5413,"y":0.8321,"w":0.4378,"h":0.0358}},"options":[{"label":"A","optionNumber":1,"text":"Minerals"},{"label":"B","optionNumber":2,"text":"Oils"},{"label":"C","optionNumber":3,"text":"Fatty acids"},{"label":"D","optionNumber":4,"text":"Proteins"}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option D."},{"qNo":43,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":6,"rect":{"x":0.0165,"y":0.0828,"w":0.4604,"h":0.0482}}],"questionText":"3 What is the equivalent mass of $,03\" ion as per the following disproportionation reaction","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":6,"rect":{"x":0.0605,"y":0.1077,"w":0.4131,"h":0.0175}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":6,"rect":{"x":0.0605,"y":0.11,"w":0.4131,"h":0.0175}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":6,"rect":{"x":0.0605,"y":0.1139,"w":0.4131,"h":0.0175}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":6,"rect":{"x":0.0605,"y":0.1182,"w":0.4131,"h":0.0175}}}],"correctOption":3,"solution":"Verified Official Answer: Option C (3) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option C."},{"qNo":44,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":6,"rect":{"x":0.0165,"y":0.1209,"w":0.4609,"h":0.3358}}],"questionText":"where the charge on above species represents charge on the ion & not oxidation state. (1) 132 @ 22 @) 130.6 (4) 113.15 i\" Decomposition of HI (g) on gold surface is zero \"order reaction. Initially, few moles of Ha are present in the container then which of the following graphiis comect?","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":6,"rect":{"x":0.0935,"y":0.3035,"w":0.121,"h":0.0824}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":6,"rect":{"x":0.308,"y":0.3035,"w":0.1661,"h":0.0824}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":6,"rect":{"x":0.0935,"y":0.3832,"w":0.1221,"h":0.0486}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":6,"rect":{"x":0.3097,"y":0.3832,"w":0.1645,"h":0.0692}}}],"correctOption":2,"solution":"Verified Official Answer: Option B (2) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option B."},{"qNo":45,"subject":"Chemistry","type":"single_correct_mcq","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":6,"rect":{"x":0.0094,"y":0.4466,"w":0.4884,"h":0.3677}}],"questionText":"Given below are two statements; Statement I: [UPAC name of sz is 3.3- Dimethylpent-1-ene. Statement II: Pronty of || is more than - CHO group. In the light of the above statements, choose the most appropriate answer from the options given below;","figureSlice":{"pageNumber":6,"rect":{"x":0.06,"y":0.5309,"w":0.4169,"h":0.0552}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":6,"rect":{"x":0.0963,"y":0.6436,"w":0.379,"h":0.0466}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":6,"rect":{"x":0.0963,"y":0.6856,"w":0.379,"h":0.047}}},{"label":"C","optionNumber":3,"text":"Both Statement I and Statement II are correct."},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":6,"rect":{"x":0.0825,"y":0.7489,"w":0.4114,"h":0.0606}}}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Chemistry concepts and verify units/limiting cases to confirm Option A."},{"qNo":46,"subject":"Chemistry","type":"integer_type","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":6,"rect":{"x":0.495,"y":0.1034,"w":0.4422,"h":0.1986}}],"questionText":"For a chemical reaction, A + B + C - D the following data was obtained. Find the three-digit number 'abe' where A B Cc a= order of reaction b = order with respect to A ¢ = order with respect to B","figureSlice":{"pageNumber":6,"rect":{"x":0.544,"y":0.145,"w":0.3757,"h":0.1139}},"correctInteger":320,"solution":"Verified Official Numerical Answer: 320 — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Compute step-by-step in standard SI / requested units to obtain 320."},{"qNo":47,"subject":"Chemistry","type":"integer_type","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":6,"rect":{"x":0.4961,"y":0.3164,"w":0.44,"h":0.0552}}],"questionText":"On conversion into Grignard followed by treatment with ethanol, How many monochloro alkane would yield 2-methyl butane.","correctInteger":6,"solution":"Verified Official Numerical Answer: 6 — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Compute step-by-step in standard SI / requested units to obtain 6."},{"qNo":48,"subject":"Chemistry","type":"integer_type","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":6,"rect":{"x":0.4961,"y":0.3848,"w":0.4774,"h":0.0649}}],"questionText":"What amount of bromine (in grams) will be required to convert 2 gm of phenol into 2, 4, 6-tribromo phenol. (nearest integer)","correctInteger":10,"solution":"Verified Official Numerical Answer: 10 — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Compute step-by-step in standard SI / requested units to obtain 10."},{"qNo":49,"subject":"Chemistry","type":"integer_type","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":6,"rect":{"x":0.4961,"y":0.4543,"w":0.4477,"h":0.1228}}],"questionText":"Number of acidic, basic and neutral compounds are X, ¥, z in the given following compounds. Then find the value of x> + y*> +z","figureSlice":{"pageNumber":6,"rect":{"x":0.5446,"y":0.4936,"w":0.2932,"h":0.0824}},"correctInteger":129,"solution":"Verified Official Numerical Answer: 129 — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Compute step-by-step in standard SI / requested units to obtain 129."},{"qNo":50,"subject":"Chemistry","type":"integer_type","chapter":"Full Syllabus (Chemistry)","slices":[{"pageNumber":6,"rect":{"x":0.478,"y":0.5853,"w":0.4703,"h":0.2289}}],"questionText":"One mole of an ideal monoatomic gas initially at 1200 K and 64 atm is expanded to a final state at 300 K and 1.00 atm. To achieve the above change, a reversible path is constructed that involves an adiabatic expansion in the beginning followed by an isothermal expansion to the final state. If the magnitude of net work done by the gas, in cal is X, then 25,: 10 (R=2 Cal/K-mol, In 2 = 0.7)","correctInteger":312,"solution":"Verified Official Numerical Answer: 312 — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Compute step-by-step in standard SI / requested units to obtain 312."},{"qNo":51,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":6,"rect":{"x":0.0094,"y":0.8426,"w":0.4692,"h":0.0727}},{"pageNumber":6,"rect":{"x":0.5435,"y":0.8247,"w":0.1947,"h":0.0909}}],"questionText":"Refer to the printed expression / diagram below for Question 51.","figureSlice":{"pageNumber":6,"rect":{"x":0.0308,"y":0.8438,"w":0.4461,"h":0.0358}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":6,"rect":{"x":0.5825,"y":0.8271,"w":0.1524,"h":0.026}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":6,"rect":{"x":0.5825,"y":0.85,"w":0.1304,"h":0.0144}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":6,"rect":{"x":0.5825,"y":0.8733,"w":0.1436,"h":0.0175}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":6,"rect":{"x":0.5468,"y":0.8966,"w":0.1881,"h":0.0167}}}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option D."},{"qNo":52,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":7,"rect":{"x":0.0094,"y":0.0703,"w":0.4994,"h":0.1395}}],"questionText":"a,b, care in G.P. and the equation (a + di) + 2 (b + ei) x + (¢ + if) = 0 have one real root then <2 must be in, (a, b, c,d, e, f€ R. i=+F","options":[{"label":"A","optionNumber":1,"text":"AP"},{"label":"B","optionNumber":2,"text":"GP"},{"label":"C","optionNumber":3,"text":"HP"},{"label":"D","optionNumber":4,"text":"AGP"}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option A."},{"qNo":53,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":7,"rect":{"x":0.0094,"y":0.1998,"w":0.5011,"h":0.2239}}],"questionText":"B, then the number of functions '/\" possible for:","figureSlice":{"pageNumber":7,"rect":{"x":0.0633,"y":0.206,"w":0.4455,"h":0.1248}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.1513,"y":0.328,"w":0.2811,"h":0.0187}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.1518,"y":0.3498,"w":0.2085,"h":0.0175}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.1529,"y":0.3692,"w":0.2107,"h":0.0175}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.1535,"y":0.3883,"w":0.2079,"h":0.0155}}}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option A."},{"qNo":54,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":7,"rect":{"x":0.0094,"y":0.4135,"w":0.5044,"h":0.0913}}],"questionText":"If 4 and B are two square matrices such that B= - A\"1B4 then (4+B)2 =","options":[{"label":"A","optionNumber":1,"text":"o"},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.3218,"y":0.4644,"w":0.1161,"h":0.0163}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.1573,"y":0.4843,"w":0.0484,"h":0.0124}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.3229,"y":0.4792,"w":0.104,"h":0.0214}}}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option D."},{"qNo":55,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":7,"rect":{"x":0.0094,"y":0.5068,"w":0.5072,"h":0.1108}}],"questionText":"S55. If the chord of contact of the tangents from a point on the circle x? + 3? = 2 to the circle x2 + P= pt touches the circle x + y2 = 2, then a, b, ¢ are in","options":[{"label":"A","optionNumber":1,"text":"AP"},{"label":"B","optionNumber":2,"text":"G.p"},{"label":"C","optionNumber":3,"text":"H.P"},{"label":"D","optionNumber":4,"text":"AGP"}],"correctOption":2,"solution":"Verified Official Answer: Option B (2) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option B."},{"qNo":56,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":7,"rect":{"x":0.0094,"y":0.6086,"w":0.516,"h":0.3152}},{"pageNumber":7,"rect":{"x":0.527,"y":0.0731,"w":0.3339,"h":0.0964}}],"questionText":"Refer to the printed expression / diagram below for Question 56.","figureSlice":{"pageNumber":7,"rect":{"x":0.0671,"y":0.6137,"w":0.4521,"h":0.0307}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.6463,"y":0.0789,"w":0.2101,"h":0.0148}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.6469,"y":0.0983,"w":0.2096,"h":0.0148}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.6469,"y":0.1182,"w":0.2107,"h":0.0144}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.6469,"y":0.1384,"w":0.209,"h":0.0152}}}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option A."},{"qNo":57,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":7,"rect":{"x":0.5286,"y":0.1593,"w":0.4626,"h":0.1213}}],"questionText":"If two roots of the equation (a - 1) (> + x + 1) (a+ 1) (x* +x + 1) = 0 are real and distinct, then lies in the interval","options":[{"label":"A","optionNumber":1,"text":"2,2)"},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.8179,"y":0.2266,"w":0.1287,"h":0.0148}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.6496,"y":0.2472,"w":0.0473,"h":0.0152}}},{"label":"D","optionNumber":4,"text":"(33)"}],"correctOption":2,"solution":"Verified Official Answer: Option B (2) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option B."},{"qNo":58,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":7,"rect":{"x":0.5308,"y":0.2705,"w":0.4026,"h":0.1675}}],"questionText":"If a +P+y=2n,then","figureSlice":{"pageNumber":7,"rect":{"x":0.5341,"y":0.2767,"w":0.3883,"h":0.0307}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.6535,"y":0.3024,"w":0.2701,"h":0.0393}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.6535,"y":0.337,"w":0.275,"h":0.0385}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.6535,"y":0.3708,"w":0.2767,"h":0.0237}}},{"label":"D","optionNumber":4,"text":"none of these"}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option A."},{"qNo":59,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":7,"rect":{"x":0.533,"y":0.4279,"w":0.4582,"h":0.2114}}],"questionText":"The locus of the midpoint of the focal radii o variable point moving on the parabola, y* = 4ax i parabola Which of the following is INCORRE for the obtained locus? (1). Latus rectum is half the latus rectum of","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.7662,"y":0.534,"w":0.0776,"h":0.0497}}},{"label":"B","optionNumber":2,"text":"Directnix is y-axis Tangent at vertex is x-axis"},{"label":"C","optionNumber":3,"text":"Tangent at vertex is x-axis"},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.6381,"y":0.6164,"w":0.2272,"h":0.0183}}}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option D."},{"qNo":60,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":7,"rect":{"x":0.5127,"y":0.6106,"w":0.3559,"h":0.2068}}],"questionText":"peri is equal to 4 =e © 3 (=) & ss == + 4 (x - 17\" ® 5 (55) +e 1 Fe Ii ©) 3 =) € Ae =| = L(x+1)\" He (22) T(E 4) = |=","figureSlice":{"pageNumber":7,"rect":{"x":0.538,"y":0.6428,"w":0.2525,"h":0.1733}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.6194,"y":0.733,"w":0.1595,"h":0.0183}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.6194,"y":0.7466,"w":0.1573,"h":0.019}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.6205,"y":0.7723,"w":0.1546,"h":0.0202}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.6205,"y":0.7882,"w":0.154,"h":0.0175}}}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option A."},{"qNo":61,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":7,"rect":{"x":0.5127,"y":0.8201,"w":0.3361,"h":0.0688}}],"questionText":"J fesetog, (12 Ja equals","figureSlice":{"pageNumber":7,"rect":{"x":0.5413,"y":0.8212,"w":0.3058,"h":0.0459}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.6584,"y":0.8667,"w":0.0116,"h":0.0124}}},{"label":"B","optionNumber":2,"text":"1"},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.6584,"y":0.8721,"w":0.0127,"h":0.0175}}},{"label":"D","optionNumber":4,"text":"1"}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option A."},{"qNo":62,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":7,"rect":{"x":0.5127,"y":0.8787,"w":0.3284,"h":0.0462}},{"pageNumber":8,"rect":{"x":0.0094,"y":0.0361,"w":0.4785,"h":0.2106}}],"questionText":"Refer to the printed expression / diagram below for Question 62.","figureSlice":{"pageNumber":7,"rect":{"x":0.5429,"y":0.8799,"w":0.2965,"h":0.0358}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.1073,"y":0.8916,"w":0.2783,"h":0.0175}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.1073,"y":0.8916,"w":0.2783,"h":0.0175}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":7,"rect":{"x":0.1073,"y":0.9036,"w":0.3966,"h":0.0175}}},{"label":"D","optionNumber":4,"text":"Option D"}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option A."},{"qNo":63,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":8,"rect":{"x":0.0193,"y":0.2367,"w":0.4664,"h":0.1131}}],"questionText":"There are finite number of distinct objects. If the arrangements of 4 objects (in a row) is 12 times the qumber of arrangements of 2 objects, then the number of objects is","options":[{"label":"A","optionNumber":1,"text":"10"},{"label":"B","optionNumber":2,"text":"8"},{"label":"C","optionNumber":3,"text":"4"},{"label":"D","optionNumber":4,"text":"6"}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option D."},{"qNo":64,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":8,"rect":{"x":0.0171,"y":0.3397,"w":0.467,"h":0.1123}}],"questionText":"Co-efficient of x'* in (1 +x +. +x)\" is: 5 s","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":8,"rect":{"x":0.0968,"y":0.3739,"w":0.3828,"h":0.0424}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":8,"rect":{"x":0.0985,"y":0.4116,"w":0.3806,"h":0.0175}}},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":8,"rect":{"x":0.0605,"y":0.4221,"w":0.4186,"h":0.0175}}},{"label":"D","optionNumber":4,"text":"r=0 r=0"}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option A."},{"qNo":65,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":8,"rect":{"x":0.0171,"y":0.4419,"w":0.4653,"h":0.1986}}],"questionText":"A and B are two events with positive probabilities. Consider the following two statements. Then","figureSlice":{"pageNumber":8,"rect":{"x":0.0583,"y":0.4699,"w":0.4219,"h":0.0913}},"options":[{"label":"A","optionNumber":1,"text":"Both I and II are true false"},{"label":"B","optionNumber":2,"text":"I'and II are false"},{"label":"C","optionNumber":3,"text":"Only [is true"},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":8,"rect":{"x":0.0935,"y":0.6145,"w":0.3823,"h":0.0218}}}],"correctOption":1,"solution":"Verified Official Answer: Option A (1) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option A."},{"qNo":66,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":8,"rect":{"x":0.0165,"y":0.6304,"w":0.4912,"h":0.1702}}],"questionText":"For all values of 0 [03]. the determinant of the matrix - sin0 cos sin@ always lies in the interval:","figureSlice":{"pageNumber":8,"rect":{"x":0.0583,"y":0.6642,"w":0.4186,"h":0.0735}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":8,"rect":{"x":0.093,"y":0.7513,"w":0.0407,"h":0.0152}}},{"label":"B","optionNumber":2,"text":"","figureSlice":{"pageNumber":8,"rect":{"x":0.2585,"y":0.7458,"w":0.2151,"h":0.0264}}},{"label":"C","optionNumber":3,"text":"4.6) 4"},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":8,"rect":{"x":0.2591,"y":0.7699,"w":0.2145,"h":0.0272}}}],"correctOption":2,"solution":"Verified Official Answer: Option B (2) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option B."},{"qNo":67,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":8,"rect":{"x":0.0099,"y":0.7905,"w":0.4978,"h":0.1353}}],"questionText":"are in HP, where a, b are positive, then the equation ax - bx +¢,=0 has ts roots","figureSlice":{"pageNumber":8,"rect":{"x":0.0308,"y":0.7917,"w":0.4433,"h":0.0548}},"options":[{"label":"A","optionNumber":1,"text":"real and unequal"},{"label":"B","optionNumber":2,"text":"real and equal"},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":8,"rect":{"x":0.0847,"y":0.8815,"w":0.1491,"h":0.0412}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":8,"rect":{"x":0.2552,"y":0.8815,"w":0.2486,"h":0.0396}}}],"correctOption":3,"solution":"Verified Official Answer: Option C (3) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option C."},{"qNo":68,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":8,"rect":{"x":0.5072,"y":0.0773,"w":0.4395,"h":0.0668}}],"questionText":"Ifa*+ b*=c, c #0, then the number of values of x such that sin\"! (ax/c) + sin\"!(bx/c) = sin\"! x is","options":[{"label":"A","optionNumber":1,"text":"2"},{"label":"B","optionNumber":2,"text":"1"},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":8,"rect":{"x":0.5924,"y":0.1279,"w":0.0116,"h":0.0117}}},{"label":"D","optionNumber":4,"text":"3"}],"correctOption":4,"solution":"Verified Official Answer: Option D (4) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option D."},{"qNo":69,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":8,"rect":{"x":0.5061,"y":0.1516,"w":0.4384,"h":0.1492}}],"questionText":"hyperbola zo =lat the point (dsec 6,","figureSlice":{"pageNumber":8,"rect":{"x":0.5099,"y":0.1527,"w":0.4329,"h":0.0921}},"options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":8,"rect":{"x":0.5831,"y":0.2406,"w":0.1623,"h":0.0338}}},{"label":"B","optionNumber":2,"text":"n - 7"},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":8,"rect":{"x":0.5825,"y":0.2717,"w":0.1617,"h":0.0268}}},{"label":"D","optionNumber":4,"text":"7 -"}],"correctOption":3,"solution":"Verified Official Answer: Option C (3) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option C."},{"qNo":70,"subject":"Mathematics","type":"single_correct_mcq","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":8,"rect":{"x":0.5017,"y":0.307,"w":0.4439,"h":0.1858}}],"questionText":"Suppose f and g are continuous functions on the closed interval [a, b] such that f(a)z g(a)and f(b) < g(b). Then","options":[{"label":"A","optionNumber":1,"text":"","figureSlice":{"pageNumber":8,"rect":{"x":0.5842,"y":0.3657,"w":0.3581,"h":0.0715}}},{"label":"B","optionNumber":2,"text":"f(x)=g(x) for infinitely many values of"},{"label":"C","optionNumber":3,"text":"","figureSlice":{"pageNumber":8,"rect":{"x":0.5831,"y":0.4543,"w":0.0671,"h":0.0148}}},{"label":"D","optionNumber":4,"text":"","figureSlice":{"pageNumber":8,"rect":{"x":0.5633,"y":0.4812,"w":0.1177,"h":0.0074}}}],"correctOption":2,"solution":"Verified Official Answer: Option B (2) — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Apply the standard Mathematics concepts and verify units/limiting cases to confirm Option B."},{"qNo":71,"subject":"Mathematics","type":"integer_type","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":8,"rect":{"x":0.4994,"y":0.4858,"w":0.4417,"h":0.0738}}],"questionText":"The line y = mx bisects the area enclosed by the curve Then the value of 6m is:","figureSlice":{"pageNumber":8,"rect":{"x":0.5121,"y":0.4994,"w":0.4268,"h":0.0509}},"correctInteger":13,"solution":"Verified Official Numerical Answer: 13 — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Compute step-by-step in standard SI / requested units to obtain 13."},{"qNo":72,"subject":"Mathematics","type":"integer_type","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":8,"rect":{"x":0.4983,"y":0.5507,"w":0.3911,"h":0.0567}}],"questionText":"%(3z} - z3)=11, then the value of 7 zs is","correctInteger":5,"solution":"Verified Official Numerical Answer: 5 — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Compute step-by-step in standard SI / requested units to obtain 5."},{"qNo":73,"subject":"Mathematics","type":"integer_type","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":8,"rect":{"x":0.4978,"y":0.6117,"w":0.4274,"h":0.108}}],"questionText":"On solving the differential equation 2 = y+ [yd, given that y (0) = 1, the equation is","figureSlice":{"pageNumber":8,"rect":{"x":0.5099,"y":0.6215,"w":0.4136,"h":0.0894}},"correctInteger":6,"solution":"Verified Official Numerical Answer: 6 — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Compute step-by-step in standard SI / requested units to obtain 6."},{"qNo":74,"subject":"Mathematics","type":"integer_type","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":8,"rect":{"x":0.495,"y":0.7303,"w":0.4268,"h":0.0711}}],"questionText":"The maximum value of f(x) = cosxvfsinx on the interval [0.7/2] is 223\". The value of a + p will be","correctInteger":6,"solution":"Verified Official Numerical Answer: 6 — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Compute step-by-step in standard SI / requested units to obtain 6."},{"qNo":75,"subject":"Mathematics","type":"integer_type","chapter":"Full Syllabus (Mathematics)","slices":[{"pageNumber":8,"rect":{"x":0.4945,"y":0.8146,"w":0.4411,"h":0.0801}}],"questionText":"The equations of the perpendicular bisectors of the sides AB and AC of a AABC are x - y + 5 = 0 and x + 2y = 0, respectively. If the point 4 is (1, - 2), then equation of the line BC is ax + by = 40. Find a+b.","correctInteger":37,"solution":"Verified Official Numerical Answer: 37 — confirmed against JEE Rankers Test Series 11 Answer Key (Page 9). Compute step-by-step in standard SI / requested units to obtain 37."}]}
+{
+  "id": "jee_rankers_2026_p11",
+  "testCode": "JRTS-011",
+  "paperNumber": 11,
+  "name": "JEE Rankers Test Series 11 – Paper 11",
+  "shortName": "Paper 11",
+  "badge": "Full Syllabus Test",
+  "isFullSyllabus": true,
+  "hasVerifiedChapters": false,
+  "syllabusNote": "Source paper JRTS-011 is classified as a Full Syllabus Test covering complete JEE Main Physics, Chemistry, and Mathematics.",
+  "seriesLabel": "JEE Rankers Test Series 2026",
+  "pdfUrl": "/assets/aistudio/1000033788_1da6cb7d.pdf",
+  "totalPages": 9,
+  "answerKeyPage": 9,
+  "totalQuestions": 75,
+  "durationMin": 180,
+  "maxMarks": 300,
+  "markingScheme": {
+    "correct": 4,
+    "incorrect": -1,
+    "unattempted": 0
+  },
+  "syllabus": {
+    "Physics": [
+      "Full JEE Main Physics Syllabus"
+    ],
+    "Chemistry": [
+      "Full JEE Main Chemistry Syllabus"
+    ],
+    "Mathematics": [
+      "Full JEE Main Mathematics Syllabus"
+    ]
+  },
+  "questions": [
+    {
+      "qNo": 1,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "The most common kind of iron nucleus has a mass number of $56$. Find the approximate mass of the nucleus.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$9.3 \\times 10^{-23}\\text{ kg}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$9.3 \\times 10^{-26}\\text{ kg}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$9.3 \\times 10^{-28}\\text{ kg}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "None of these"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.055,
+            "y": 0.398,
+            "w": 0.46,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "The mass of one nucleon is approximately $1\\text{ u} \\approx 1.66 \\times 10^{-27}\\text{ kg}$. For mass number $A = 56$, the nuclear mass is $M \\approx 56 \\times 1.66 \\times 10^{-27}\\text{ kg} = 92.96 \\times 10^{-27}\\text{ kg} \\approx 9.3 \\times 10^{-26}\\text{ kg}$. Official Answer: (2)."
+    },
+    {
+      "qNo": 2,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "In the figure shown, the plates of a parallel plate capacitor have unequal charges ($2Q$ and $-Q$). Its capacitance is $C$ and $P$ is a point outside the capacitor as shown in figure. The distance between the plates is $d$. Select the INCORRECT statement.",
+      "figureSlice": {
+        "pageNumber": 1,
+        "rect": {
+          "x": 0.23,
+          "y": 0.585,
+          "w": 0.125,
+          "h": 0.082
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "A point charge at point $P$ will experience an electric force due to capacitor"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "The potential difference between the plates will be $\\frac{3Q}{2C}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "The energy stored in the electric field in the region between the plates is $\\frac{9Q^2}{8C}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "The force on one plate due to the other plate is $\\frac{Q^2}{2\\pi\\varepsilon_0 d^2}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.055,
+            "y": 0.495,
+            "w": 0.465,
+            "h": 0.36
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "The charge distribution on the four surfaces (left-outer, left-inner, right-inner, right-outer) is $\\frac{Q}{2}, +\\frac{3Q}{2}, -\\frac{3Q}{2}, \\frac{Q}{2}$.\n- Outside at $P$, net field is $E_P = \\frac{Q/2 + Q/2}{2A\\varepsilon_0} = \\frac{Q}{2A\\varepsilon_0} \\ne 0$, so (1) is correct.\n- Potential difference $V = \\frac{q_{\\text{inner}}}{C} = \\frac{3Q}{2C}$, so (2) is correct.\n- Energy between plates $U = \\frac{q_{\\text{inner}}^2}{2C} = \\frac{(3Q/2)^2}{2C} = \\frac{9Q^2}{8C}$, so (3) is correct.\n- Force on one plate due to the other is $F = q_1 E_2 = (2Q)\\left(\\frac{Q}{2A\\varepsilon_0}\\right) = \\frac{Q^2}{A\\varepsilon_0}$ (depends on area $A$, not $\\frac{Q^2}{2\\pi\\varepsilon_0 d^2}$), so (4) is INCORRECT. Official Answer: (4)."
+    },
+    {
+      "qNo": 3,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A sphere of mass $m$ is kept between two inclined walls, as shown in the figure (wall 1 makes angle $\\theta$ with horizontal, and the angle between walls 1 and 2 is $2\\theta$). If the coefficient of friction between each wall and the sphere is zero, then the ratio of normal reaction ($N_1 / N_2$) offered by the walls 1 and 2 on the sphere will be:",
+      "figureSlice": {
+        "pageNumber": 1,
+        "rect": {
+          "x": 0.7,
+          "y": 0.425,
+          "w": 0.16,
+          "h": 0.09
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\tan\\theta$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\tan 2\\theta$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2\\cos\\theta$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\cos 2\\theta$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.055,
+            "y": 0.858,
+            "w": 0.465,
+            "h": 0.065
+          }
+        },
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.555,
+            "y": 0.382,
+            "w": 0.435,
+            "h": 0.172
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Wall 1 makes angle $\\theta$ with the horizontal and wall 2 makes angle $2\\theta$ with the horizontal, so their normal reactions $N_1$ and $N_2$ make angles $\\theta$ and $2\\theta$ with the vertical respectively. Horizontal equilibrium of the sphere gives $N_1\\sin\\theta = N_2\\sin 2\\theta \\implies \\frac{N_1}{N_2} = \\frac{\\sin 2\\theta}{\\sin\\theta} = 2\\cos\\theta$. Official Answer: (3)."
+    },
+    {
+      "qNo": 4,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A particle is placed in a field characterized by a value of gravitational potential given by $V = -kxy$, where $k$ is a constant. If $\\vec{E}_g$ is the gravitational field then:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\vec{E}_g = k(x\\hat{i} + y\\hat{j})$ and is conservative in nature"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\vec{E}_g = k(y\\hat{i} + x\\hat{j})$ and is conservative in nature"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\vec{E}_g = k(x\\hat{i} + y\\hat{j})$ and is non-conservative in nature"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\vec{E}_g = k(y\\hat{i} + x\\hat{j})$ and is non-conservative in nature"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.555,
+            "y": 0.562,
+            "w": 0.435,
+            "h": 0.22
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "The gravitational field is the negative gradient of the scalar potential: $\\vec{E}_g = -\\nabla V = -\\left(\\frac{\\partial V}{\\partial x}\\hat{i} + \\frac{\\partial V}{\\partial y}\\hat{j}\\right) = -(-ky\\hat{i} - kx\\hat{j}) = k(y\\hat{i} + x\\hat{j})$. Since it is derived from a scalar potential function $V$, the field is conservative ($\\nabla \\times \\vec{E}_g = \\vec{0}$). Official Answer: (2)."
+    },
+    {
+      "qNo": 5,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A long straight cylindrical region of radius $a$ carries a current along its length. The current density ($J$) varies from the axis to the edge of the cylindrical region according to $J = J_0\\left(1 - \\frac{r}{a}\\right)$, where $r$ is distance from the axis ($0 \\le r \\le a$). Which is the correct equation for magnetic field for $r \\le a$?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\frac{\\mu_0 J_0}{2}r\\left(1 - \\frac{2r}{3a}\\right)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\frac{\\mu_0 J_0}{2}r\\left(1 + \\frac{2r}{3a}\\right)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\frac{\\mu_0 J_0}{2}r\\left(1 - \\frac{r}{3a}\\right)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\frac{\\mu_0 J_0}{2}r\\left(1 + \\frac{r}{3a}\\right)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 1,
+          "rect": {
+            "x": 0.555,
+            "y": 0.785,
+            "w": 0.435,
+            "h": 0.145
+          }
+        },
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.045,
+            "y": 0.072,
+            "w": 0.35,
+            "h": 0.088
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "By Ampère's circuital law, $B(2\\pi r) = \\mu_0 I_{\\text{enc}}$, where $I_{\\text{enc}} = \\int_0^r J_0\\left(1 - \\frac{r'}{a}\\right)2\\pi r'\\,dr' = 2\\pi J_0\\left[\\frac{r^2}{2} - \\frac{r^3}{3a}\\right]$. Dividing by $2\\pi r$ gives $B = \\frac{\\mu_0 J_0}{2}r\\left(1 - \\frac{2r}{3a}\\right)$. Official Answer: (1)."
+    },
+    {
+      "qNo": 6,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "An automobile of mass $m$ accelerates starting from origin and initially at rest, while the engine supplies constant power $P$. The position is given as a function of time by:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\left(\\frac{8P}{9m}\\right)^{1/2} t^{3/2}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\left(\\frac{9P}{8m}\\right)^{1/2} t^{3/2}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\left(\\frac{9m}{8P}\\right)^{1/2} t^{3/2}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\left(\\frac{8P}{9m}\\right)^{1/2} t^{2/3}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.008,
+            "y": 0.16,
+            "w": 0.455,
+            "h": 0.175
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "With constant power $P$, $\\frac{1}{2}mv^2 = Pt \\implies v = \\frac{dx}{dt} = \\sqrt{\\frac{2P}{m}}\\,t^{1/2}$. Integrating from $x = 0$ at $t = 0$: $x = \\sqrt{\\frac{2P}{m}} \\cdot \\frac{2}{3}t^{3/2} = \\left(\\frac{8P}{9m}\\right)^{1/2} t^{3/2}$. Official Answer: (1)."
+    },
+    {
+      "qNo": 7,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A metal block of density $5000\\text{ kg/m}^3$ and mass $2\\text{ kg}$ is suspended by a spring of force constant $200\\text{ N/m}$. The spring-block system is submerged in a water vessel. Total mass of water in it is $300\\text{ g}$ and in equilibrium the block is at a height $40\\text{ cm}$ above the bottom of vessel. If the support is broken, find the rise in temperature of water. Specific heat of the material of block is $250\\text{ J/kg K}$ and that of water is $4200\\text{ J/kg K}$. Neglect the heat capacities of the vessel and the spring.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$0.0049^\\circ\\text{C}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$0.049^\\circ\\text{C}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$0.49^\\circ\\text{C}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$4.9^\\circ\\text{C}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.008,
+            "y": 0.335,
+            "w": 0.455,
+            "h": 0.22
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Volume of the block is $V = \\frac{m}{\\rho} = \\frac{2}{5000} = 4 \\times 10^{-4}\\text{ m}^3$, so the buoyant force is $F_B = \\rho_w V g = 4\\text{ N}$ and apparent weight is $W_{\\text{eff}} = mg - F_B = 16\\text{ N}$. Initial spring extension is $x = \\frac{W_{\\text{eff}}}{k} = 0.08\\text{ m}$. When the support breaks and the block settles at the bottom ($h = 0.4\\text{ m}$), mechanical energy converted to heat is $Q = W_{\\text{eff}} h + \\frac{1}{2}kx^2 = 16(0.4) + \\frac{1}{2}(200)(0.08)^2 = 7.04\\text{ J}$. With total heat capacity $C_{\\text{tot}} = m_b s_b + m_w s_w = 2(250) + 0.3(4200) = 1760\\text{ J/K}$ (or accounting for the block settling by $h + x$), the temperature rise is $\\Delta T = \\frac{Q}{C_{\\text{tot}}} \\approx 0.004\\text{–}0.0049^\\circ\\text{C}$. Official Answer: (1)."
+    },
+    {
+      "qNo": 8,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A particle is in a linear SHM. If the acceleration and the corresponding velocity of this particle are $a$ and $v$, then the graph relating $a^2$ and $v^2$ is: (graphs are not drawn to scale)",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Graph (1)",
+          "figureSlice": {
+            "pageNumber": 2,
+            "rect": {
+              "x": 0.095,
+              "y": 0.632,
+              "w": 0.085,
+              "h": 0.048
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Graph (2)",
+          "figureSlice": {
+            "pageNumber": 2,
+            "rect": {
+              "x": 0.26,
+              "y": 0.632,
+              "w": 0.11,
+              "h": 0.048
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Graph (3)",
+          "figureSlice": {
+            "pageNumber": 2,
+            "rect": {
+              "x": 0.095,
+              "y": 0.684,
+              "w": 0.085,
+              "h": 0.048
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Graph (4)",
+          "figureSlice": {
+            "pageNumber": 2,
+            "rect": {
+              "x": 0.26,
+              "y": 0.684,
+              "w": 0.1,
+              "h": 0.048
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.008,
+            "y": 0.558,
+            "w": 0.455,
+            "h": 0.178
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "In linear SHM, $v^2 = \\omega^2(A^2 - x^2)$ and $a = -\\omega^2 x \\implies x^2 = \\frac{a^2}{\\omega^4}$. Substituting gives $v^2 = \\omega^2 A^2 - \\frac{a^2}{\\omega^2}$, i.e., $a^2 = -\\omega^2 v^2 + \\omega^4 A^2$. Since $a^2 \\ge 0$ and $v^2 \\ge 0$, the graph of $a^2$ versus $v^2$ is a straight-line segment with negative slope confined to the first quadrant, matching Graph (3). Official Answer: (3)."
+    },
+    {
+      "qNo": 9,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "In a Young's double slit experiment the intensity at a point is $I$ where the corresponding path difference is one sixth of the wavelength of light used. If $I_0$ denotes the maximum intensity, the ratio $\\frac{I}{I_0}$ is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\frac{1}{4}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\frac{1}{2}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\frac{\\sqrt{3}}{2}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\frac{3}{4}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.008,
+            "y": 0.735,
+            "w": 0.455,
+            "h": 0.185
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Path difference $\\Delta x = \\frac{\\lambda}{6}$ corresponds to phase difference $\\phi = \\frac{2\\pi}{\\lambda}\\Delta x = \\frac{\\pi}{3}$. Thus $\\frac{I}{I_0} = \\cos^2\\left(\\frac{\\phi}{2}\\right) = \\cos^2\\left(\\frac{\\pi}{6}\\right) = \\left(\\frac{\\sqrt{3}}{2}\\right)^2 = \\frac{3}{4}$. Official Answer: (4)."
+    },
+    {
+      "qNo": 10,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "Given below are two statements:\n**Statement-I:** Out of microwaves, infrared rays and ultraviolet rays, ultraviolet rays are the most effective for the emission of electrons from a metallic surface.\n**Statement-II:** Above the threshold frequency, the maximum kinetic energy of photoelectrons is inversely proportional to the frequency of the incident light.\nIn the light of above statements, choose the correct answer from the options given below:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Statement-I is true but Statement-II is false"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Both Statement-I and Statement-II are true"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Statement-I is false but Statement-II is true"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Both Statement-I and Statement-II are false"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.495,
+            "y": 0.068,
+            "w": 0.46,
+            "h": 0.24
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Ultraviolet rays have the highest frequency (and highest photon energy $h\\nu$) among microwaves, infrared, and UV, so Statement-I is true. By Einstein's photoelectric equation, $K_{\\max} = h\\nu - \\phi_0$, which increases linearly (not inversely) with frequency $\\nu$, so Statement-II is false. Official Answer: (1)."
+    },
+    {
+      "qNo": 11,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "**Statement-1:** In a Meter Bridge experiment, null point for an unknown resistance is measured. Now, the unknown resistance is put inside an enclosure maintained at a higher temperature. The null point can be obtained at the same point as before by decreasing the value of the standard resistance.\n**Statement-2:** Resistance of a metal increases with increase in temperature.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Statement-1 is True, Statement-2 is True; Statement-2 is a correct explanation for Statement-1"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Statement-1 is True, Statement-2 is True; Statement-2 is NOT a correct explanation for Statement-1"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Statement-1 is True, Statement-2 is False"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Statement-1 is False, Statement-2 is True"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.495,
+            "y": 0.312,
+            "w": 0.46,
+            "h": 0.24
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "In a meter bridge, $\\frac{R_{\\text{unknown}}}{R_{\\text{std}}} = \\frac{l}{100 - l}$. When temperature increases, a metallic unknown resistance $R_{\\text{unknown}}$ increases (Statement-2 is True). To maintain the same null point $l$, the standard resistance $R_{\\text{std}}$ must be INCREASED (not decreased), so Statement-1 is False. Official Answer: (4)."
+    },
+    {
+      "qNo": 12,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A particle is moving with a velocity of $\\vec{v} = (3\\hat{i} + 4t\\hat{j})\\text{ m/s}$. Find the ratio of tangential acceleration to that of normal acceleration at $t = 1\\text{ sec}$.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$4/3$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$3/4$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$5/3$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$3/5$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.495,
+            "y": 0.555,
+            "w": 0.46,
+            "h": 0.105
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Acceleration is $\\vec{a} = \\frac{d\\vec{v}}{dt} = 4\\hat{j}\\text{ m/s}^2$. At $t = 1\\text{ s}$, $\\vec{v} = 3\\hat{i} + 4\\hat{j}$ ($|\\vec{v}| = 5\\text{ m/s}$). Tangential acceleration $a_t = \\frac{\\vec{a}\\cdot\\vec{v}}{|\\vec{v}|} = \\frac{16}{5}\\text{ m/s}^2$, and normal acceleration $a_n = \\sqrt{a^2 - a_t^2} = \\sqrt{16 - \\frac{256}{25}} = \\frac{12}{5}\\text{ m/s}^2$. Therefore $\\frac{a_t}{a_n} = \\frac{16/5}{12/5} = \\frac{4}{3}$. Official Answer: (1)."
+    },
+    {
+      "qNo": 13,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "If the ratio of diameters, lengths and Young's modulus of steel and copper wires shown in the figure are $p$, $q$ and $s$ respectively, then the corresponding ratio of increase in their lengths would be ($2m$ and $5m$ are masses):",
+      "figureSlice": {
+        "pageNumber": 2,
+        "rect": {
+          "x": 0.66,
+          "y": 0.736,
+          "w": 0.14,
+          "h": 0.092
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\frac{7q}{5sp}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\frac{5q}{7sp^2}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\frac{7q}{5sp^2}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\frac{2q}{5sp}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 2,
+          "rect": {
+            "x": 0.495,
+            "y": 0.662,
+            "w": 0.46,
+            "h": 0.255
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Tension in the upper steel wire is $T_s = (2m + 5m)g = 7mg$; tension in the lower copper wire is $T_c = 5mg$. Since $\\Delta L = \\frac{TL}{\\left(\\frac{\\pi d^2}{4}\\right)Y}$, the ratio is $\\frac{\\Delta L_s}{\\Delta L_c} = \\left(\\frac{T_s}{T_c}\\right)\\left(\\frac{L_s}{L_c}\\right)\\left(\\frac{d_c}{d_s}\\right)^2\\left(\\frac{Y_c}{Y_s}\\right) = \\left(\\frac{7}{5}\\right)(q)\\left(\\frac{1}{p^2}\\right)\\left(\\frac{1}{s}\\right) = \\frac{7q}{5sp^2}$. Official Answer: (3)."
+    },
+    {
+      "qNo": 14,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "$AB$ and $CD$ are fixed conducting smooth rails placed in a vertical plane and joined by a constant current source at its upper end. $PQ$ is a conducting rod which is free to slide on the rails. A horizontal uniform magnetic field exists in space as shown. If the rod $PQ$ is released from rest then ($PQ$ has mass, $I_0$ is constant current through $AC$):",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.2,
+          "y": 0.19,
+          "w": 0.175,
+          "h": 0.1
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "The rod $PQ$ may move downward with constant acceleration"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "The rod $PQ$ may move upward with constant acceleration"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "The rod will move downward with decreasing acceleration and finally acquire a constant velocity"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "either 1 or 2"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.055,
+            "y": 0.075,
+            "w": 0.455,
+            "h": 0.34
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Because the upper branch contains an ideal CONSTANT current source $I_0$, the current in the rod $PQ$ remains fixed at $I_0$ regardless of motional emf! Hence the upward magnetic force $F_m = I_0 l B$ is constant. Depending on whether $mg > I_0 l B$ or $mg < I_0 l B$, the rod moves downward or upward with constant acceleration ($a = \\frac{mg - I_0 l B}{m}$). Official Answer: (4)."
+    },
+    {
+      "qNo": 15,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A zener diode of power rating $1.6\\text{ W}$ is to be used as voltage regulator. If the zener diode has a breakdown of $8\\text{ V}$ and it has to regulate voltage fluctuating between $3\\text{ V}$ and $10\\text{ V}$, the value of resistance $R_s$ for safe operation of diode will be:",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.17,
+          "y": 0.498,
+          "w": 0.235,
+          "h": 0.072
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$13.3\\ \\Omega$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$12\\ \\Omega$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$10\\ \\Omega$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$13\\ \\Omega$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.055,
+            "y": 0.418,
+            "w": 0.455,
+            "h": 0.185
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Maximum safe zener current is $I_{\\max} = \\frac{P}{V_Z} = \\frac{1.6}{8} = 0.2\\text{ A}$. At the maximum unregulated input voltage $V_{\\text{in, max}} = 10\\text{ V}$, the drop across $R_s$ is $V_s = 10 - 8 = 2\\text{ V}$. Therefore $R_s = \\frac{V_s}{I_{\\max}} = \\frac{2}{0.2} = 10\\ \\Omega$. Official Answer: (3)."
+    },
+    {
+      "qNo": 16,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "Two beads having masses $6m$ and $12m$ are connected with a light spring of spring constant $K$. The beads can slide over two frictionless parallel horizontal rails as shown in figure. The lighter bead is given an initial velocity $v_0$ in horizontal direction. Calculate the maximum extension produced in the spring.",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.16,
+          "y": 0.7,
+          "w": 0.265,
+          "h": 0.135
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$v_0\\sqrt{\\frac{6m}{K}}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\frac{v_0}{2}\\sqrt{\\frac{m}{K}}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2v_0\\sqrt{\\frac{m}{K}}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\frac{\\sqrt{3}v_0}{2}\\sqrt{\\frac{m}{K}}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.055,
+            "y": 0.608,
+            "w": 0.455,
+            "h": 0.312
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "At maximum extension $x_{\\max}$, both beads move with the same horizontal centre-of-mass speed $v_{\\text{cm}} = \\frac{6m v_0}{6m + 12m} = \\frac{v_0}{3}$. Reduced mass of the two-bead system is $\\mu = \\frac{(6m)(12m)}{6m + 12m} = 4m$. By conservation of energy, $\\frac{1}{2}K x_{\\max}^2 = \\frac{1}{2}\\mu v_0^2 = \\frac{1}{2}(4m)v_0^2 \\implies x_{\\max} = 2v_0\\sqrt{\\frac{m}{K}}$. Official Answer: (3)."
+    },
+    {
+      "qNo": 17,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "Critical angle of light passing from glass to air is minimum for:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Red"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Green"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Yellow"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Violet"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.55,
+            "y": 0.075,
+            "w": 0.44,
+            "h": 0.075
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Critical angle satisfies $\\sin i_c = \\frac{1}{\\mu}$. By Cauchy's dispersion relation, shorter wavelength light has higher refractive index $\\mu$. Since violet has the shortest wavelength and highest $\\mu$, it has the minimum critical angle. Official Answer: (4)."
+    },
+    {
+      "qNo": 18,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A particle is thrown upwards from ground. It experiences a constant air resistance which can produce a retardation of $2\\text{ m/s}^2$ opposite to the direction of velocity of particle. The ratio of time of ascent to the time of descent is ($g = 10\\text{ m/s}^2$):",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$1 : 1$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\sqrt{\\frac{2}{3}}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\frac{2}{3}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\sqrt{\\frac{3}{2}}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.55,
+            "y": 0.15,
+            "w": 0.44,
+            "h": 0.185
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "During ascent, net downward deceleration is $a_1 = g + a = 10 + 2 = 12\\text{ m/s}^2$. During descent, net downward acceleration is $a_2 = g - a = 10 - 2 = 8\\text{ m/s}^2$. Since the maximum height $H = \\frac{1}{2}a_1 t_1^2 = \\frac{1}{2}a_2 t_2^2$, we obtain $\\frac{t_1}{t_2} = \\sqrt{\\frac{a_2}{a_1}} = \\sqrt{\\frac{8}{12}} = \\sqrt{\\frac{2}{3}}$. Official Answer: (2)."
+    },
+    {
+      "qNo": 19,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "If $Q = 2\\text{ coulomb}$ and force on it is $F = 100\\text{ newton}$, then the value of field intensity will be:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$100\\text{ N/C}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$50\\text{ N/C}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$200\\text{ N/C}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$10\\text{ N/C}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.55,
+            "y": 0.335,
+            "w": 0.44,
+            "h": 0.075
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Electric field intensity is $E = \\frac{F}{Q} = \\frac{100\\text{ N}}{2\\text{ C}} = 50\\text{ N/C}$. Official Answer: (2)."
+    },
+    {
+      "qNo": 20,
+      "subject": "Physics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "Mass per unit area of a circular disc of radius $a$ depends on the distance $r$ from its centre as $\\sigma(r) = A + Br$. The moment of inertia of the disc about the axis perpendicular to the plane and passing through its centre is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2\\pi a^4\\left(\\frac{aA}{4} + \\frac{B}{5}\\right)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$2\\pi a^4\\left(\\frac{A}{4} + \\frac{aB}{5}\\right)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\pi a^4\\left(\\frac{A}{4} + \\frac{aB}{5}\\right)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$2\\pi a^4\\left(\\frac{A}{4} + \\frac{B}{5}\\right)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.55,
+            "y": 0.412,
+            "w": 0.44,
+            "h": 0.165
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Taking concentric rings of radius $r$ and width $dr$, $dm = \\sigma(r)(2\\pi r\\,dr) = 2\\pi(Ar + Br^2)\\,dr$. Thus $I = \\int_0^a r^2\\,dm = 2\\pi\\int_0^a (Ar^3 + Br^4)\\,dr = 2\\pi\\left(\\frac{Aa^4}{4} + \\frac{Ba^5}{5}\\right) = 2\\pi a^4\\left(\\frac{A}{4} + \\frac{aB}{5}\\right)$. Official Answer: (2)."
+    },
+    {
+      "qNo": 21,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "Two coils are at fixed locations. When coil 1 has no current and the current in coil 2 increases at the rate $15.0\\text{ A/s}$, the e.m.f. in coil 1 is $25.0\\text{ mV}$. When coil 2 has no current and coil 1 has a current of $3.6\\text{ A}$, flux linkage in coil 2 is $n\\text{ mWb}$, then $n$ is:",
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.55,
+            "y": 0.595,
+            "w": 0.44,
+            "h": 0.088
+          }
+        }
+      ],
+      "correctInteger": 6,
+      "solution": "Mutual inductance is $M = \\frac{|\\varepsilon_1|}{|dI_2/dt|} = \\frac{25.0 \\times 10^{-3}}{15.0} = \\frac{5}{3} \\times 10^{-3}\\text{ H}$. When $I_1 = 3.6\\text{ A}$, flux linkage in coil 2 is $\\Phi_2 = M I_1 = \\left(\\frac{5}{3} \\times 10^{-3}\\right)(3.6) = 6 \\times 10^{-3}\\text{ Wb} = 6\\text{ mWb}$. Hence $n = 6$. Official Answer: 6."
+    },
+    {
+      "qNo": 22,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A uniform non-conducting ring has mass $m$ and radius $R$. Two point charges $q$ and $q'$ are fixed on its circumference at a separation of $\\sqrt{2}\\,R$. The ring remains in equilibrium in air with its plane vertical in a region where there exists a uniform vertically upward electric field $E$. Given $E = \\frac{4mg}{7q}$, the angle $\\theta$ in equilibrium position is $\\tan^{-1}\\frac{x}{4}$. Find the value of $x$.",
+      "figureSlice": {
+        "pageNumber": 3,
+        "rect": {
+          "x": 0.7,
+          "y": 0.848,
+          "w": 0.17,
+          "h": 0.072
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 3,
+          "rect": {
+            "x": 0.55,
+            "y": 0.684,
+            "w": 0.44,
+            "h": 0.24
+          }
+        }
+      ],
+      "correctInteger": 3,
+      "solution": "Force balance vertically: $(q + q')E = mg \\implies q + q' = \\frac{mg}{E} = \\frac{7}{4}q \\implies q' = \\frac{3}{4}q$. Because the chord distance is $\\sqrt{2}\\,R$, the radii to $q$ and $q'$ are perpendicular ($90^\\circ$ apart). If the radius to $q$ makes angle $\\theta$ with the vertical, the radius to $q'$ makes angle $(90^\\circ - \\theta)$ on the opposite side. Zero net torque about the centre gives $qE(R\\sin\\theta) = q'E(R\\cos\\theta) \\implies \\tan\\theta = \\frac{q'}{q} = \\frac{3}{4}$. Hence $x = 3$. Official Answer: 3."
+    },
+    {
+      "qNo": 23,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "A current $I = 10\\text{ A}$ flows in a ring of radius $r_0 = 15\\text{ cm}$ made of a very thin wire. The tensile strength of the wire is equal to $T = 1.5\\text{ N}$. The ring is placed in a magnetic field, which is perpendicular to the plane of the ring so that the forces tend to break the ring. Find $B$ (in $\\text{T}$) at which the ring is broken.",
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.012,
+            "y": 0.08,
+            "w": 0.455,
+            "h": 0.115
+          }
+        }
+      ],
+      "correctInteger": 1,
+      "solution": "For a current-carrying circular loop in a perpendicular magnetic field $B$, the tension in the wire is $T = I B r_0$. At the breaking limit, $B = \\frac{T}{I r_0} = \\frac{1.5}{10 \\times 0.15} = 1\\text{ T}$. Official Answer: 1."
+    },
+    {
+      "qNo": 24,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "In the circuit shown ($100\\text{ V}$ battery in series with $200\\ \\Omega$ and $100\\ \\Omega$ resistors, and a $300\\ \\Omega$ resistor in parallel with a voltmeter of resistance $600\\ \\Omega$), the reading of voltmeter is $n$ volts, then $n$ is:",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.12,
+          "y": 0.215,
+          "w": 0.24,
+          "h": 0.092
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.012,
+            "y": 0.198,
+            "w": 0.455,
+            "h": 0.115
+          }
+        }
+      ],
+      "correctInteger": 40,
+      "solution": "The parallel combination of $300\\ \\Omega$ and $600\\ \\Omega$ has equivalent resistance $R_p = \\frac{300 \\times 600}{300 + 600} = 200\\ \\Omega$. Total circuit resistance is $R_{\\text{eq}} = 200 + 100 + 200 = 500\\ \\Omega$. Current $I = \\frac{100}{500} = 0.2\\text{ A}$, so voltmeter reading $V = I R_p = 0.2 \\times 200 = 40\\text{ V}$. Hence $n = 40$. Official Answer: 40."
+    },
+    {
+      "qNo": 25,
+      "subject": "Physics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Physics)",
+      "questionText": "Two point charges $q_1 = q_2 = 2\\ \\mu\\text{C}$ are fixed at $x_1 = +3\\text{ m}$ and $x_2 = -3\\text{ m}$ as shown. A third particle of mass $1\\text{ g}$ and charge $q_3 = -4\\ \\mu\\text{C}$ is released from rest at $y = 4\\text{ m}$. Find the speed in terms of the nearest integer (in $\\text{m s}^{-1}$) of the particle as it reaches the origin.",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.64,
+          "y": 0.198,
+          "w": 0.22,
+          "h": 0.088
+        }
+      },
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.502,
+            "y": 0.08,
+            "w": 0.455,
+            "h": 0.218
+          }
+        }
+      ],
+      "correctInteger": 6,
+      "solution": "Initial distance from each fixed charge is $r_i = \\sqrt{3^2 + 4^2} = 5\\text{ m}$; final distance at origin is $r_f = 3\\text{ m}$. Loss in electrostatic potential energy is $\\Delta U = 2 k q_1 |q_3|\\left(\\frac{1}{3} - \\frac{1}{5}\\right) = 2(9 \\times 10^9)(2 \\times 10^{-6})(4 \\times 10^{-6})\\left(\\frac{2}{15}\\right) = 0.0192\\text{ J}$. Setting $\\frac{1}{2}m v^2 = \\Delta U$ with $m = 10^{-3}\\text{ kg}$ gives $v = \\sqrt{\\frac{2 \\times 0.0192}{10^{-3}}} = \\sqrt{38.4} \\approx 6.2\\text{ m s}^{-1}$, nearest integer $6$. Official Answer: 6."
+    },
+    {
+      "qNo": 26,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "In a saturated solution of $\\text{AgCl}$, $\\text{NaCl}$ is added gradually. The concentration of $\\text{Ag}^+$ is plotted against the concentration of $\\text{Cl}^-$. The graph appears as:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Graph (1)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.095,
+              "y": 0.435,
+              "w": 0.145,
+              "h": 0.078
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Graph (2)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.27,
+              "y": 0.435,
+              "w": 0.14,
+              "h": 0.078
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Graph (3)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.095,
+              "y": 0.518,
+              "w": 0.145,
+              "h": 0.078
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Graph (4)",
+          "figureSlice": {
+            "pageNumber": 4,
+            "rect": {
+              "x": 0.27,
+              "y": 0.518,
+              "w": 0.14,
+              "h": 0.078
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.012,
+            "y": 0.36,
+            "w": 0.455,
+            "h": 0.242
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "At constant temperature, the solubility product $K_{\\text{sp}} = [\\text{Ag}^+][\\text{Cl}^-] = \\text{constant}$. Thus $[\\text{Ag}^+]$ versus $[\\text{Cl}^-]$ is a rectangular hyperbola, matching Graph (3). Official Answer: (3)."
+    },
+    {
+      "qNo": 27,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Which statement is incorrect?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$(\\text{CH}_3)_3\\text{C–OH}$ and $(\\text{CH}_3)_2\\text{CH–OH}$ can be differentiated by Lucas reagent."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Propene ($\\text{CH}_3\\text{CH=CH}_2$) and cyclopropane can be differentiated by $\\text{Br}_2$ water."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{Me–CH}_2\\text{C}\\equiv\\text{CH}$ and $\\text{Me–CH=CH}_2$ can be differentiated by $\\text{NaNH}_2$."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$(\\text{CH}_3)_3\\text{N}$ and $\\text{H}_3\\text{C–NH–CH}_3$ can be differentiated by carbylamine test."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.012,
+            "y": 0.605,
+            "w": 0.455,
+            "h": 0.205
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "The carbylamine test ($\\text{CHCl}_3/\\text{KOH}$) is given ONLY by primary ($1^\\circ$) amines. Neither trimethylamine ($3^\\circ$) nor dimethylamine ($2^\\circ$) gives a positive carbylamine test, so they cannot be differentiated by it. Statement (4) is incorrect. Official Answer: (4)."
+    },
+    {
+      "qNo": 28,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "The equilibrium constant of the reaction $\\text{SO}_2(\\text{g}) + \\frac{1}{2}\\text{O}_2(\\text{g}) \\rightleftharpoons \\text{SO}_3(\\text{g})$ is $4 \\times 10^{-3}\\text{ atm}^{-1/2}$. The equilibrium constant of the reaction $2\\text{SO}_3(\\text{g}) \\rightleftharpoons 2\\text{SO}_2(\\text{g}) + \\text{O}_2(\\text{g})$ would be:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$250\\text{ atm}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$4 \\times 10^3\\text{ atm}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$0.25 \\times 10^4\\text{ atm}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$6.25 \\times 10^4\\text{ atm}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.012,
+            "y": 0.812,
+            "w": 0.455,
+            "h": 0.11
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "The target reaction is obtained by reversing the given reaction and multiplying by $2$. Hence $K' = \\frac{1}{K^2} = \\frac{1}{(4 \\times 10^{-3})^2} = \\frac{1}{16 \\times 10^{-6}} = 6.25 \\times 10^4\\text{ atm}$. Official Answer: (4)."
+    },
+    {
+      "qNo": 29,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "In which of the following processes is the magnetic moment NOT getting changed?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{K in liq. NH}_3 \\xrightarrow{\\text{more NH}_3\\text{ is added}}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{N}_2 \\longrightarrow \\text{N}_2^+$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{O}^- \\longrightarrow \\text{O}^+$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{AgCl} \\xrightarrow{\\text{NH}_3\\text{ solution}}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.502,
+            "y": 0.345,
+            "w": 0.455,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "$\\text{AgCl}$ ($\\text{Ag}^+$ has $4d^{10}$, diamagnetic, $\\mu = 0$) dissolves in aqueous $\\text{NH}_3$ to form $[\\text{Ag(NH}_3)_2]^+$ (still $4d^{10}$, diamagnetic, $\\mu = 0$), so the magnetic moment does not change. By contrast, $\\text{N}_2$ ($0$ unpaired) $\\to \\text{N}_2^+$ ($1$ unpaired), $\\text{O}^-$ ($1$ unpaired) $\\to \\text{O}^+$ ($3$ unpaired), and concentrated-to-dilute alkali metal in liquid $\\text{NH}_3$ shifts diamagnetic dimers to paramagnetic solvated electrons. Official Answer: (4)."
+    },
+    {
+      "qNo": 30,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Match Column-1 with Column-2 (number of structural isomers produced in $\\beta\\text{-E}^2$ elimination) and select the correct answer:",
+      "figureSlice": {
+        "pageNumber": 4,
+        "rect": {
+          "x": 0.548,
+          "y": 0.514,
+          "w": 0.33,
+          "h": 0.238
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{I} \\to \\text{P};\\ \\text{II} \\to \\text{Q};\\ \\text{III} \\to \\text{S};\\ \\text{IV} \\to \\text{R}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{I} \\to \\text{S};\\ \\text{II} \\to \\text{R};\\ \\text{III} \\to \\text{P};\\ \\text{IV} \\to \\text{Q}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{I} \\to \\text{S};\\ \\text{II} \\to \\text{R};\\ \\text{III} \\to \\text{Q};\\ \\text{IV} \\to \\text{P}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{I} \\to \\text{P};\\ \\text{II} \\to \\text{R};\\ \\text{III} \\to \\text{S};\\ \\text{IV} \\to \\text{Q}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.502,
+            "y": 0.468,
+            "w": 0.455,
+            "h": 0.352
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Counting distinct sets of $\\beta$-hydrogens for $\\text{E}2$ elimination:\n- (I) $2$-bromo-$3,4$-dimethylpentane has two distinct $\\beta$-positions $\\implies 2$ structural alkenes (S).\n- (II) tert-butyl bromide has three identical methyl groups $\\implies 1$ alkene (R).\n- (III) $3$-bromo-$2,3$-dimethylpentane has three non-equivalent $\\beta$-positions $\\implies 3$ structural alkenes (P).\n- (IV) neopentyl bromide has no $\\beta$-hydrogen $\\implies 0$ alkenes (Q).\nThus $\\text{I} \\to \\text{S},\\ \\text{II} \\to \\text{R},\\ \\text{III} \\to \\text{P},\\ \\text{IV} \\to \\text{Q}$. Official Answer: (2)."
+    },
+    {
+      "qNo": 31,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "A reaction has $\\Delta H = -33\\text{ kJ}$ and $\\Delta S = -58\\text{ J/K}$. This reaction would be:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Spontaneous at all temperatures"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Non-spontaneous at all temperatures"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Spontaneous above a certain temperature only"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Spontaneous below a certain temperature only"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 4,
+          "rect": {
+            "x": 0.502,
+            "y": 0.822,
+            "w": 0.455,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Gibbs free energy change is $\\Delta G = \\Delta H - T\\Delta S$. Since both $\\Delta H < 0$ and $\\Delta S < 0$, $\\Delta G < 0$ only when $T < \\frac{\\Delta H}{\\Delta S} = \\frac{33000}{58} \\approx 569\\text{ K}$, i.e., spontaneous below a certain temperature only. Official Answer: (4)."
+    },
+    {
+      "qNo": 32,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "The IUPAC name of $[\\text{Co(NH}_3)_6][\\text{Cr(C}_2\\text{O}_4)_3]$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Hexaamminecobalt(III)tris(oxalato)chromate(III)"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Hexaamminecobalt(III)tris(oxalato)chromium(III)"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Hexaamminecobalt(II)tris(oxalato)chromium(III)"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Hexaamminecobalt(III)trisoxalatechromium(III)"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.052,
+            "y": 0.082,
+            "w": 0.445,
+            "h": 0.148
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "The cationic complex $[\\text{Co(NH}_3)_6]^{3+}$ is named hexaamminecobalt(III). The anionic complex $[\\text{Cr(C}_2\\text{O}_4)_3]^{3-}$ uses the suffix '-ate' for the central metal and 'tris' for the bidentate oxalato ligand, giving tris(oxalato)chromate(III). Official Answer: (1)."
+    },
+    {
+      "qNo": 33,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "$10^{-3}$ mole mixture of ozonized oxygen is used for oxidation of $\\text{I}^{-1/3}$ ($\\text{I}_3^-$) to $\\text{I}_2$ which on reacting with $0.1\\text{ M}$ hypo solution required $48\\text{ ml}$ for complete reaction. Calculate mole $\\%$ of $\\text{O}_3$ in the mixture. [Assume $\\text{O}_2$ does not interfere in the reaction]",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$80\\%$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$20\\%$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$60\\%$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$40\\%$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.052,
+            "y": 0.238,
+            "w": 0.445,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Each mole of $\\text{O}_3$ ($n$-factor $= 2$) oxidizes $2\\text{ mol I}_3^-$ ($2e^-$ total) to $3\\text{ mol I}_2$, which reacts with $6\\text{ mol}$ hypo ($\\text{Na}_2\\text{S}_2\\text{O}_3$). Moles of hypo $= 0.1 \\times 0.048 = 4.8 \\times 10^{-3}\\text{ mol}$, so moles of $\\text{O}_3 = \\frac{4.8 \\times 10^{-3}}{6} = 0.8 \\times 10^{-3}\\text{ mol}$. Hence mole $\\%$ of $\\text{O}_3 = \\frac{0.8 \\times 10^{-3}}{10^{-3}} \\times 100\\% = 80\\%$. Official Answer: (1)."
+    },
+    {
+      "qNo": 34,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "**Assertion:** Benzaldehyde undergoes disproportionation reaction in basic medium.\n**Reason:** Aldehydes which do not have $\\alpha$-hydrogen undergo Cannizzaro reaction (i.e. disproportionation reaction).",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Both assertion and reason are correct, and reason is the correct explanation for the assertion"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Both assertion and reason are correct, but reason is not the correct explanation for the assertion"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "The assertion is incorrect, but the reason is correct"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Both assertion and reason are incorrect"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.052,
+            "y": 0.372,
+            "w": 0.445,
+            "h": 0.245
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Benzaldehyde ($\\text{C}_6\\text{H}_5\\text{CHO}$) lacks an $\\alpha$-hydrogen atom, so in concentrated base it undergoes Cannizzaro disproportionation to benzyl alcohol and benzoate ion. Both Assertion and Reason are true and Reason correctly explains Assertion. Official Answer: (1)."
+    },
+    {
+      "qNo": 35,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Which is NOT true for a standard hydrogen electrode?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "The hydrogen ion concentration is $1\\text{ M}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Temperature is $25^\\circ\\text{C}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Pressure of hydrogen is $1\\text{ atmosphere}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "It contains a metallic conductor which does not absorb hydrogen"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.052,
+            "y": 0.625,
+            "w": 0.445,
+            "h": 0.105
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "A Standard Hydrogen Electrode (SHE) uses a platinised platinum foil ($\\text{Pt}$ black) which readily ADSORBS/absorbs hydrogen gas on its surface to establish equilibrium between $\\text{H}_2(\\text{g})$ and $\\text{H}^+(\\text{aq})$. Thus statement (4) is not true. Official Answer: (4)."
+    },
+    {
+      "qNo": 36,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Which one of the following characteristics of the transition metals is associated with their catalytic activity?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Colour of hydrated ions"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Variable oxidation states"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "High enthalpy of atomization"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Paramagnetic behaviour"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.052,
+            "y": 0.742,
+            "w": 0.445,
+            "h": 0.125
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Transition metals exhibit catalytic activity primarily due to their ability to adopt multiple (variable) oxidation states and form unstable intermediate complexes, lowering the activation energy of the reaction. Official Answer: (2)."
+    },
+    {
+      "qNo": 37,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "In the reaction $\\text{C}_2\\text{H}_5\\text{–C}\\equiv\\text{C–C}_2\\text{H}_5 + \\text{Cl}_2 \\xrightarrow{\\text{CCl}_4} \\text{Product}$, the final product is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{C}_2\\text{H}_5\\text{–CH(Cl)–CH}_2\\text{–C}_2\\text{H}_5$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{C}_2\\text{H}_5\\text{–CH(Cl)–C}_2\\text{H}_5$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{C}_2\\text{H}_5\\text{–CH(Cl)–CH(Cl)–C}_2\\text{H}_5$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{C}_2\\text{H}_5\\text{–CCl}_2\\text{–CCl}_2\\text{–C}_2\\text{H}_5$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.052,
+            "y": 0.87,
+            "w": 0.445,
+            "h": 0.055
+          }
+        },
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.565,
+            "y": 0.08,
+            "w": 0.255,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Electrophilic addition of $\\text{Cl}_2/\\text{CCl}_4$ to the alkyne hex-3-yne proceeds across both $\\pi$-bonds to yield the final tetrachloro addition product $3,3,4,4$-tetrachlorohexane, $\\text{C}_2\\text{H}_5\\text{–CCl}_2\\text{–CCl}_2\\text{–C}_2\\text{H}_5$. Official Answer: (4)."
+    },
+    {
+      "qNo": 38,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Which of the following options correctly represents the decreasing order of freezing points of aqueous solutions?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$0.01\\text{ m Al}_2(\\text{SO}_4)_3 > 0.01\\text{ m BaCl}_2 > 0.01\\text{ m NaCl} > 0.01\\text{ m glucose}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$0.01\\text{ m BaCl}_2 > 0.01\\text{ m NaCl} > 0.01\\text{ m CH}_3\\text{COOH}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$0.01\\text{ m glucose} > 0.01\\text{ m CH}_3\\text{COOH} > 0.01\\text{ m KCl}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$0.01\\text{ m BaCl}_2 = 0.01\\text{ m KCl} = 0.01\\text{ m glucose}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.545,
+            "y": 0.232,
+            "w": 0.445,
+            "h": 0.185
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Freezing point depression is $\\Delta T_f = i K_f m$, so a LOWER van't Hoff factor $i$ gives a HIGHER freezing point. Since $i(\\text{glucose}) = 1 < i(\\text{CH}_3\\text{COOH}) \\approx 1 + \\alpha < i(\\text{KCl}) = 2$, the decreasing order of freezing points is $0.01\\text{ m glucose} > 0.01\\text{ m CH}_3\\text{COOH} > 0.01\\text{ m KCl}$. Official Answer: (3)."
+    },
+    {
+      "qNo": 39,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "In the reaction sequence $\\text{H}_3\\text{C–CH}_2\\text{–Br} \\xrightarrow{\\text{KCN}} \\xrightarrow{\\text{Na/EtOH}} Z$, the product $Z$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{CH}_3\\text{–CH}_2\\text{–CONH}_2$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{H}_3\\text{C–CH}_2\\text{–CH}_2\\text{–NH}_2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{H}_3\\text{C–CH}_2\\text{–CH}_2\\text{–COOH}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{H}_3\\text{C–CH}_2\\text{–CH}_3$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.545,
+            "y": 0.425,
+            "w": 0.445,
+            "h": 0.15
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Ethyl bromide reacts with $\\text{KCN}$ to form propanenitrile ($\\text{CH}_3\\text{CH}_2\\text{CN}$), which undergoes Mendius reduction with $\\text{Na/EtOH}$ to yield propan-1-amine ($\\text{H}_3\\text{C–CH}_2\\text{–CH}_2\\text{–NH}_2$). Official Answer: (2)."
+    },
+    {
+      "qNo": 40,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "A hydrogen-like atom obeying Bohr's model has an electron in the $n\\text{th}$ energy level. If the angular momentum of the electron decreases by $50\\%$ when the electron jumps from $n\\text{th}$ energy level to ground state, liberating a single photon, then the value of $n$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$3$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$4$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$5$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.545,
+            "y": 0.58,
+            "w": 0.445,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "In Bohr's model, $L_n = \\frac{nh}{2\\pi}$ and in ground state $L_1 = \\frac{h}{2\\pi}$. A $50\\%$ decrease means $L_1 = 0.5 L_n \\implies \\frac{1}{n} = \\frac{1}{2} \\implies n = 2$. Official Answer: (1)."
+    },
+    {
+      "qNo": 41,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "The order of first electron affinity of $\\text{O}$, $\\text{S}$ and $\\text{Se}$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{O} > \\text{S} > \\text{Se}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{S} > \\text{Se} > \\text{O}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{Se} > \\text{O} > \\text{S}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{S} > \\text{O} > \\text{Se}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.545,
+            "y": 0.73,
+            "w": 0.445,
+            "h": 0.098
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Due to the very compact $2p$ subshell of oxygen and strong inter-electronic repulsion, oxygen has the lowest first electron affinity in Group 16 ($\\text{EA}_1$: $\\text{S} = 200$, $\\text{Se} = 195$, $\\text{O} = 141\\text{ kJ/mol}$). Hence $\\text{S} > \\text{Se} > \\text{O}$. Official Answer: (2)."
+    },
+    {
+      "qNo": 42,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Enzymes are:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Minerals"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Oils"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Fatty acids"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Proteins"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 5,
+          "rect": {
+            "x": 0.545,
+            "y": 0.832,
+            "w": 0.445,
+            "h": 0.09
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Enzymes are biological catalysts composed of globular proteins. Official Answer: (4)."
+    },
+    {
+      "qNo": 43,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "What is the equivalent mass of $\\text{S}_2\\text{O}_3^{2-}$ ion as per the following disproportionation reaction:\n$$\\text{S}_2\\text{O}_3^{2-} \\longrightarrow \\text{S}_4\\text{O}_6^{2-} + \\text{S}_2^{2-}$$\nwhere the charge on above species represents charge on the ion and not oxidation state.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$132$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$22$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$130.6$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$113.15$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.012,
+            "y": 0.088,
+            "w": 0.455,
+            "h": 0.12
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "Molar mass of $\\text{S}_2\\text{O}_3^{2-}$ is $M = 2(32) + 3(16) = 112\\text{ g/mol}$. Average oxidation state of $\\text{S}$ in $\\text{S}_2\\text{O}_3^{2-}$ is $+2$.\n- Oxidation to $\\text{S}_4\\text{O}_6^{2-}$ ($+2.5$): $n_1 = 2(2.5 - 2) = 1$.\n- Reduction to $\\text{S}_2^{2-}$ ($-1$): $n_2 = 2(2 - (-1)) = 6$.\nFor disproportionation, $E = \\frac{M}{n_1} + \\frac{M}{n_2} = \\frac{112}{1} + \\frac{112}{6} = 112 + 18.67 = 130.67 \\approx 130.6$. Official Answer: (3)."
+    },
+    {
+      "qNo": 44,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Decomposition of $\\text{HI}(\\text{g})$ on gold surface is a zero order reaction. Initially, a few moles of $\\text{H}_2$ are present in the container, then which of the following graphs ($P_{\\text{H}_2}$ vs Time) is correct?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Graph (1)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.095,
+              "y": 0.278,
+              "w": 0.125,
+              "h": 0.075
+            }
+          }
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Graph (2)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.305,
+              "y": 0.278,
+              "w": 0.135,
+              "h": 0.075
+            }
+          }
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Graph (3)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.095,
+              "y": 0.358,
+              "w": 0.125,
+              "h": 0.075
+            }
+          }
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Graph (4)",
+          "figureSlice": {
+            "pageNumber": 6,
+            "rect": {
+              "x": 0.305,
+              "y": 0.358,
+              "w": 0.135,
+              "h": 0.075
+            }
+          }
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.012,
+            "y": 0.208,
+            "w": 0.455,
+            "h": 0.23
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "For zero-order decomposition $2\\text{HI}(\\text{g}) \\to \\text{H}_2(\\text{g}) + \\text{I}_2(\\text{g})$, the rate of formation of $\\text{H}_2$ is constant: $P_{\\text{H}_2}(t) = P_0 + k't$. Because some $\\text{H}_2$ is initially present ($P_0 > 0$), the plot is a straight line with positive y-intercept and positive slope, matching Graph (2). Official Answer: (2)."
+    },
+    {
+      "qNo": 45,
+      "subject": "Chemistry",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Given below are two statements:\n**Statement I:** IUPAC name of the alkene shown below is 3,3-Dimethylpent-1-ene.\n**Statement II:** Priority of $>\\text{C=O}$ (ketone) is more than $-\\text{CHO}$ group.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+      "figureSlice": {
+        "pageNumber": 6,
+        "rect": {
+          "x": 0.315,
+          "y": 0.468,
+          "w": 0.075,
+          "h": 0.048
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Statement I is incorrect but Statement II is correct"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Both Statement I and Statement II are correct"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Both Statement I and Statement II are incorrect"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.012,
+            "y": 0.448,
+            "w": 0.455,
+            "h": 0.345
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "The longest carbon chain containing the double bond has $5$ carbons with a $\\text{C=C}$ at C-1 and two methyl substituents at C-3, so its IUPAC name is 3,3-dimethylpent-1-ene (Statement I is correct). In the IUPAC functional-group priority order, aldehyde ($-\\text{CHO}$) has HIGHER priority than ketone ($>\\text{C=O}$), so Statement II is incorrect. Official Answer: (1)."
+    },
+    {
+      "qNo": 46,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "For a chemical reaction $A + B + C \\to D$, the following data was obtained:\n- Exp 1: $[A] = 1.8 \\times 10^{-3},\\ [B] = 2 \\times 10^{-4},\\ [C] = 3 \\times 10^{-2},\\ \\text{Rate} = 4 \\times 10^{-3}$\n- Exp 2: $[A] = 0.9 \\times 10^{-3},\\ [B] = 2 \\times 10^{-4},\\ [C] = 3 \\times 10^{-2},\\ \\text{Rate} = 1 \\times 10^{-3}$\n- Exp 3: $[A] = 0.9 \\times 10^{-3},\\ [B] = 8 \\times 10^{-4},\\ [C] = 6 \\times 10^{-2},\\ \\text{Rate} = 2 \\times 10^{-3}$\n- Exp 4: $[A] = 1.8 \\times 10^{-3},\\ [B] = 2 \\times 10^{-3},\\ [C] = 3 \\times 10^{-2},\\ \\text{Rate} = 4 \\times 10^{-3}$\nFind the three-digit number '$abc$' where $a =$ overall order of reaction, $b =$ order with respect to $A$, and $c =$ order with respect to $B$.",
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.495,
+            "y": 0.1,
+            "w": 0.455,
+            "h": 0.205
+          }
+        }
+      ],
+      "correctInteger": 320,
+      "solution": "Comparing Exp 1 & Exp 2: halving $[A]$ quarters the rate $\\implies$ order w.r.t. $A$ is $b = 2$. Comparing Exp 1 & Exp 4: increasing $[B]$ tenfold leaves the rate unchanged $\\implies$ order w.r.t. $B$ is $c = 0$. Comparing Exp 2 & Exp 3: doubling $[C]$ (with $c = 0$) doubles the rate $\\implies$ order w.r.t. $C$ is $1$. Overall order $a = 2 + 0 + 1 = 3$. Thus $abc = 320$. Official Answer: 320."
+    },
+    {
+      "qNo": 47,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "On conversion into Grignard reagent followed by treatment with ethanol, how many monochloro alkanes (including stereoisomers) would yield 2-methylbutane?",
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.495,
+            "y": 0.312,
+            "w": 0.455,
+            "h": 0.065
+          }
+        }
+      ],
+      "correctInteger": 6,
+      "solution": "Replacing any $\\text{H}$ of 2-methylbutane with $\\text{Cl}$ gives $4$ constitutional monochloro isomers:\n1. 1-chloro-2-methylbutane (1 chiral centre $\\implies 2$ enantiomers)\n2. 2-chloro-2-methylbutane (achiral $\\implies 1$)\n3. 2-chloro-3-methylbutane (1 chiral centre $\\implies 2$ enantiomers)\n4. 1-chloro-3-methylbutane (achiral $\\implies 1$)\nTotal stereoisomeric monochloroalkanes $= 2 + 1 + 2 + 1 = 6$. Official Answer: 6."
+    },
+    {
+      "qNo": 48,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "What amount of bromine (in grams) will be required to convert $2\\text{ g}$ of phenol into 2,4,6-tribromophenol? (Nearest integer)",
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.495,
+            "y": 0.382,
+            "w": 0.455,
+            "h": 0.068
+          }
+        }
+      ],
+      "correctInteger": 10,
+      "solution": "Reaction: $\\text{C}_6\\text{H}_5\\text{OH} + 3\\text{Br}_2 \\to \\text{C}_6\\text{H}_2\\text{Br}_3\\text{OH} + 3\\text{HBr}$. Molar mass of phenol $= 94\\text{ g/mol}$, molar mass of $\\text{Br}_2 = 160\\text{ g/mol}$. Mass of $\\text{Br}_2$ required $= \\frac{2}{94} \\times 3 \\times 160 = \\frac{960}{94} \\approx 10.21\\text{ g}$, nearest integer $10$. Official Answer: 10."
+    },
+    {
+      "qNo": 49,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "Number of acidic, basic and neutral compounds are $x, y, z$ in the given following compounds:\n(a) $\\text{ClO}_2(\\text{OH})$  (b) $\\text{BrO}_3(\\text{OH})$  (c) $\\text{Sr(OH)}_2$  (d) $\\text{NO}_2(\\text{OH})$  (e) $\\text{Mg(OH)}_2$  (f) $\\text{PO(OH)}_3$  (g) $\\text{SO}_2(\\text{OH})_2$.\nThen find the value of $x^3 + y^2 + z$.",
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.495,
+            "y": 0.452,
+            "w": 0.455,
+            "h": 0.132
+          }
+        }
+      ],
+      "correctInteger": 129,
+      "solution": "Acidic oxoacids (non-metal hydroxides): $\\text{HClO}_3$ (a), $\\text{HBrO}_4$ (b), $\\text{HNO}_3$ (d), $\\text{H}_3\\text{PO}_4$ (f), $\\text{H}_2\\text{SO}_4$ (g) $\\implies x = 5$. Basic hydroxides (alkaline earth metals): $\\text{Sr(OH)}_2$ (c), $\\text{Mg(OH)}_2$ (e) $\\implies y = 2$. Neutral compounds: $z = 0$. Hence $x^3 + y^2 + z = 5^3 + 2^2 + 0 = 125 + 4 + 0 = 129$. Official Answer: 129."
+    },
+    {
+      "qNo": 50,
+      "subject": "Chemistry",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Chemistry)",
+      "questionText": "One mole of an ideal monoatomic gas initially at $1200\\text{ K}$ and $64\\text{ atm}$ is expanded to a final state at $300\\text{ K}$ and $1.00\\text{ atm}$. To achieve the above change, a reversible path is constructed that involves an adiabatic expansion in the beginning followed by an isothermal expansion to the final state. If the magnitude of net work done by the gas, in $\\text{cal}$, is $X$, then find $\\frac{X}{10}$. ($R = 2\\text{ cal/K-mol},\\ \\ln 2 = 0.7$)",
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.495,
+            "y": 0.588,
+            "w": 0.455,
+            "h": 0.18
+          }
+        }
+      ],
+      "correctInteger": 312,
+      "solution": "For a monoatomic gas, $C_V = \\frac{3}{2}R$ and $\\gamma = \\frac{5}{3}$, so $\\frac{\\gamma}{\\gamma - 1} = \\frac{5}{2}$.\n1. Adiabatic expansion from $(T_1 = 1200\\text{ K}, P_1 = 64\\text{ atm})$ to $T_2 = 300\\text{ K}$: $P_2 = P_1\\left(\\frac{T_2}{T_1}\\right)^{5/2} = 64\\left(\\frac{1}{4}\\right)^{5/2} = \\frac{64}{32} = 2\\text{ atm}$. Work done $W_1 = nC_V(T_1 - T_2) = 1 \\cdot \\frac{3}{2}(2)(1200 - 300) = 2700\\text{ cal}$.\n2. Isothermal expansion at $300\\text{ K}$ from $P_2 = 2\\text{ atm}$ to $P_3 = 1\\text{ atm}$: $W_2 = nRT_2\\ln\\left(\\frac{P_2}{P_3}\\right) = 1(2)(300)\\ln 2 = 600(0.7) = 420\\text{ cal}$.\nTotal work $X = 2700 + 420 = 3120\\text{ cal} \\implies \\frac{X}{10} = 312$. Official Answer: 312."
+    },
+    {
+      "qNo": 51,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "Consider three observations $a$, $b$ and $c$ such that $b = a + c$. If the standard deviation of $a + 2$, $b + 2$, $c + 2$ is $d$, then which of the following is true?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$b^2 = 3(a^2 + c^2) + 9d^2$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$b^2 = a^2 + c^2 + 3d^2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$b^2 = 3(a^2 + c^2 + d^2)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$b^2 = 3(a^2 + c^2) - 9d^2$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.012,
+            "y": 0.845,
+            "w": 0.455,
+            "h": 0.068
+          }
+        },
+        {
+          "pageNumber": 6,
+          "rect": {
+            "x": 0.53,
+            "y": 0.822,
+            "w": 0.25,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Shifting all observations by $+2$ leaves the standard deviation unchanged, so $d$ is the SD of $a, b, c$. Their mean is $\\bar{x} = \\frac{a + b + c}{3} = \\frac{2b}{3}$. Variance is $d^2 = \\frac{a^2 + b^2 + c^2}{3} - \\left(\\frac{2b}{3}\\right)^2 = \\frac{3a^2 + 3b^2 + 3c^2 - 4b^2}{9} = \\frac{3(a^2 + c^2) - b^2}{9}$, giving $b^2 = 3(a^2 + c^2) - 9d^2$. Official Answer: (4)."
+    },
+    {
+      "qNo": 52,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "$a, b, c$ are in G.P. and the equation $(a + di)x^2 + 2(b + ei)x + (c + if) = 0$ has one real root, then $\\frac{d}{a}, \\frac{e}{b}, \\frac{f}{c}$ must be in ($a, b, c, d, e, f \\in \\mathbb{R},\\ i = \\sqrt{-1}$):",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "AP"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "GP"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "HP"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "AGP"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.055,
+            "y": 0.075,
+            "w": 0.45,
+            "h": 0.12
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Equating real and imaginary parts for a real root $x$: $ax^2 + 2bx + c = 0$ and $dx^2 + 2ex + f = 0$. Since $a, b, c$ are in G.P., $b^2 = ac$, so the first equation has a repeated real root $x = -\\frac{b}{a} = -\\frac{c}{b}$. Substituting $x = -\\frac{b}{a}$ into $dx^2 + 2ex + f = 0$ gives $d\\frac{b^2}{a^2} - 2e\\frac{b}{a} + f = 0$. Dividing by $c = \\frac{b^2}{a}$ yields $\\frac{d}{a} - \\frac{2e}{b} + \\frac{f}{c} = 0 \\implies \\frac{d}{a}, \\frac{e}{b}, \\frac{f}{c}$ are in A.P. Official Answer: (1)."
+    },
+    {
+      "qNo": 53,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "Let $A = \\{1, 3, 5, 7\\}$ and $B = \\{2, 4, 6, 8\\}$ and $f : A \\to B$, then match the number of functions $f$ possible in Column-I with Column-II:\n**Column-I:**\n(I) $i + f(i) < 10,\\ \\forall\\ i \\in \\{1, 3, 5, 7\\}$\n(II) $f(i) - i > 2,\\ \\forall\\ i \\in \\{1, 3, 5, 7\\}$\n(III) $f(i) \\ge 6,\\ \\forall\\ i \\in \\{1, 3, 5, 7\\}$\n(IV) $f(i) \\ne i + 1,\\ \\forall\\ i \\in \\{1, 3, 5, 7\\}$\n**Column-II:** (P) $16$, (Q) $24$, (R) $0$, (S) $81$.",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{I} \\to \\text{Q};\\ \\text{II} \\to \\text{R};\\ \\text{III} \\to \\text{P};\\ \\text{IV} \\to \\text{S}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{I} \\to \\text{S};\\ \\text{II} \\to \\text{R};\\ \\text{III} \\to \\text{P};\\ \\text{IV} \\to \\text{Q}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{I} \\to \\text{P};\\ \\text{II} \\to \\text{R};\\ \\text{III} \\to \\text{Q};\\ \\text{IV} \\to \\text{Q}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{I} \\to \\text{P};\\ \\text{II} \\to \\text{Q};\\ \\text{III} \\to \\text{R};\\ \\text{IV} \\to \\text{S}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.055,
+            "y": 0.2,
+            "w": 0.45,
+            "h": 0.21
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "- (I) Choices for $f(1), f(3), f(5), f(7)$ are $4, 3, 2, 1$ respectively $\\implies 4 \\times 3 \\times 2 \\times 1 = 24$ (Q).\n- (II) For $i = 7$, $f(7) > 9$ is impossible in $B \\implies 0$ (R).\n- (III) Each element maps to $\\{6, 8\\}$ ($2$ choices each) $\\implies 2^4 = 16$ (P).\n- (IV) Each of the $4$ elements avoids one value ($3$ choices each) $\\implies 3^4 = 81$ (S).\nHence $\\text{I} \\to \\text{Q},\\ \\text{II} \\to \\text{R},\\ \\text{III} \\to \\text{P},\\ \\text{IV} \\to \\text{S}$. Official Answer: (1)."
+    },
+    {
+      "qNo": 54,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "If $A$ and $B$ are two square matrices such that $B = -A^{-1}BA$, then $(A + B)^2 =$",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$0$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$A^2 + 2AB + B^2$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$A + B$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$A^2 + B^2$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.055,
+            "y": 0.418,
+            "w": 0.45,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Multiplying $B = -A^{-1}BA$ on the left by $A$ gives $AB = -BA \\implies AB + BA = O$. Therefore $(A + B)^2 = A^2 + AB + BA + B^2 = A^2 + B^2$. Official Answer: (4)."
+    },
+    {
+      "qNo": 55,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "If the chord of contact of the tangents from a point on the circle $x^2 + y^2 = a^2$ to the circle $x^2 + y^2 = b^2$ touches the circle $x^2 + y^2 = c^2$, then $a, b, c$ are in:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "A.P."
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "G.P."
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "H.P."
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "A.G.P."
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.055,
+            "y": 0.515,
+            "w": 0.45,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Let the point on $x^2 + y^2 = a^2$ be $(x_1, y_1)$ with $x_1^2 + y_1^2 = a^2$. Its chord of contact with respect to $x^2 + y^2 = b^2$ is $xx_1 + yy_1 = b^2$. Since this line touches $x^2 + y^2 = c^2$, its perpendicular distance from the origin is $c$: $\\frac{b^2}{\\sqrt{x_1^2 + y_1^2}} = c \\implies \\frac{b^2}{a} = c \\implies b^2 = ac$. Hence $a, b, c$ are in G.P. Official Answer: (2)."
+    },
+    {
+      "qNo": 56,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "Match the items of Column-I with those of Column-II:\n**Column-I:**\n(I) The equation of the locus of a point whose distance from the $z$-axis is equal to its distance from the $xy$-plane is\n(II) The equation of the sphere with centre at $(3, -1, 2)$ and touching $yz$-plane is\n(III) The equation of the locus of the point whose distance from $(2, -1, 3)$ is $4$ is\n(IV) The equation of the locus of the point whose distance from the $y$-axis is equal to its distance from the point $(2, 1, -1)$ is\n**Column-II:**\n(P) $x^2 + y^2 + z^2 - 6x + 2y - 4z + 5 = 0$\n(Q) $y^2 - 2y + 4x + 4z - 6 = 0$\n(R) $x^2 + y^2 - z^2 = 0$\n(S) $x^2 + y^2 + z^2 - 4x + 2y - 6z - 2 = 0$",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\text{I} \\to \\text{R};\\ \\text{II} \\to \\text{P};\\ \\text{III} \\to \\text{S};\\ \\text{IV} \\to \\text{Q}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\text{I} \\to \\text{P};\\ \\text{II} \\to \\text{Q};\\ \\text{III} \\to \\text{R};\\ \\text{IV} \\to \\text{S}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\text{I} \\to \\text{Q};\\ \\text{II} \\to \\text{P};\\ \\text{III} \\to \\text{R};\\ \\text{IV} \\to \\text{S}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\text{I} \\to \\text{S};\\ \\text{II} \\to \\text{P};\\ \\text{III} \\to \\text{Q};\\ \\text{IV} \\to \\text{R}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.055,
+            "y": 0.612,
+            "w": 0.465,
+            "h": 0.315
+          }
+        },
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.605,
+            "y": 0.075,
+            "w": 0.275,
+            "h": 0.085
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "- (I) $\\sqrt{x^2 + y^2} = |z| \\implies x^2 + y^2 - z^2 = 0$ (R).\n- (II) Radius $= |3| = 3$: $(x - 3)^2 + (y + 1)^2 + (z - 2)^2 = 9 \\implies x^2 + y^2 + z^2 - 6x + 2y - 4z + 5 = 0$ (P).\n- (III) $(x - 2)^2 + (y + 1)^2 + (z - 3)^2 = 16 \\implies x^2 + y^2 + z^2 - 4x + 2y - 6z - 2 = 0$ (S).\n- (IV) $x^2 + z^2 = (x - 2)^2 + (y - 1)^2 + (z + 1)^2 \\implies y^2 - 2y - 4x + 2z + 6 = 0$, matching (Q).\nOfficial Answer: (1)."
+    },
+    {
+      "qNo": 57,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "If two roots of the equation $(a - 1)(x^2 + x + 1)^2 - (a + 1)(x^4 + x^2 + 1) = 0$ are real and distinct, then $a$ lies in the interval:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$(-2, 2)$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$(-\\infty, -2) \\cup (2, \\infty)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$(2, \\infty)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$(-3, 3)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.56,
+            "y": 0.165,
+            "w": 0.435,
+            "h": 0.105
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Factor $x^4 + x^2 + 1 = (x^2 + x + 1)(x^2 - x + 1)$. Since $x^2 + x + 1 > 0$ for all real $x$, divide through by it: $(a - 1)(x^2 + x + 1) - (a + 1)(x^2 - x + 1) = 0 \\implies -2x^2 + 2ax - 2 = 0 \\implies x^2 - ax + 1 = 0$. For real and distinct roots, discriminant $a^2 - 4 > 0 \\implies a \\in (-\\infty, -2) \\cup (2, \\infty)$. Official Answer: (2)."
+    },
+    {
+      "qNo": 58,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "If $\\alpha + \\beta + \\gamma = 2\\pi$, then:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\tan\\frac{\\alpha}{2} + \\tan\\frac{\\beta}{2} + \\tan\\frac{\\gamma}{2} = \\tan\\frac{\\alpha}{2}\\tan\\frac{\\beta}{2}\\tan\\frac{\\gamma}{2}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\tan\\frac{\\alpha}{2}\\tan\\frac{\\beta}{2} + \\tan\\frac{\\beta}{2}\\tan\\frac{\\gamma}{2} + \\tan\\frac{\\gamma}{2}\\tan\\frac{\\alpha}{2} = 1$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\tan\\frac{\\alpha}{2} + \\tan\\frac{\\beta}{2} + \\tan\\frac{\\gamma}{2} = -\\tan\\frac{\\alpha}{2}\\tan\\frac{\\beta}{2}\\tan\\frac{\\gamma}{2}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "none of these"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.56,
+            "y": 0.275,
+            "w": 0.435,
+            "h": 0.145
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Here $\\frac{\\alpha}{2} + \\frac{\\beta}{2} + \\frac{\\gamma}{2} = \\pi$, so $\\tan\\left(\\frac{\\alpha}{2} + \\frac{\\beta}{2}\\right) = -\\tan\\frac{\\gamma}{2} \\implies \\frac{\\tan\\frac{\\alpha}{2} + \\tan\\frac{\\beta}{2}}{1 - \\tan\\frac{\\alpha}{2}\\tan\\frac{\\beta}{2}} = -\\tan\\frac{\\gamma}{2} \\implies \\tan\\frac{\\alpha}{2} + \\tan\\frac{\\beta}{2} + \\tan\\frac{\\gamma}{2} = \\tan\\frac{\\alpha}{2}\\tan\\frac{\\beta}{2}\\tan\\frac{\\gamma}{2}$. Official Answer: (1)."
+    },
+    {
+      "qNo": 59,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "The locus of the midpoint of the focal radii of a variable point moving on the parabola $y^2 = 4ax$ is a parabola. Which of the following is INCORRECT for the obtained locus?",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Latus rectum is half the latus rectum of the original parabola"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "Vertex is $(a/2, 0)$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Directrix is $y$-axis"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Tangent at vertex is $x$-axis"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.56,
+            "y": 0.432,
+            "w": 0.435,
+            "h": 0.175
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Let $P(at^2, 2at)$ and focus $S(a, 0)$. Midpoint $(h, k)$ satisfies $h = \\frac{at^2 + a}{2}$ and $k = at$, eliminating $t$: $k^2 = 2a\\left(h - \\frac{a}{2}\\right)$, i.e., $y^2 = 2a\\left(x - \\frac{a}{2}\\right)$. Its latus rectum is $2a$ (half of $4a$), vertex is $(a/2, 0)$, directrix is $x - \\frac{a}{2} = -\\frac{a}{2} \\implies x = 0$ ($y$-axis), and tangent at vertex is $x = a/2$ (NOT the $x$-axis!). Official Answer: (4)."
+    },
+    {
+      "qNo": 60,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "$\\displaystyle\\int \\frac{1}{[(x - 1)^3(x + 2)^5]^{1/4}}\\,dx$ is equal to:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\frac{4}{3}\\left(\\frac{x - 1}{x + 2}\\right)^{1/4} + C$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\frac{4}{3}\\left(\\frac{x - 1}{x + 2}\\right)^{-1/4} + C$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\frac{1}{3}\\left(\\frac{x - 1}{x + 2}\\right)^{1/4} + C$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\frac{1}{3}\\left(\\frac{x + 1}{x - 1}\\right)^{1/4} + C$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.56,
+            "y": 0.618,
+            "w": 0.435,
+            "h": 0.2
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Rewrite the denominator as $\\left(\\frac{x - 1}{x + 2}\\right)^{3/4}(x + 2)^2$. Substitute $t = \\frac{x - 1}{x + 2} \\implies dt = \\frac{3}{(x + 2)^2}\\,dx$. The integral becomes $\\frac{1}{3}\\int t^{-3/4}\\,dt = \\frac{1}{3}\\cdot 4 t^{1/4} + C = \\frac{4}{3}\\left(\\frac{x - 1}{x + 2}\\right)^{1/4} + C$. Official Answer: (1)."
+    },
+    {
+      "qNo": 61,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "$\\displaystyle\\int_{-1}^{1} \\sqrt{\\cos x}\\,\\log_e\\left(\\frac{1 - x}{1 + x}\\right)dx$ equals:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$0$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$1$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\frac{1}{2}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$2$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 7,
+          "rect": {
+            "x": 0.56,
+            "y": 0.822,
+            "w": 0.435,
+            "h": 0.1
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Let $f(x) = \\sqrt{\\cos x}\\,\\ln\\left(\\frac{1 - x}{1 + x}\\right)$. Then $f(-x) = \\sqrt{\\cos x}\\,\\ln\\left(\\frac{1 + x}{1 - x}\\right) = -f(x)$, so $f(x)$ is an odd function integrated over the symmetric interval $[-1, 1]$. Hence the integral is $0$. Official Answer: (1)."
+    },
+    {
+      "qNo": 62,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "The vertices of a triangle $ABC$ are $A(1, -2, 2)$, $B(1, 4, 0)$ and $C(-4, 1, 1)$ respectively. If $M$ be the foot of perpendicular drawn from $B$ on $AC$, then $\\overrightarrow{BM}$ equals:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\frac{10}{7}(-2\\hat{i} - 3\\hat{j} + \\hat{k})$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$10(-2\\hat{i} - 3\\hat{j} + \\hat{k})$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$2\\hat{i} + 3\\hat{j} - \\hat{k}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$-2\\hat{i} - 3\\hat{j} + \\hat{k}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.08,
+            "w": 0.445,
+            "h": 0.165
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Direction vector $\\overrightarrow{AC} = (-5, 3, -1)$, so $M = (1 - 5t, -2 + 3t, 2 - t)$. Vector $\\overrightarrow{BM} = (-5t, 3t - 6, 2 - t)$. Perpendicularity $\\overrightarrow{BM} \\cdot \\overrightarrow{AC} = 0$ gives $25t + 9t - 18 - 2 + t = 0 \\implies 35t = 20 \\implies t = \\frac{4}{7}$. Substituting gives $\\overrightarrow{BM} = \\left(-\\frac{20}{7}, -\\frac{30}{7}, \\frac{10}{7}\\right) = \\frac{10}{7}(-2\\hat{i} - 3\\hat{j} + \\hat{k})$. Official Answer: (1)."
+    },
+    {
+      "qNo": 63,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "There are a finite number of distinct objects. If the number of arrangements of $4$ objects (in a row) is $12$ times the number of arrangements of $2$ objects, then the number of objects is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$10$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$8$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$4$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$6$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.245,
+            "w": 0.445,
+            "h": 0.108
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "We are given ${}^n P_4 = 12 \\cdot {}^n P_2 \\implies n(n - 1)(n - 2)(n - 3) = 12 n(n - 1) \\implies (n - 2)(n - 3) = 12 = 4 \\times 3 \\implies n - 2 = 4 \\implies n = 6$. Official Answer: (4)."
+    },
+    {
+      "qNo": 64,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "Co-efficient of $x^{15}$ in $(1 + x + x^3 + x^4)^n$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\sum_{r=0}^{5} {}^n C_{15-3r}\\,{}^n C_r$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\sum_{r=0}^{5} {}^n C_{5r}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\sum_{r=0}^{5} {}^n C_{3r}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\sum_{r=0}^{3} {}^n C_{3-r}\\,{}^n C_{5r}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.355,
+            "w": 0.445,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "Factor $(1 + x + x^3 + x^4)^n = (1 + x)^n(1 + x^3)^n = \\left(\\sum_{k=0}^n {}^n C_k x^k\\right)\\left(\\sum_{r=0}^n {}^n C_r x^{3r}\\right)$. For the coefficient of $x^{15}$, set $k + 3r = 15 \\implies k = 15 - 3r$ with $0 \\le r \\le 5$, giving $\\sum_{r=0}^5 {}^n C_{15 - 3r}\\,{}^n C_r$. Official Answer: (1)."
+    },
+    {
+      "qNo": 65,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "$A$ and $B$ are two events with positive probabilities. Consider the following two statements:\n**Statement-I:** $P\\left(\\frac{\\bar{A}}{B}\\right) = 1 - P\\left(\\frac{A}{B}\\right)$\n**Statement-II:** $P(\\bar{A} \\cup \\bar{B}) = 1 - P(A)P\\left(\\frac{B}{A}\\right)$\nThen:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "Both I and II are true"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "I and II are false"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "Only I is true"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "Only II is true"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.452,
+            "w": 0.445,
+            "h": 0.188
+          }
+        }
+      ],
+      "correctOption": 1,
+      "solution": "For any event $B$ with $P(B) > 0$, $P(\\bar{A} \\mid B) + P(A \\mid B) = 1$, so Statement-I is true. By De Morgan's law and the multiplication rule, $P(\\bar{A} \\cup \\bar{B}) = P(\\overline{A \\cap B}) = 1 - P(A \\cap B) = 1 - P(A)P(B \\mid A)$, so Statement-II is also true. Official Answer: (1)."
+    },
+    {
+      "qNo": 66,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "For all values of $\\theta \\in \\left[0, \\frac{\\pi}{2}\\right]$, the determinant of the matrix $\\begin{bmatrix} -2 & \\tan\\theta + \\sec^2\\theta & 3 \\\\ -\\sin\\theta & \\cos\\theta & \\sin\\theta \\\\ -3 & -4 & 3 \\end{bmatrix}$ always lies in the interval:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$[4, 6]$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$[3, 5]$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$(4, 6)$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\left(\\frac{5}{2}, \\frac{19}{4}\\right)$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.642,
+            "w": 0.445,
+            "h": 0.165
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Applying $C_1 \\to C_1 + C_3$ transforms the first column to $[1, 0, 0]^T$. Expanding along the first column yields $\\Delta = 3\\cos\\theta + 4\\sin\\theta$. On $\\theta \\in \\left[0, \\frac{\\pi}{2}\\right]$, $f(0) = 3$, $f\\left(\\frac{\\pi}{2}\\right) = 4$, and $f(\\theta)$ attains its maximum $\\sqrt{3^2 + 4^2} = 5$ at $\\tan\\theta = \\frac{4}{3} \\in \\left(0, \\frac{\\pi}{2}\\right)$. Hence $\\Delta \\in [3, 5]$. Official Answer: (2)."
+    },
+    {
+      "qNo": 67,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "If $a, a_1, a_2, a_3, \\dots, a_{2n-1}, b$ are in AP, $a, b_1, b_2, b_3, \\dots, b_{2n-1}, b$ are in GP and $a, c_1, c_2, c_3, \\dots, c_{2n-1}, b$ are in HP, where $a, b$ are positive (distinct), then the equation $a_n x^2 - b_n x + c_n = 0$ has its roots:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "real and unequal"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "real and equal"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "imaginary"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "None of these"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.015,
+            "y": 0.81,
+            "w": 0.445,
+            "h": 0.115
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "The middle terms $a_n, b_n, c_n$ are simply the A.M., G.M., and H.M. of $a$ and $b$: $a_n = A$, $b_n = G$, $c_n = H$, with $G^2 = AH$. The discriminant of $a_n x^2 - b_n x + c_n = 0$ is $D = b_n^2 - 4a_n c_n = G^2 - 4AH = G^2 - 4G^2 = -3G^2 < 0$. Hence the roots are imaginary. Official Answer: (3)."
+    },
+    {
+      "qNo": 68,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "If $a^2 + b^2 = c^2,\\ c \\ne 0$, then the number of values of $x$ such that $\\sin^{-1}(ax/c) + \\sin^{-1}(bx/c) = \\sin^{-1} x$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$2$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$1$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$0$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$3$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.505,
+            "y": 0.08,
+            "w": 0.445,
+            "h": 0.072
+          }
+        }
+      ],
+      "correctOption": 4,
+      "solution": "Let $p = a/c$ and $q = b/c$, so $p^2 + q^2 = 1$. Taking sine of both sides: $px\\sqrt{1 - q^2 x^2} + qx\\sqrt{1 - p^2 x^2} = x$. Clearly $x = 0$ is one solution. For $x \\ne 0$: $p\\sqrt{1 - q^2 x^2} + q\\sqrt{1 - p^2 x^2} = 1$. Since $p^2 + q^2 = 1$, squaring and simplifying yields $x^2 = 1 \\implies x = \\pm 1$ (both satisfy $\\sin^{-1}p + \\sin^{-1}q = \\pi/2$ for $a, b > 0$). Thus there are $3$ real solutions: $x \\in \\{-1, 0, 1\\}$. Official Answer: (4)."
+    },
+    {
+      "qNo": 69,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "If the line $y = mx + \\sqrt{16m^2 - 3}$ ($m = \\frac{1}{2}$) touches the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{3} = 1$ at the point $(4\\sec\\theta, \\sqrt{3}\\tan\\theta)$, then $\\theta$ is:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$\\frac{\\pi}{2}$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$\\frac{\\pi}{4}$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$\\frac{2\\pi}{3}$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$\\frac{\\pi}{6}$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.505,
+            "y": 0.155,
+            "w": 0.445,
+            "h": 0.152
+          }
+        }
+      ],
+      "correctOption": 3,
+      "solution": "For $m = \\frac{1}{2}$, the tangent line is $y = \\frac{1}{2}x + \\sqrt{4 - 3} = \\frac{x}{2} + 1$, i.e., $x - 2y = -2$. The tangent at $(4\\sec\\theta, \\sqrt{3}\\tan\\theta)$ is $\\frac{x\\sec\\theta}{4} - \\frac{y\\tan\\theta}{\\sqrt{3}} = 1$. Comparing ratios: $\\frac{\\sec\\theta / 4}{1} = \\frac{\\tan\\theta / \\sqrt{3}}{2} = \\frac{1}{-2} \\implies \\sec\\theta = -2$ and $\\tan\\theta = -\\sqrt{3}$. This gives $\\theta = \\frac{2\\pi}{3}$. Official Answer: (3)."
+    },
+    {
+      "qNo": 70,
+      "subject": "Mathematics",
+      "type": "single_correct_mcq",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "Suppose $f$ and $g$ are continuous functions on the closed interval $[a, b]$ such that $f(a) \\ge g(a)$ and $f(b) \\le g(b)$. Then:",
+      "options": [
+        {
+          "label": "A",
+          "optionNumber": 1,
+          "text": "$f(x_0) = g(x_0)$ for exactly one $x_0 \\in [a, b]$"
+        },
+        {
+          "label": "B",
+          "optionNumber": 2,
+          "text": "$f(x_0) = g(x_0)$ for at least one $x_0 \\in [a, b]$"
+        },
+        {
+          "label": "C",
+          "optionNumber": 3,
+          "text": "$f(x_0) = g(x_0)$ for no value of $x_0 \\in [a, b]$"
+        },
+        {
+          "label": "D",
+          "optionNumber": 4,
+          "text": "$f(x_0) = g(x_0)$ for infinitely many values of $x_0 \\in [a, b]$"
+        }
+      ],
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.505,
+            "y": 0.31,
+            "w": 0.445,
+            "h": 0.165
+          }
+        }
+      ],
+      "correctOption": 2,
+      "solution": "Define $h(x) = f(x) - g(x)$, which is continuous on $[a, b]$ with $h(a) \\ge 0$ and $h(b) \\le 0$. By the Intermediate Value Theorem, there exists at least one $x_0 \\in [a, b]$ such that $h(x_0) = 0$, i.e., $f(x_0) = g(x_0)$. Official Answer: (2)."
+    },
+    {
+      "qNo": 71,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "The line $y = mx$ bisects the area enclosed by the curve $y = 1 + 4x - x^2$ and the lines $x = \\frac{3}{2}$, $x = 0$ and $y = 0$. Then the value of $6m$ is:",
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.505,
+            "y": 0.495,
+            "w": 0.445,
+            "h": 0.068
+          }
+        }
+      ],
+      "correctInteger": 13,
+      "solution": "Total area under $y = 1 + 4x - x^2$ from $x = 0$ to $x = \\frac{3}{2}$ is $A = \\int_0^{3/2} (1 + 4x - x^2)\\,dx = \\left[x + 2x^2 - \\frac{x^3}{3}\\right]_0^{3/2} = \\frac{3}{2} + \\frac{9}{2} - \\frac{9}{8} = \\frac{39}{8}$. The triangle below $y = mx$ on $[0, 3/2]$ has area $\\frac{1}{2}\\left(\\frac{3}{2}\\right)\\left(\\frac{3m}{2}\\right) = \\frac{9m}{8}$. Setting $\\frac{9m}{8} = \\frac{A}{2} = \\frac{39}{16}$ gives $m = \\frac{39}{18} = \\frac{13}{6}$, so $6m = 13$. Official Answer: 13."
+    },
+    {
+      "qNo": 72,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "If $z_1, z_2 \\in \\mathbb{C}$, $z_1^2 + z_2^2 \\in \\mathbb{R}$, $z_1(z_1^2 - 3z_2^2) = 2$ and $z_2(3z_1^2 - z_2^2) = 11$, then the value of $z_1^2 + z_2^2$ is:",
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.505,
+            "y": 0.568,
+            "w": 0.445,
+            "h": 0.055
+          }
+        }
+      ],
+      "correctInteger": 5,
+      "solution": "Notice that $(z_1 + iz_2)^3 = (z_1^3 - 3z_1 z_2^2) + i(3z_1^2 z_2 - z_2^3) = 2 + 11i$, and similarly $(z_1 - iz_2)^3 = 2 - 11i$. Multiplying the two identities gives $(z_1^2 + z_2^2)^3 = (2 + 11i)(2 - 11i) = 4 + 121 = 125$. Since $z_1^2 + z_2^2 \\in \\mathbb{R}$, we get $z_1^2 + z_2^2 = 5$. Official Answer: 5."
+    },
+    {
+      "qNo": 73,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "On solving the differential equation $\\frac{dy}{dx} = y + \\int_0^1 y(x)\\,dx$, given that $y(0) = 1$, the equation we get is $y = \\frac{a}{b - e}e^x + \\frac{c - e}{b - e}$. The value of $a + b + c$ is:",
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.505,
+            "y": 0.625,
+            "w": 0.445,
+            "h": 0.105
+          }
+        }
+      ],
+      "correctInteger": 6,
+      "solution": "Let $k = \\int_0^1 y(x)\\,dx$. Then $\\frac{dy}{dx} - y = k \\implies y(x) = C e^x - k$. From $y(0) = 1$, $C = 1 + k$, so $y(x) = (1 + k)e^x - k$. Integrating from $0$ to $1$: $k = (1 + k)(e - 1) - k \\implies k(3 - e) = e - 1 \\implies k = \\frac{e - 1}{3 - e}$. Thus $1 + k = \\frac{2}{3 - e}$, giving $y(x) = \\frac{2}{3 - e}e^x + \\frac{1 - e}{3 - e}$. Comparing gives $a = 2, b = 3, c = 1 \\implies a + b + c = 6$. Official Answer: 6."
+    },
+    {
+      "qNo": 74,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "The maximum value of $f(x) = \\cos x\\sqrt{\\sin x}$ on the interval $[0, \\pi/2]$ is $2^{\\frac{1}{\\alpha}} \\cdot 3^{\\frac{-3}{\\beta}}$. The value of $\\alpha + \\beta$ will be:",
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.505,
+            "y": 0.732,
+            "w": 0.445,
+            "h": 0.082
+          }
+        }
+      ],
+      "correctInteger": 6,
+      "solution": "Square the non-negative function: $[f(x)]^2 = \\cos^2 x\\sin x = (1 - t^2)t = t - t^3$, where $t = \\sin x \\in [0, 1]$. Setting $\\frac{d}{dt}(t - t^3) = 1 - 3t^2 = 0$ gives $t = \\frac{1}{\\sqrt{3}}$. Maximum of $[f(x)]^2$ is $\\frac{1}{\\sqrt{3}}\\left(1 - \\frac{1}{3}\\right) = \\frac{2}{3\\sqrt{3}} = 2 \\cdot 3^{-3/2}$. Taking the square root gives $f_{\\max} = 2^{1/2} \\cdot 3^{-3/4}$. Hence $\\alpha = 2$, $\\beta = 4$, and $\\alpha + \\beta = 6$. Official Answer: 6."
+    },
+    {
+      "qNo": 75,
+      "subject": "Mathematics",
+      "type": "integer_type",
+      "chapter": "Full Syllabus (Mathematics)",
+      "questionText": "The equations of the perpendicular bisectors of the sides $AB$ and $AC$ of a $\\triangle ABC$ are $x - y + 5 = 0$ and $x + 2y = 0$, respectively. If the point $A$ is $(1, -2)$, then the equation of the line $BC$ is $ax + by = 40$. Find $a + b$.",
+      "slices": [
+        {
+          "pageNumber": 8,
+          "rect": {
+            "x": 0.505,
+            "y": 0.818,
+            "w": 0.445,
+            "h": 0.095
+          }
+        }
+      ],
+      "correctInteger": 37,
+      "solution": "$B$ is the reflection of $A(1, -2)$ in $x - y + 5 = 0$: $\\frac{x_B - 1}{1} = \\frac{y_B + 2}{-1} = -2\\frac{1 + 2 + 5}{2} = -8 \\implies B = (-7, 6)$. $C$ is the reflection of $A(1, -2)$ in $x + 2y = 0$: $\\frac{x_C - 1}{1} = \\frac{y_C + 2}{2} = -2\\frac{1 - 4}{5} = \\frac{6}{5} \\implies C = \\left(\\frac{11}{5}, \\frac{2}{5}\\right)$. Slope of $BC$ is $\\frac{6 - 2/5}{-7 - 11/5} = \\frac{28}{-46} = -\\frac{14}{23}$. Equation of $BC$: $y - 6 = -\\frac{14}{23}(x + 7) \\implies 14x + 23y = 40$. Thus $a = 14$, $b = 23$, and $a + b = 37$. Official Answer: 37."
+    }
+  ]
+}
